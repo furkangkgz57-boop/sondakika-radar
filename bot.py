@@ -466,18 +466,28 @@ def send_post(it, text):
 # INSTAGRAM (yalnızca en güçlü, fotoğraflı haberler; kart ig.py ile çizilir, paylaşım ig.py --publish)
 # --------------------------------------------------------------------------
 def maybe_instagram(it, now):
-    if not os.environ.get("IG_ACCESS_TOKEN") or not it.get("image"):
+    """Videolu haber -> Reels. Fotoğraflı güçlü haber -> önce Reels kotası, doluysa normal gönderi (aynı haber iki kez paylaşılmaz)."""
+    if not os.environ.get("IG_ACCESS_TOKEN") or not (it.get("image") or it.get("video")):
         return
     try:
         import ig
         bonus = ig.ig_bonus(it["title"] + " " + it.get("summary", "")[:300])
-        if it["score"] + bonus < ig.IG_MIN_SCORE:
+        total = it["score"] + bonus
+        title, body = it.get("_title") or it["title"], it.get("_body") or ""
+        photo = http_get(it["image"], timeout=30, binary=True) if it.get("image") else None
+        video = None
+        if it.get("video"):
+            try:
+                video = http_get(it["video"], timeout=90, binary=True)
+            except Exception:
+                video = None
+        if (video or photo) and total >= ig.REELS_MIN_SCORE and ig.enqueue(it["id"], photo, title, body, it["source"], now, kind="reel", video_bytes=video):
+            print("  🎬 Reels kuyruğuna eklendi (%s, puan %.1f + %d)" % ("video" if video else "fotoğraf", it["score"], bonus))
             return
-        photo = http_get(it["image"], timeout=30, binary=True)
-        if ig.enqueue(it["id"], photo, it.get("_title") or it["title"], it.get("_body") or "", it["source"], now):
-            print("  ➕ Instagram kuyruğuna eklendi (puan %.1f + %d)" % (it["score"], bonus))
+        if photo and total >= ig.IG_MIN_SCORE and ig.enqueue(it["id"], photo, title, body, it["source"], now):
+            print("  ➕ Instagram gönderi kuyruğuna eklendi (puan %.1f + %d)" % (it["score"], bonus))
     except Exception as e:
-        print("  ! Instagram kartı hazırlanamadı: %s" % e)
+        print("  ! Instagram içeriği hazırlanamadı: %s" % e)
 
 
 # --------------------------------------------------------------------------

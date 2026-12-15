@@ -32,6 +32,9 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "furkangkgz57-boop/sondakika-radar")
 IG_MAX_PER_DAY = int(os.environ.get("IG_MAX_PER_DAY", "6"))
 IG_MIN_GAP_MIN = int(os.environ.get("IG_MIN_GAP_MIN", "120"))
 IG_MIN_SCORE = float(os.environ.get("IG_MIN_SCORE", "11"))
+REELS_MAX_PER_DAY = int(os.environ.get("REELS_MAX_PER_DAY", "4"))
+REELS_MIN_GAP_MIN = int(os.environ.get("REELS_MIN_GAP_MIN", "150"))
+REELS_MIN_SCORE = float(os.environ.get("REELS_MIN_SCORE", "9"))
 
 # Instagram'da keşfete düşme şansı yüksek, herkesin cebini/hayatını ilgilendiren konular (ek puan)
 IG_PRIORITY = {
@@ -173,6 +176,106 @@ def make_card(photo_bytes, title, source):
     return out.getvalue()
 
 
+# --------------------------------------------------------------------------
+# REELS (9:16 dikey video)
+# --------------------------------------------------------------------------
+def ffmpeg_exe():
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        return "ffmpeg"
+
+
+def make_reel_overlay(title, source, video_layout=False):
+    """1080x1920 saydam katman: kategori, logo, koyu geçiş, başlık, alt bilgi (Instagram arayüzünün kapatmadığı bölgede)."""
+    from PIL import Image, ImageDraw
+    W, H = 1080, 1920
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    # Alt yarıya koyu geçiş (yazı okunurluğu)
+    grad = Image.new("L", (1, H))
+    for y in range(H):
+        a = 0 if y < H * 0.42 else int(235 * min(1.0, (y - H * 0.42) / (H * 0.30)))
+        grad.putpixel((0, y), a)
+    ov.paste(Image.new("RGBA", (W, H), (6, 6, 8, 255)), (0, 0), grad.resize((W, H)))
+    d = ImageDraw.Draw(ov)
+    cat = category_of(title)
+    f_tag = _font("ExtraBold", 40)
+    tw = d.textlength(cat, font=f_tag)
+    d.rounded_rectangle((60, 150, 60 + tw + 76, 226), radius=16, fill=(227, 6, 19, 255))
+    d.ellipse((80, 179, 98, 197), fill=(255, 255, 255, 255))
+    d.text((112, 163), cat, font=f_tag, fill=(255, 255, 255, 255))
+    try:
+        logo = Image.open(os.path.join(HERE, "assets", "logo.png")).convert("RGB").resize((130, 130), Image.LANCZOS)
+        mask = Image.new("L", (130, 130), 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, 129, 129), fill=255)
+        ov.paste(logo, (W - 60 - 130, 124), mask)
+    except Exception:
+        pass
+    title = re.sub(r"\s+", " ", title).strip()
+    max_w = 860  # sağdaki Instagram düğmelerine taşmasın
+    for size in (74, 68, 62, 56, 52, 48):
+        f_title = _font("ExtraBold", size)
+        lines = _wrap(d, title, f_title, max_w)
+        if len(lines) <= 5:
+            break
+    lines = lines[:5]
+    line_h = int(size * 1.18)
+    block_h = line_h * len(lines)
+    y0 = 1500 - block_h  # alt ~400 px açıklama/düğmelere kalır
+    d.rectangle((60, y0 + 8, 72, y0 + block_h - 8), fill=(227, 6, 19, 255))
+    for i, ln in enumerate(lines):
+        d.text((92, y0 + i * line_h), ln, font=f_title, fill=(255, 255, 255, 255))
+    f_small = _font("SemiBold", 32)
+    d.text((92, y0 + block_h + 24), "@sondakika.radar  •  Kaynak: %s" % source, font=f_small, fill=(190, 190, 198, 255))
+    out = io.BytesIO()
+    ov.save(out, "PNG")
+    return out.getvalue()
+
+
+def _run_ffmpeg(args):
+    import subprocess
+    r = subprocess.run([ffmpeg_exe(), "-y", "-hide_banner", "-loglevel", "error"] + args, capture_output=True, timeout=300)
+    if r.returncode != 0:
+        raise RuntimeError(r.stderr.decode(errors="replace")[-400:])
+
+
+def make_reel(title, source, photo_bytes=None, video_bytes=None):
+    """Reels videosu (MP4, H.264 + AAC, 1080x1920). Video varsa onu, yoksa fotoğrafı yakınlaşan görüntüye çevirir."""
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        ovp, outp = os.path.join(tmp, "ov.png"), os.path.join(tmp, "out.mp4")
+        with open(ovp, "wb") as f:
+            f.write(make_reel_overlay(title, source))
+        enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", "-r", "30",
+               "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", outp]
+        if video_bytes:
+            src = os.path.join(tmp, "src.mp4")
+            with open(src, "wb") as f:
+                f.write(video_bytes)
+            fc = ("[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:6[bg];"
+                  "[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2-260[m];[m][1:v]overlay=0:0,scale=out_range=tv,format=yuv420p,setsar=1[v]")
+            try:
+                _run_ffmpeg(["-i", src, "-i", ovp, "-filter_complex", fc, "-map", "[v]", "-map", "0:a:0", "-t", "59", "-shortest"] + enc)
+            except RuntimeError:  # sessiz video: boş ses izi ekle
+                _run_ffmpeg(["-i", src, "-i", ovp, "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-filter_complex", fc,
+                             "-map", "[v]", "-map", "2:a", "-t", "59", "-shortest"] + enc)
+        else:
+            src = os.path.join(tmp, "src.jpg")
+            from PIL import Image
+            try:
+                Image.open(io.BytesIO(photo_bytes)).convert("RGB").save(src, "JPEG", quality=92)
+            except Exception:
+                Image.new("RGB", (1080, 1920), (40, 0, 6)).save(src, "JPEG")
+            fc = ("[0:v]scale=1350:2400:force_original_aspect_ratio=increase,crop=1350:2400,"
+                  "zoompan=z='min(zoom+0.0009,1.18)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=270:s=1080x1920:fps=30[bg];"
+                  "[bg][1:v]overlay=0:0,scale=out_range=tv,format=yuv420p,setsar=1[v]")
+            _run_ffmpeg(["-i", src, "-i", ovp, "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-filter_complex", fc,
+                         "-map", "[v]", "-map", "2:a", "-t", "9"] + enc)
+        with open(outp, "rb") as f:
+            return f.read()
+
+
 def make_caption(title, body, source):
     t = tr_lower(title + " " + body)
     tags = ["#sondakika", "#haber", "#gündem"]
@@ -206,31 +309,39 @@ def save_queue(q):
         json.dump(q, f, ensure_ascii=False, indent=1)
 
 
-def can_queue(now, q):
-    """Günlük sınır, iki paylaşım arası süre ve gece saati kontrolü."""
+def can_queue(now, q, kind="image"):
+    """Türe göre (fotoğraf / reels) günlük sınır, iki paylaşım arası süre ve gece saati kontrolü."""
     local = now.astimezone(TR)
-    if local.hour < 8 or local.hour >= 24:
+    if local.hour < 8:
         return False
+    max_day, gap = (REELS_MAX_PER_DAY, REELS_MIN_GAP_MIN) if kind == "reel" else (IG_MAX_PER_DAY, IG_MIN_GAP_MIN)
     today = local.strftime("%Y-%m-%d")
-    stamps = [p["at"] for p in q["posted"]] + [i["created"] for i in q["items"]]
-    if sum(1 for s in stamps if datetime.fromisoformat(s).astimezone(TR).strftime("%Y-%m-%d") == today) >= IG_MAX_PER_DAY:
+    stamps = [p["at"] for p in q["posted"] if p.get("kind", "image") == kind] + [i["created"] for i in q["items"] if i.get("kind", "image") == kind]
+    if sum(1 for s in stamps if datetime.fromisoformat(s).astimezone(TR).strftime("%Y-%m-%d") == today) >= max_day:
         return False
     last = max(stamps) if stamps else None
-    return not last or (now - datetime.fromisoformat(last)).total_seconds() / 60 >= IG_MIN_GAP_MIN
+    return not last or (now - datetime.fromisoformat(last)).total_seconds() / 60 >= gap
 
 
-def enqueue(item_id, photo_bytes, title, body, source, now=None):
+def enqueue(item_id, photo_bytes, title, body, source, now=None, kind="image", video_bytes=None):
     now = now or datetime.now(timezone.utc)
     q = load_queue()
-    if any(i["id"] == item_id for i in q["items"]) or any(p["id"] == item_id for p in q["posted"]):
+    key = "%s:%s" % (kind, item_id)
+    if any(i["id"] == key for i in q["items"]) or any(p["id"] == key for p in q["posted"]):
         return False
-    if not can_queue(now, q):
+    if not can_queue(now, q, kind):
         return False
     os.makedirs(CARD_DIR, exist_ok=True)
-    fname = "%s-%s.jpg" % (now.astimezone(TR).strftime("%Y%m%d%H%M"), re.sub(r"[^a-zA-Z0-9]", "", item_id)[:12])
+    stem = "%s-%s" % (now.astimezone(TR).strftime("%Y%m%d%H%M"), re.sub(r"[^a-zA-Z0-9]", "", item_id)[:12])
+    if kind == "reel":
+        fname = stem + ".mp4"
+        data = make_reel(title, source, photo_bytes=photo_bytes, video_bytes=video_bytes)
+    else:
+        fname = stem + ".jpg"
+        data = make_card(photo_bytes, title, source)
     with open(os.path.join(CARD_DIR, fname), "wb") as f:
-        f.write(make_card(photo_bytes, title, source))
-    q["items"].append({"id": item_id, "file": fname, "caption": make_caption(title, body, source), "created": now.isoformat()})
+        f.write(data)
+    q["items"].append({"id": key, "kind": kind, "file": fname, "caption": make_caption(title, body, source), "created": now.isoformat()})
     save_queue(q)
     return True
 
@@ -249,12 +360,35 @@ def api(method, path, params):
         return json.loads(e.read().decode() or "{}")
 
 
-def publish_one(token, ig_user, image_url, caption):
-    c = api("POST", "%s/media" % ig_user, {"image_url": image_url, "caption": caption, "access_token": token})
+def upload_reel(token, cid, path):
+    """Reels videosunu Instagram'a doğrudan yükler (depoya/herkese açık adrese koymadan)."""
+    data = open(path, "rb").read()
+    req = urllib.request.Request(
+        "https://rupload.facebook.com/ig-api-upload/v24.0/%s" % cid, data=data, method="POST",
+        headers={"Authorization": "OAuth " + token, "offset": "0", "file_size": str(len(data)), "Content-Type": "application/octet-stream"})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            return json.loads(r.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        return {"error": e.read().decode(errors="replace")[:300]}
+
+
+def publish_one(token, ig_user, media_url, caption, kind="image", local_path=None):
+    if kind == "reel":
+        params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true", "access_token": token}
+    else:
+        params = {"image_url": media_url, "caption": caption, "access_token": token}
+    c = api("POST", "%s/media" % ig_user, params)
     cid = c.get("id")
     if not cid:
         return False, c
-    for _ in range(20):
+    if kind == "reel":
+        if not local_path or not os.path.exists(local_path):
+            return False, {"error": "video dosyası yok"}
+        up = upload_reel(token, cid, local_path)
+        if not up.get("success"):
+            return False, up
+    for _ in range(60 if kind == "reel" else 20):
         st = api("GET", cid, {"fields": "status_code", "access_token": token}).get("status_code")
         if st == "FINISHED":
             break
@@ -265,8 +399,8 @@ def publish_one(token, ig_user, image_url, caption):
     return ("id" in p), p
 
 
-def cleanup_cards(q, keep=30):
-    files = sorted(f for f in os.listdir(CARD_DIR) if f.endswith(".jpg")) if os.path.isdir(CARD_DIR) else []
+def cleanup_cards(q, keep=16):
+    files = sorted(f for f in os.listdir(CARD_DIR) if f.endswith((".jpg", ".mp4"))) if os.path.isdir(CARD_DIR) else []
     pending = {i["file"] for i in q["items"]}
     for f in files[:-keep]:
         if f not in pending:
@@ -285,10 +419,10 @@ def publish_queue():
     remaining = []
     for it in q["items"]:
         url = "https://raw.githubusercontent.com/%s/main/ig/cards/%s" % (REPO, it["file"])
-        ok, resp = publish_one(token, ig_user, url, it["caption"])
+        ok, resp = publish_one(token, ig_user, url, it["caption"], it.get("kind", "image"), os.path.join(CARD_DIR, it["file"]))
         if ok:
-            print("  ✓ Instagram'da paylaşıldı: %s" % it["file"])
-            q["posted"].append({"id": it["id"], "media": resp.get("id"), "at": datetime.now(timezone.utc).isoformat()})
+            print("  ✓ Instagram'da paylaşıldı (%s): %s" % (it.get("kind", "image"), it["file"]))
+            q["posted"].append({"id": it["id"], "kind": it.get("kind", "image"), "media": resp.get("id"), "at": datetime.now(timezone.utc).isoformat()})
         else:
             tries = it.get("tries", 0) + 1
             print("  ✗ Instagram hatası (%d. deneme): %s" % (tries, json.dumps(resp, ensure_ascii=False)[:300]))
