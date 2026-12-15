@@ -164,7 +164,7 @@ def make_card(photo_bytes, title, source):
     f_foot = _font("Bold", 30)
     f_small = _font("SemiBold", 26)
     d.text((48, H - 92), "SON DAKİKA RADAR", font=f_foot, fill=(255, 255, 255))
-    d.text((48 + d.textlength("SON DAKİKA RADAR", font=f_foot) + 16, H - 90), "• Telegram: @sondakikaradar", font=f_small, fill=(170, 170, 178))
+    d.text((48 + d.textlength("SON DAKİKA RADAR", font=f_foot) + 16, H - 90), "• @sondakika.radar", font=f_small, fill=(170, 170, 178))
     src = "Kaynak: %s" % source
     d.text((W - 48 - d.textlength(src, font=f_small), H - 90), src, font=f_small, fill=(170, 170, 178))
 
@@ -184,7 +184,7 @@ def make_caption(title, body, source):
     parts = ["🔴 " + title.strip(), ""]
     if body:
         parts += [body.strip(), ""]
-    parts += ["📌 Kaynak: %s" % source, "📲 Anlık bildirim için Telegram kanalımız: t.me/sondakikaradar (profildeki bağlantı)", "", " ".join(tags)]
+    parts += ["📌 Kaynak: %s" % source, "🔔 Son dakika gelişmeler için takip et: @sondakika.radar", "", " ".join(tags)]
     return "\n".join(parts)[:2100]
 
 
