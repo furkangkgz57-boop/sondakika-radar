@@ -389,6 +389,7 @@ def compose(it):
     body = ai["body"] if ai else first_sentences(it["summary"])
     if tr_lower(body).startswith(tr_lower(title)[:40]):
         body = body[len(title):].strip(" .-–—:")
+    it["_title"], it["_body"] = title.strip(), body
     emoji = pick_emoji(title + " " + body)
     e = lambda x: html.escape(x, quote=False)
     parts = ["🔴 #SONDAKİKA", "", "%s <b>%s</b>" % (emoji, e(title.strip()))]
@@ -459,6 +460,24 @@ def send_post(it, text):
         print("  ! %s başarısız: %s" % (method, r.get("description")))
     return tg_call("sendMessage", {"chat_id": chat, "text": text, "parse_mode": "HTML",
                                    "link_preview_options": {"is_disabled": True}})
+
+
+# --------------------------------------------------------------------------
+# INSTAGRAM (yalnızca en güçlü, fotoğraflı haberler; kart ig.py ile çizilir, paylaşım ig.py --publish)
+# --------------------------------------------------------------------------
+def maybe_instagram(it, now):
+    if not os.environ.get("IG_ACCESS_TOKEN") or not it.get("image"):
+        return
+    try:
+        import ig
+        bonus = ig.ig_bonus(it["title"] + " " + it.get("summary", "")[:300])
+        if it["score"] + bonus < ig.IG_MIN_SCORE:
+            return
+        photo = http_get(it["image"], timeout=30, binary=True)
+        if ig.enqueue(it["id"], photo, it.get("_title") or it["title"], it.get("_body") or "", it["source"], now):
+            print("  ➕ Instagram kuyruğuna eklendi (puan %.1f + %d)" % (it["score"], bonus))
+    except Exception as e:
+        print("  ! Instagram kartı hazırlanamadı: %s" % e)
 
 
 # --------------------------------------------------------------------------
@@ -556,6 +575,7 @@ def main():
             continue
         r = send_post(it, text)
         if r.get("ok"):
+            maybe_instagram(it, now)
             state["day_count"] += 1
             state["posted"].append({"id": it["id"], "title": it["title"], "at": now.isoformat()})
             state["last_post_at"] = now.isoformat()
