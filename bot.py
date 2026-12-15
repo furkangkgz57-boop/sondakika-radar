@@ -38,12 +38,14 @@ TR = timezone(timedelta(hours=3))
 
 CHANNEL_TAG = "@sondakikaradar"
 
-MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN", "2"))     # bir turda en fazla
-MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "25"))    # günde en fazla
+MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN", "1"))     # bir turda en fazla
+MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "12"))    # günde en fazla (az ama öz)
+MIN_GAP_MIN = int(os.environ.get("MIN_GAP_MIN", "45"))    # iki haber arası en az dakika
+BREAKING_SCORE = 16.0                                     # bu puanın üstü beklemeden gider
 MAX_AGE_MIN = int(os.environ.get("MAX_AGE_MIN", "120"))   # bundan eski haber atılmaz
-MIN_SCORE = float(os.environ.get("MIN_SCORE", "3"))       # bu puanın altı atılmaz
-NIGHT_MIN_SCORE = 7.0                                     # 01:00-07:00 arası eşik
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MIN_SCORE = float(os.environ.get("MIN_SCORE", "6"))       # bu puanın altı atılmaz
+NIGHT_MIN_SCORE = 12.0                                    # 01:00-07:00 arası eşik
+GEMINI_MODELS = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash,gemini-3.1-flash-lite,gemini-flash-lite-latest").split(",")
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 
@@ -353,25 +355,31 @@ def gemini_rewrite(it):
         "Sen profesyonel bir Türkçe haber editörüsün. Aşağıdaki haberi Telegram haber kanalı için "
         "KENDİ CÜMLELERİNLE yeniden yaz. Kurallar: tarafsız ol, yorum ve abartı ekleme, "
         "kaynakta olmayan bilgi ekleme, doğrulanmamışsa 'iddia' de. "
+        "Başlık Türkçe cümle düzeninde olsun: sadece ilk harf ve özel isimler büyük, her kelime büyük harfle BAŞLAMASIN. "
         "JSON döndür: {\"title\": kısa çarpıcı başlık (en fazla 90 karakter, emoji yok), "
         "\"body\": 2-3 cümlelik net özet (en fazla 450 karakter)}.\n\n"
         "BAŞLIK: %s\nMETİN: %s" % (it["title"], it["summary"][:2000])
     )
-    url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent?key=%s" % (GEMINI_MODEL, key)
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.4},
     }).encode("utf-8")
-    try:
-        req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=40) as r:
-            out = json.loads(r.read().decode("utf-8"))
-        txt = out["candidates"][0]["content"]["parts"][0]["text"]
-        d = json.loads(txt)
-        if d.get("title") and d.get("body"):
-            return d
-    except Exception as e:
-        print("  ! Gemini hatası, şablon kullanılacak: %s" % e)
+    for model in GEMINI_MODELS:
+        url = "https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent" % model.strip()
+        try:
+            req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "x-goog-api-key": key})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                out = json.loads(r.read().decode("utf-8"))
+            txt = out["candidates"][0]["content"]["parts"][0]["text"]
+            d = json.loads(txt)
+            if isinstance(d, list):
+                d = d[0]
+            if d.get("title") and d.get("body"):
+                print("  (metin %s ile yazıldı)" % model)
+                return d
+        except Exception as e:
+            print("  ! Gemini (%s) hatası: %s" % (model, e))
+    print("  ! Gemini kullanılamadı, şablon kullanılacak")
     return None
 
 
@@ -529,6 +537,13 @@ def main():
         print("  %5.1f  [%s x%d] %s%s" % (it["score"], it["source"], it["sources_count"], it["title"][:90],
                                         " 🎥" if it["video"] else (" 🖼" if it["image"] else "")))
 
+    last = state.get("last_post_at")
+    if picked and last and picked[0]["score"] < BREAKING_SCORE:
+        gap = (now - datetime.fromisoformat(last)).total_seconds() / 60
+        if gap < MIN_GAP_MIN:
+            print("Son haberden bu yana %d dk geçti (en az %d). Bu tur atlanıyor." % (gap, MIN_GAP_MIN))
+            picked = []
+
     for it in picked:
         if state["day_count"] >= MAX_PER_DAY:
             print("Günlük sınıra ulaşıldı.")
@@ -543,13 +558,14 @@ def main():
         if r.get("ok"):
             state["day_count"] += 1
             state["posted"].append({"id": it["id"], "title": it["title"], "at": now.isoformat()})
+            state["last_post_at"] = now.isoformat()
             print("  ✓ gönderildi")
         else:
             print("  ✗ HATA: %s" % r)
         time.sleep(3)
 
     if not dry:
-        # Atılmayan ama çok benzer olanlar da tekrar denenmesin diye seçilenleri kaydettik
+        # Atılan ama çok benzer olanlar da tekrar denenmesin diye seçilenleri kaydettik
         save_state(state, now)
 
 
