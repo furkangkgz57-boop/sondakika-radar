@@ -1,0 +1,42 @@
+name: Son Dakika Radar
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"      # her 10 dakikada bir haber taraması
+    - cron: "0 6 * * 1-5"       # hafta içi 09:00 (TR) piyasa özeti
+    - cron: "0 15 * * 1-5"      # hafta içi 18:00 (TR) piyasa kapanış
+  workflow_dispatch: {}
+
+concurrency:
+  group: haber-botu
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Çalıştır
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHANNEL_ID: "@sondakikaradar"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 6 * * 1-5" ] || [ "${{ github.event.schedule }}" = "0 15 * * 1-5" ]; then
+            python bot.py --piyasa
+          else
+            python bot.py
+          fi
+      - name: Durumu kaydet
+        run: |
+          git config user.name "haber-botu"
+          git config user.email "haber-botu@users.noreply.github.com"
+          git add state.json || true
+          git diff --cached --quiet || (git commit -m "state" -q && git push -q)
