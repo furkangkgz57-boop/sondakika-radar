@@ -111,70 +111,88 @@ def category_of(text):
     return "SON DAKİKA"
 
 
-def make_card(photo_bytes, title, source):
-    """1080x1350 markalı haber kartı (JPEG bayt)."""
-    from PIL import Image, ImageDraw, ImageFilter, ImageOps
-    W, H, PH = 1080, 1350, 820
-    card = Image.new("RGB", (W, H), (8, 8, 10))
-    # Fotoğraf: üst bölüme doldurarak kırp
-    try:
-        photo = Image.open(io.BytesIO(photo_bytes)).convert("RGB")
-        photo = ImageOps.fit(photo, (W, PH), method=Image.LANCZOS, centering=(0.5, 0.4))
-    except Exception:
-        photo = Image.new("RGB", (W, PH), (40, 0, 6))
-    card.paste(photo, (0, 0))
-    # Alt kısma doğru kararan geçiş
-    grad = Image.new("L", (1, PH))
-    for y in range(PH):
-        a = 0 if y < PH * 0.45 else int(255 * ((y - PH * 0.45) / (PH * 0.55)) ** 1.4)
-        grad.putpixel((0, y), min(255, a))
-    shade = Image.new("RGB", (W, PH), (8, 8, 10))
-    card.paste(shade, (0, 0), grad.resize((W, PH)))
-    d = ImageDraw.Draw(card)
+def first_sentence(text, limit=120):
+    t = re.sub(r"\s+", " ", text or "").strip()
+    m = re.match(r"(.{30,%d}?[.!?])(\s|$)" % limit, t)
+    if m:
+        return m.group(1)
+    return (t[:limit].rsplit(" ", 1)[0] + "…") if len(t) > limit else t
 
-    # Üst sol: kategori etiketi
+
+def draw_layout(img, title, sub, bottom, transparent=False):
+    """Ortak haber düzeni (img RGBA, yerinde çizer): alt koyu geçiş, sol beyaz dikey şerit + logo + dikey marka/kategori,
+    altta kalın başlık ve özet cümle. bottom: yazının biteceği y (Instagram arayüzü için güvenli alan)."""
+    from PIL import Image, ImageDraw
+    W, H = img.size
+    # Alt kısma koyu geçiş
+    grad = Image.new("L", (1, H))
+    start = int(H * 0.42)
+    for y in range(H):
+        a = 0 if y < start else int(225 * min(1.0, ((y - start) / float(H - start)) ** 0.9))
+        grad.putpixel((0, y), a)
+    img.alpha_composite(Image.merge("RGBA", (Image.new("L", (W, H), 6),) * 3 + (grad.resize((W, H)),)))
+    d = ImageDraw.Draw(img)
+    # Sol beyaz şerit
+    sx0, sx1, logo_d = 34, 96, 132
+    top = int(H * 0.12)
+    d.rounded_rectangle((sx0, top + logo_d // 2, sx1, H - 64), radius=31, fill=(255, 255, 255, 245))
+    # Dikey yazı (aşağıdan yukarı): SON DAKİKA RADAR • KATEGORİ
     cat = category_of(title)
-    f_tag = _font("ExtraBold", 34)
-    tw = d.textlength(cat, font=f_tag)
-    d.rounded_rectangle((48, 48, 48 + tw + 64, 112), radius=14, fill=(227, 6, 19))
-    d.ellipse((66, 72, 82, 88), fill=(255, 255, 255))
-    d.text((94, 59), cat, font=f_tag, fill=(255, 255, 255))
-    # Üst sağ: logo
+    f_v = _font("ExtraBold", 26)
+    label_a, label_b = "SON DAKİKA RADAR  •  ", cat
+    tw = int(d.textlength(label_a + label_b, font=f_v)) + 8
+    txt = Image.new("RGBA", (tw, 40), (0, 0, 0, 0))
+    td = ImageDraw.Draw(txt)
+    td.text((0, 4), label_a, font=f_v, fill=(20, 20, 24, 255))
+    td.text((td.textlength(label_a, font=f_v), 4), label_b, font=f_v, fill=(227, 6, 19, 255))
+    txt = txt.rotate(90, expand=True)
+    img.alpha_composite(txt, (sx0 + (sx1 - sx0 - txt.width) // 2 + 1, H - 96 - txt.height))
+    # Logo (şeridin üstünde, beyaz halkalı daire)
     try:
-        logo = Image.open(os.path.join(HERE, "assets", "logo.png")).convert("RGB").resize((112, 112), Image.LANCZOS)
-        mask = Image.new("L", (112, 112), 0)
-        ImageDraw.Draw(mask).ellipse((0, 0, 111, 111), fill=255)
-        card.paste(logo, (W - 48 - 112, 36), mask)
+        logo = Image.open(os.path.join(HERE, "assets", "logo.png")).convert("RGB").resize((logo_d - 12, logo_d - 12), Image.LANCZOS)
+        cx = (sx0 + sx1) // 2
+        d.ellipse((cx - logo_d // 2, top, cx + logo_d // 2, top + logo_d), fill=(255, 255, 255, 255))
+        mask = Image.new("L", logo.size, 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, logo.width - 1, logo.height - 1), fill=255)
+        img.paste(logo, (cx - logo.width // 2, top + 6), mask)
     except Exception:
         pass
-
-    # Başlık: sığana kadar küçült (en fazla 5 satır)
+    # Başlık + özet
+    x0, max_w = 126, W - 126 - 56
     title = re.sub(r"\s+", " ", title).strip()
-    max_w = W - 2 * 72
-    for size in (78, 72, 66, 60, 56, 52, 48):
-        f_title = _font("ExtraBold", size)
-        lines = _wrap(d, title, f_title, max_w)
-        if len(lines) <= 5:
+    for size in (60, 56, 52, 48, 44, 40):
+        f_t = _font("ExtraBold", size)
+        tl = _wrap(d, title, f_t, max_w)
+        if len(tl) <= 4:
             break
-    lines = lines[:5]
-    line_h = int(size * 1.18)
-    block_h = line_h * len(lines)
-    y0 = min(PH - 40, H - 190 - block_h)
-    d.rectangle((48, y0 + 8, 58, y0 + block_h - 8), fill=(227, 6, 19))
-    for i, ln in enumerate(lines):
-        d.text((76, y0 + i * line_h), ln, font=f_title, fill=(255, 255, 255))
+    tl = tl[:4]
+    f_s = _font("SemiBold", max(30, int(size * 0.68)))
+    sl = _wrap(d, sub, f_s, max_w)[:3] if sub else []
+    lh_t, lh_s = int(size * 1.17), int(f_s.size * 1.3)
+    total = lh_t * len(tl) + (24 + lh_s * len(sl) if sl else 0)
+    y = bottom - total
+    for ln in tl:
+        d.text((x0, y), ln, font=f_t, fill=(255, 255, 255, 255))
+        y += lh_t
+    if sl:
+        y += 24
+        for ln in sl:
+            d.text((x0, y), ln, font=f_s, fill=(232, 232, 236, 255))
+            y += lh_s
 
-    # Alt bilgi
-    d.line((48, H - 120, W - 48, H - 120), fill=(60, 60, 66), width=2)
-    f_foot = _font("Bold", 30)
-    f_small = _font("SemiBold", 26)
-    d.text((48, H - 92), "SON DAKİKA RADAR", font=f_foot, fill=(255, 255, 255))
-    d.text((48 + d.textlength("SON DAKİKA RADAR", font=f_foot) + 16, H - 90), "• @sondakika.radar", font=f_small, fill=(170, 170, 178))
-    src = "Kaynak: %s" % source
-    d.text((W - 48 - d.textlength(src, font=f_small), H - 90), src, font=f_small, fill=(170, 170, 178))
 
+def make_card(photo_bytes, title, source, sub=""):
+    """1080x1350 gönderi kartı: fotoğraf tam ekran + ortak haber düzeni (JPEG bayt)."""
+    from PIL import Image, ImageOps
+    W, H = 1080, 1350
+    try:
+        photo = ImageOps.fit(Image.open(io.BytesIO(photo_bytes)).convert("RGB"), (W, H), method=Image.LANCZOS, centering=(0.5, 0.35))
+    except Exception:
+        photo = Image.new("RGB", (W, H), (40, 0, 6))
+    img = photo.convert("RGBA")
+    draw_layout(img, title, sub, bottom=H - 70)
     out = io.BytesIO()
-    card.save(out, "JPEG", quality=90, optimize=True, progressive=True)
+    img.convert("RGB").save(out, "JPEG", quality=90, optimize=True, progressive=True)
     return out.getvalue()
 
 
@@ -189,47 +207,11 @@ def ffmpeg_exe():
         return "ffmpeg"
 
 
-def make_reel_overlay(title, source, video_layout=False):
-    """1080x1920 saydam katman: kategori, logo, koyu geçiş, başlık, alt bilgi (Instagram arayüzünün kapatmadığı bölgede)."""
-    from PIL import Image, ImageDraw
-    W, H = 1080, 1920
-    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    # Alt yarıya koyu geçiş (yazı okunurluğu)
-    grad = Image.new("L", (1, H))
-    for y in range(H):
-        a = 0 if y < H * 0.42 else int(235 * min(1.0, (y - H * 0.42) / (H * 0.30)))
-        grad.putpixel((0, y), a)
-    ov.paste(Image.new("RGBA", (W, H), (6, 6, 8, 255)), (0, 0), grad.resize((W, H)))
-    d = ImageDraw.Draw(ov)
-    cat = category_of(title)
-    f_tag = _font("ExtraBold", 40)
-    tw = d.textlength(cat, font=f_tag)
-    d.rounded_rectangle((60, 150, 60 + tw + 76, 226), radius=16, fill=(227, 6, 19, 255))
-    d.ellipse((80, 179, 98, 197), fill=(255, 255, 255, 255))
-    d.text((112, 163), cat, font=f_tag, fill=(255, 255, 255, 255))
-    try:
-        logo = Image.open(os.path.join(HERE, "assets", "logo.png")).convert("RGB").resize((130, 130), Image.LANCZOS)
-        mask = Image.new("L", (130, 130), 0)
-        ImageDraw.Draw(mask).ellipse((0, 0, 129, 129), fill=255)
-        ov.paste(logo, (W - 60 - 130, 124), mask)
-    except Exception:
-        pass
-    title = re.sub(r"\s+", " ", title).strip()
-    max_w = 860  # sağdaki Instagram düğmelerine taşmasın
-    for size in (74, 68, 62, 56, 52, 48):
-        f_title = _font("ExtraBold", size)
-        lines = _wrap(d, title, f_title, max_w)
-        if len(lines) <= 5:
-            break
-    lines = lines[:5]
-    line_h = int(size * 1.18)
-    block_h = line_h * len(lines)
-    y0 = 1500 - block_h  # alt ~400 px açıklama/düğmelere kalır
-    d.rectangle((60, y0 + 8, 72, y0 + block_h - 8), fill=(227, 6, 19, 255))
-    for i, ln in enumerate(lines):
-        d.text((92, y0 + i * line_h), ln, font=f_title, fill=(255, 255, 255, 255))
-    f_small = _font("SemiBold", 32)
-    d.text((92, y0 + block_h + 24), "@sondakika.radar  •  Kaynak: %s" % source, font=f_small, fill=(190, 190, 198, 255))
+def make_reel_overlay(title, sub="", bottom=1500):
+    """1080x1920 saydam katman: ortak haber düzeni (Reels ve hikâye). Alt ~400 px Instagram düğmelerine bırakılır."""
+    from PIL import Image
+    ov = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+    draw_layout(ov, title, sub, bottom=bottom)
     out = io.BytesIO()
     ov.save(out, "PNG")
     return out.getvalue()
@@ -240,42 +222,6 @@ def _run_ffmpeg(args):
     r = subprocess.run([ffmpeg_exe(), "-y", "-hide_banner", "-loglevel", "error"] + args, capture_output=True, timeout=300)
     if r.returncode != 0:
         raise RuntimeError(r.stderr.decode(errors="replace")[-400:])
-
-
-def make_watermark(title, horizontal):
-    """1080x1920 saydam katman: sağ üstte marka (logo + SON DAKİKA RADAR). Yatay videoda üstteki boşluğa başlık."""
-    from PIL import Image, ImageDraw
-    W, H = 1080, 1920
-    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(ov)
-    f_brand = _font("ExtraBold", 30)
-    label = "SON DAKİKA RADAR"
-    lw = d.textlength(label, font=f_brand)
-    x1 = W - 56
-    d.rounded_rectangle((x1 - 104 - lw - 36, 150, x1 - 52, 202), radius=12, fill=(227, 6, 19, 235))
-    d.text((x1 - 104 - lw - 18, 158), label, font=f_brand, fill=(255, 255, 255, 255))
-    try:
-        logo = Image.open(os.path.join(HERE, "assets", "logo.png")).convert("RGB").resize((104, 104), Image.LANCZOS)
-        mask = Image.new("L", (104, 104), 0)
-        ImageDraw.Draw(mask).ellipse((0, 0, 103, 103), fill=255)
-        ov.paste(logo, (x1 - 104, 124), mask)
-    except Exception:
-        pass
-    if horizontal and title:
-        title = re.sub(r"\s+", " ", title).strip()
-        for size in (64, 58, 52, 48, 44):
-            f_t = _font("ExtraBold", size)
-            lines = _wrap(d, title, f_t, 940)
-            if len(lines) <= 4:
-                break
-        lines = lines[:4]
-        lh = int(size * 1.18)
-        y0 = 640 - lh * len(lines)
-        for k, ln in enumerate(lines):
-            d.text((70, y0 + k * lh), ln, font=f_t, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0, 200))
-    out = io.BytesIO()
-    ov.save(out, "PNG")
-    return out.getvalue()
 
 
 def _probe(path):
@@ -290,7 +236,7 @@ def _probe(path):
     return w, h, ("Audio:" in info)
 
 
-def make_reel(title, source, photo_bytes=None, video_bytes=None):
+def make_reel(title, source, photo_bytes=None, video_bytes=None, sub=""):
     """Reels: haber videosu olduğu gibi (dikeyse tam ekran, yataysa ortada + bulanık arka plan), sağ üstte marka. MP4 H.264+AAC."""
     import tempfile
     if not video_bytes:
@@ -302,10 +248,11 @@ def make_reel(title, source, photo_bytes=None, video_bytes=None):
         w, h, has_audio = _probe(src)
         horizontal = w / float(h) > 0.75
         with open(ovp, "wb") as f:
-            f.write(make_watermark(title, horizontal))
+            f.write(make_reel_overlay(title, sub))
         if horizontal:
-            fc = ("[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:6,eq=brightness=-0.12[bg];"
-                  "[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2[m];[m][1:v]overlay=0:0,scale=out_range=tv,format=yuv420p,setsar=1[v]")
+            # Yatay video: 4:5'lik orta bölüm büyük gösterilir, üst/alt bulanık doldurulur
+            fc = ("[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:6,eq=brightness=-0.15[bg];"
+                  "[b]scale=-2:1350,crop=1080:1350[fg];[bg][fg]overlay=0:200[m];[m][1:v]overlay=0:0,scale=out_range=tv,format=yuv420p,setsar=1[v]")
         else:
             fc = ("[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920[m];"
                   "[m][1:v]overlay=0:0,scale=out_range=tv,format=yuv420p,setsar=1[v]")
@@ -320,18 +267,18 @@ def make_reel(title, source, photo_bytes=None, video_bytes=None):
             return f.read()
 
 
-def make_story(photo_bytes, title, source):
-    """Hikâye görseli 1080x1920: haber fotoğrafı tam ekran + kategori, logo, başlık (Reels katmanıyla aynı tasarım)."""
+def make_story(photo_bytes, title, source, sub=""):
+    """Hikâye görseli 1080x1920: haber fotoğrafı tam ekran + ortak haber düzeni."""
     from PIL import Image, ImageOps
     W, H = 1080, 1920
     try:
         photo = ImageOps.fit(Image.open(io.BytesIO(photo_bytes)).convert("RGB"), (W, H), method=Image.LANCZOS, centering=(0.5, 0.35))
     except Exception:
         photo = Image.new("RGB", (W, H), (40, 0, 6))
-    ov = Image.open(io.BytesIO(make_reel_overlay(title, source))).convert("RGBA")
-    photo.paste(ov, (0, 0), ov)
+    img = photo.convert("RGBA")
+    draw_layout(img, title, sub, bottom=1620)
     out = io.BytesIO()
-    photo.save(out, "JPEG", quality=90, optimize=True)
+    img.convert("RGB").save(out, "JPEG", quality=90, optimize=True)
     return out.getvalue()
 
 
@@ -394,15 +341,16 @@ def enqueue(item_id, photo_bytes, title, body, source, now=None, kind="image", v
         return False
     os.makedirs(CARD_DIR, exist_ok=True)
     stem = "%s-%s" % (now.astimezone(TR).strftime("%Y%m%d%H%M"), re.sub(r"[^a-zA-Z0-9]", "", item_id)[:12])
+    sub = first_sentence(body)
     if kind == "reel":
         fname = stem + ".mp4"
-        data = make_reel(title, source, photo_bytes=photo_bytes, video_bytes=video_bytes)
+        data = make_reel(title, source, photo_bytes=photo_bytes, video_bytes=video_bytes, sub=sub)
     elif kind == "story":
         fname = stem + "-hikaye.jpg"
-        data = make_story(photo_bytes, title, source)
+        data = make_story(photo_bytes, title, source, sub)
     else:
         fname = stem + ".jpg"
-        data = make_card(photo_bytes, title, source)
+        data = make_card(photo_bytes, title, source, sub)
     with open(os.path.join(CARD_DIR, fname), "wb") as f:
         f.write(data)
     q["items"].append({"id": key, "kind": kind, "file": fname, "caption": make_caption(title, body, source), "created": now.isoformat()})
