@@ -29,9 +29,9 @@ TR = timezone(timedelta(hours=3))
 GRAPH = "https://graph.facebook.com/v24.0"
 REPO = os.environ.get("GITHUB_REPOSITORY", "furkangkgz57-boop/sondakika-radar")
 
-IG_MAX_PER_DAY = int(os.environ.get("IG_MAX_PER_DAY", "6"))
-IG_MIN_GAP_MIN = int(os.environ.get("IG_MIN_GAP_MIN", "120"))
-IG_MIN_SCORE = float(os.environ.get("IG_MIN_SCORE", "11"))
+IG_MAX_PER_DAY = int(os.environ.get("IG_MAX_PER_DAY", "10"))
+IG_MIN_GAP_MIN = int(os.environ.get("IG_MIN_GAP_MIN", "60"))
+IG_MIN_SCORE = float(os.environ.get("IG_MIN_SCORE", "9"))
 REELS_MAX_PER_DAY = int(os.environ.get("REELS_MAX_PER_DAY", "5"))
 REELS_MIN_GAP_MIN = int(os.environ.get("REELS_MIN_GAP_MIN", "120"))
 REELS_MIN_SCORE = float(os.environ.get("REELS_MIN_SCORE", "1"))
@@ -166,8 +166,8 @@ def draw_layout(img, title, sub, bottom, transparent=False):
         if len(tl) <= 4:
             break
     tl = tl[:4]
-    f_s = _font("SemiBold", max(30, int(size * 0.68)))
-    sl = _wrap(d, sub, f_s, max_w)[:3] if sub else []
+    f_s = _font("Bold", max(32, int(size * 0.74)))
+    sl = _wrap(d, sub, f_s, max_w)[:4] if sub else []
     lh_t, lh_s = int(size * 1.17), int(f_s.size * 1.3)
     total = lh_t * len(tl) + (24 + lh_s * len(sl) if sl else 0)
     y = bottom - total
@@ -177,11 +177,11 @@ def draw_layout(img, title, sub, bottom, transparent=False):
     if sl:
         y += 24
         for ln in sl:
-            d.text((x0, y), ln, font=f_s, fill=(232, 232, 236, 255))
+            d.text((x0, y), ln, font=f_s, fill=(255, 255, 255, 255))
             y += lh_s
 
 
-def make_card(photo_bytes, title, source, sub=""):
+def make_card(photo_bytes, title, source, sub="", swipe=True):
     """1080x1350 gönderi kartı: fotoğraf tam ekran + ortak haber düzeni (JPEG bayt)."""
     from PIL import Image, ImageOps
     W, H = 1080, 1350
@@ -190,9 +190,38 @@ def make_card(photo_bytes, title, source, sub=""):
     except Exception:
         photo = Image.new("RGB", (W, H), (40, 0, 6))
     img = photo.convert("RGBA")
-    draw_layout(img, title, sub, bottom=H - 70)
+    draw_layout(img, title, sub, bottom=H - 92)
+    if swipe:
+        from PIL import ImageDraw
+        d = ImageDraw.Draw(img)
+        f = _font("Bold", 24)
+        t = "FOTOĞRAFI KAYDIR  →"
+        d.text((W - 56 - d.textlength(t, font=f), H - 58), t, font=f, fill=(235, 235, 240, 255))
     out = io.BytesIO()
     img.convert("RGB").save(out, "JPEG", quality=90, optimize=True, progressive=True)
+    return out.getvalue()
+
+
+def make_clean_slide(photo_bytes):
+    """Kaydırmalı gönderinin 2. sayfası: yazısız fotoğraf (4:5), sol üstte küçük logo."""
+    from PIL import Image, ImageOps, ImageDraw
+    W, H = 1080, 1350
+    try:
+        photo = ImageOps.fit(Image.open(io.BytesIO(photo_bytes)).convert("RGB"), (W, H), method=Image.LANCZOS, centering=(0.5, 0.4))
+    except Exception:
+        photo = Image.new("RGB", (W, H), (40, 0, 6))
+    try:
+        logo = Image.open(os.path.join(HERE, "assets", "logo.png")).convert("RGB").resize((96, 96), Image.LANCZOS)
+        ring = Image.new("L", (108, 108), 0)
+        ImageDraw.Draw(ring).ellipse((0, 0, 107, 107), fill=255)
+        photo.paste(Image.new("RGB", (108, 108), (255, 255, 255)), (40, 40), ring)
+        mask = Image.new("L", (96, 96), 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, 95, 95), fill=255)
+        photo.paste(logo, (46, 46), mask)
+    except Exception:
+        pass
+    out = io.BytesIO()
+    photo.save(out, "JPEG", quality=90, optimize=True, progressive=True)
     return out.getvalue()
 
 
@@ -283,17 +312,11 @@ def make_story(photo_bytes, title, source, sub=""):
 
 
 def make_caption(title, body, source):
-    t = tr_lower(title + " " + body)
-    tags = ["#sondakika", "#haber", "#gündem"]
-    for pat, extra in TOPIC_TAGS:
-        if re.search(pat, t):
-            tags += extra
-            break
-    tags = list(dict.fromkeys(tags))[:5]
-    parts = ["🔴 " + title.strip(), ""]
+    """bpthaber tarzı sade açıklama: başlık + metin, en altta kaynak. Hashtag, bağlantı, 'takip et' yok."""
+    parts = [title.strip()]
     if body:
-        parts += [body.strip(), ""]
-    parts += ["📌 Kaynak: %s" % source, "🔔 Son dakika gelişmeler için takip et: @sondakika.radar", "", " ".join(tags)]
+        parts += ["", body.strip()]
+    parts += ["", "Kaynak: %s" % source]
     return "\n".join(parts)[:2100]
 
 
@@ -341,7 +364,7 @@ def enqueue(item_id, photo_bytes, title, body, source, now=None, kind="image", v
         return False
     os.makedirs(CARD_DIR, exist_ok=True)
     stem = "%s-%s" % (now.astimezone(TR).strftime("%Y%m%d%H%M"), re.sub(r"[^a-zA-Z0-9]", "", item_id)[:12])
-    sub = first_sentence(body)
+    sub = body if len(body) <= 220 else first_sentence(body, 200)
     if kind == "reel":
         fname = stem + ".mp4"
         data = make_reel(title, source, photo_bytes=photo_bytes, video_bytes=video_bytes, sub=sub)
@@ -351,9 +374,14 @@ def enqueue(item_id, photo_bytes, title, body, source, now=None, kind="image", v
     else:
         fname = stem + ".jpg"
         data = make_card(photo_bytes, title, source, sub)
+        with open(os.path.join(CARD_DIR, stem + "-2.jpg"), "wb") as f:
+            f.write(make_clean_slide(photo_bytes))
     with open(os.path.join(CARD_DIR, fname), "wb") as f:
         f.write(data)
-    q["items"].append({"id": key, "kind": kind, "file": fname, "caption": make_caption(title, body, source), "created": now.isoformat()})
+    entry = {"id": key, "kind": kind, "file": fname, "caption": make_caption(title, body, source), "created": now.isoformat()}
+    if kind == "image":
+        entry["files"] = [fname, stem + "-2.jpg"]
+    q["items"].append(entry)
     save_queue(q)
     return True
 
@@ -385,6 +413,25 @@ def upload_reel(token, cid, path):
         return {"error": e.read().decode(errors="replace")[:300]}
 
 
+def publish_carousel(token, ig_user, urls, caption):
+    children = []
+    for u in urls:
+        c = api("POST", "%s/media" % ig_user, {"image_url": u, "is_carousel_item": "true", "access_token": token})
+        if not c.get("id"):
+            return False, c
+        children.append(c["id"])
+    c = api("POST", "%s/media" % ig_user, {"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption, "access_token": token})
+    cid = c.get("id")
+    if not cid:
+        return False, c
+    for _ in range(20):
+        if api("GET", cid, {"fields": "status_code", "access_token": token}).get("status_code") == "FINISHED":
+            break
+        time.sleep(3)
+    p = api("POST", "%s/media_publish" % ig_user, {"creation_id": cid, "access_token": token})
+    return ("id" in p), p
+
+
 def publish_one(token, ig_user, media_url, caption, kind="image", local_path=None):
     if kind == "reel":
         params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true", "access_token": token}
@@ -413,9 +460,9 @@ def publish_one(token, ig_user, media_url, caption, kind="image", local_path=Non
     return ("id" in p), p
 
 
-def cleanup_cards(q, keep=16):
+def cleanup_cards(q, keep=30):
     files = sorted(f for f in os.listdir(CARD_DIR) if f.endswith((".jpg", ".mp4"))) if os.path.isdir(CARD_DIR) else []
-    pending = {i["file"] for i in q["items"]}
+    pending = {f for i in q["items"] for f in (i.get("files") or [i["file"]])}
     for f in files[:-keep]:
         if f not in pending:
             os.remove(os.path.join(CARD_DIR, f))
@@ -433,7 +480,11 @@ def publish_queue():
     remaining = []
     for it in q["items"]:
         url = "https://raw.githubusercontent.com/%s/main/ig/cards/%s" % (REPO, it["file"])
-        ok, resp = publish_one(token, ig_user, url, it["caption"], it.get("kind", "image"), os.path.join(CARD_DIR, it["file"]))
+        if it.get("files") and len(it["files"]) > 1:
+            urls = ["https://raw.githubusercontent.com/%s/main/ig/cards/%s" % (REPO, f) for f in it["files"]]
+            ok, resp = publish_carousel(token, ig_user, urls, it["caption"])
+        else:
+            ok, resp = publish_one(token, ig_user, url, it["caption"], it.get("kind", "image"), os.path.join(CARD_DIR, it["file"]))
         if ok:
             print("  ✓ Instagram'da paylaşıldı (%s): %s" % (it.get("kind", "image"), it["file"]))
             q["posted"].append({"id": it["id"], "kind": it.get("kind", "image"), "media": resp.get("id"), "at": datetime.now(timezone.utc).isoformat()})

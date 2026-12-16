@@ -361,7 +361,11 @@ def gemini_rewrite(it):
         "kaynakta olmayan bilgi ekleme, doğrulanmamışsa 'iddia' de. "
         "Başlık Türkçe cümle düzeninde olsun: sadece ilk harf ve özel isimler büyük, her kelime büyük harfle BAŞLAMASIN. "
         "JSON döndür: {\"title\": kısa çarpıcı başlık (en fazla 90 karakter, emoji yok), "
-        "\"body\": 2-3 cümlelik net özet (en fazla 450 karakter)}.\n\n"
+        "\"body\": 2-3 cümlelik net özet (en fazla 450 karakter), "
+        "\"ig_title\": Instagram kartı başlığı: haber birinin AÇIKLAMASI ise 'Ad Soyad: (konu hk.)' biçiminde "
+        "(ör. 'Vedat Işıkhan: (Asgari ücret hk.)'), değilse en fazla 70 karakterlik çarpıcı başlık, "
+        "\"ig_text\": Instagram kartı metni: açıklamaysa en çarpıcı sözü tırnak içinde aynen ver, değilse en önemli bilgiyi "
+        "veren 1-2 cümle (en fazla 200 karakter)}.\n\n"
         "BAŞLIK: %s\nMETİN: %s" % (it["title"], it["summary"][:2000])
     )
     body = json.dumps({
@@ -394,6 +398,8 @@ def compose(it):
     if tr_lower(body).startswith(tr_lower(title)[:40]):
         body = body[len(title):].strip(" .-–—:")
     it["_title"], it["_body"] = title.strip(), body
+    it["_ig_title"] = ((ai or {}).get("ig_title") or title).strip()
+    it["_ig_text"] = ((ai or {}).get("ig_text") or "").strip()
     emoji = pick_emoji(title + " " + body)
     e = lambda x: html.escape(x, quote=False)
     parts = ["🔴 #SONDAKİKA", "", "%s <b>%s</b>" % (emoji, e(title.strip()))]
@@ -477,7 +483,8 @@ def maybe_instagram(it, now):
         import ig
         bonus = ig.ig_bonus(it["title"] + " " + it.get("summary", "")[:300])
         total = it["score"] + bonus
-        title, body = it.get("_title") or it["title"], it.get("_body") or ""
+        title = it.get("_ig_title") or it.get("_title") or it["title"]
+        body = it.get("_ig_text") or it.get("_body") or ""
         photo = http_get(it["image"], timeout=30, binary=True)
         if total >= ig.IG_MIN_SCORE and ig.enqueue(it["id"], photo, title, body, it["source"], now):
             print("  ➕ Instagram gönderi kuyruğuna eklendi (puan %.1f + %d)" % (it["score"], bonus))
@@ -517,7 +524,7 @@ def instagram_reels(items, now, dry=False):
             return
         compose(it)
         video = http_get(it["video"], timeout=120, binary=True)
-        if ig.enqueue(it["id"], None, it.get("_title") or it["title"], it.get("_body") or "", it["source"], now, kind="reel", video_bytes=video):
+        if ig.enqueue(it["id"], None, it.get("_ig_title") or it.get("_title") or it["title"], it.get("_ig_text") or it.get("_body") or "", it["source"], now, kind="reel", video_bytes=video):
             print("  🎬 Reels kuyruğuna eklendi")
     except Exception as e:
         print("  ! Reels hazırlanamadı: %s" % e)
