@@ -1,13 +1,5 @@
 {
- "items": [
-  {
-   "id": "reel:tg-anadoluajansi-54607",
-   "kind": "reel",
-   "file": "202612161130-tganadoluaja.mp4",
-   "caption": "🔴 ABD Başkanı Trump ile Çin lideri Şi Miami'de bir araya geldi\n\nABD Başkanı Donald Trump ve Çin Devlet Başkanı Şi Cinping, Miami'de yaklaşık 2,5 saat süren basına kapalı bir görüşme gerçekleştirdi. İki ülke çip sektöründe işbirliği yapma hususunda anlaşırken, Şi Tayvan konusundaki tutumunu yineledi. Görüşme, Şi'nin bu yıl ABD'ye ikinci ziyareti ve liderlerin dördüncü buluşması oldu.\n\n📌 Kaynak: AA\n🔔 Son dakika gelişmeler için takip et: @sondakika.radar\n\n#sondakika #haber #gündem",
-   "created": "2026-12-16T08:30:54.636562+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -36,6 +28,12 @@
    "kind": "image",
    "media": "18061375433804950",
    "at": "2026-12-16T07:40:21.048662+00:00"
+  },
+  {
+   "id": "reel:tg-anadoluajansi-54607",
+   "kind": "reel",
+   "media": "18148864519720234",
+   "at": "2026-12-16T08:32:04.984969+00:00"
   }
  ]
 }
