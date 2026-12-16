@@ -39,7 +39,9 @@ TR = timezone(timedelta(hours=3))
 CHANNEL_TAG = "@sondakikaradar"
 
 MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN", "1"))     # bir turda en fazla
-MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "12"))    # günde en fazla (az ama öz)
+MAX_PER_DAY = int(os.environ.get("MAX_PER_DAY", "15"))    # günde en fazla (az ama öz)
+DAY_START_HOUR = 7                                        # gündüz yayını 07:00-24:00 arasına yayılır
+NIGHT_MAX = 2                                             # gece (00:00-07:00) en fazla bu kadar (yalnızca çok büyük haber)
 MIN_GAP_MIN = int(os.environ.get("MIN_GAP_MIN", "45"))    # iki haber arası en az dakika
 BREAKING_SCORE = 16.0                                     # bu puanın üstü beklemeden gider
 MAX_AGE_MIN = int(os.environ.get("MAX_AGE_MIN", "120"))   # bundan eski haber atılmaz
@@ -66,6 +68,8 @@ RSS_SOURCES = [
 # Herkese açık, resmi/doğrulanmış Telegram kanalları (video buradan gelir)
 TG_SOURCES = [
     ("AA", "anadoluajansi", 1.5),
+    ("TRT Haber", "trthaberdijital", 1.4),
+    ("İHA", "ihacomtr", 1.2),
 ]
 
 # Önem kelimeleri -> puan
@@ -466,28 +470,57 @@ def send_post(it, text):
 # INSTAGRAM (yalnızca en güçlü, fotoğraflı haberler; kart ig.py ile çizilir, paylaşım ig.py --publish)
 # --------------------------------------------------------------------------
 def maybe_instagram(it, now):
-    """Videolu haber -> Reels. Fotoğraflı güçlü haber -> önce Reels kotası, doluysa normal gönderi (aynı haber iki kez paylaşılmaz)."""
-    if not os.environ.get("IG_ACCESS_TOKEN") or not (it.get("image") or it.get("video")):
+    """Telegram'a atılan güçlü, fotoğraflı haber -> Instagram gönderisi (kart); kotası varsa hikâye de olur."""
+    if not os.environ.get("IG_ACCESS_TOKEN") or not it.get("image"):
         return
     try:
         import ig
         bonus = ig.ig_bonus(it["title"] + " " + it.get("summary", "")[:300])
         total = it["score"] + bonus
         title, body = it.get("_title") or it["title"], it.get("_body") or ""
-        photo = http_get(it["image"], timeout=30, binary=True) if it.get("image") else None
-        video = None
-        if it.get("video"):
-            try:
-                video = http_get(it["video"], timeout=90, binary=True)
-            except Exception:
-                video = None
-        if (video or photo) and total >= ig.REELS_MIN_SCORE and ig.enqueue(it["id"], photo, title, body, it["source"], now, kind="reel", video_bytes=video):
-            print("  🎬 Reels kuyruğuna eklendi (%s, puan %.1f + %d)" % ("video" if video else "fotoğraf", it["score"], bonus))
-            return
-        if photo and total >= ig.IG_MIN_SCORE and ig.enqueue(it["id"], photo, title, body, it["source"], now):
+        photo = http_get(it["image"], timeout=30, binary=True)
+        if total >= ig.IG_MIN_SCORE and ig.enqueue(it["id"], photo, title, body, it["source"], now):
             print("  ➕ Instagram gönderi kuyruğuna eklendi (puan %.1f + %d)" % (it["score"], bonus))
+        if total >= ig.IG_MIN_SCORE - 3 and ig.enqueue(it["id"], photo, title, body, it["source"], now, kind="story"):
+            print("  📖 Instagram hikâye kuyruğuna eklendi")
     except Exception as e:
         print("  ! Instagram içeriği hazırlanamadı: %s" % e)
+
+
+def instagram_reels(items, now, dry=False):
+    """Resmî kanallardaki (AA, TRT Haber, İHA) yeni haber videolarından en iyisini Reels yapar (Telegram'dan bağımsız)."""
+    if not os.environ.get("IG_ACCESS_TOKEN"):
+        return
+    try:
+        import ig
+        q = ig.load_queue()
+        if not ig.can_queue(now, q, "reel"):
+            return
+        done = {x["id"] for x in q["items"] + q["posted"]}
+        cands = []
+        for it in items:
+            if not it.get("video") or is_junk(it["title"]) or ("reel:" + it["id"]) in done:
+                continue
+            if not it.get("date") or now - it["date"] > timedelta(hours=12):
+                continue
+            age_h = (now - it["date"]).total_seconds() / 3600
+            # yeni video öne geçer (saat başına 0,5 puan düşer)
+            total = it["score"] + ig.ig_bonus(it["title"] + " " + it.get("summary", "")[:300]) - 0.5 * age_h
+            if total >= ig.REELS_MIN_SCORE:
+                cands.append((total, it))
+        if not cands:
+            return
+        cands.sort(key=lambda x: x[0], reverse=True)
+        total, it = cands[0]
+        print("\n🎬 Reels adayı (%.1f, %s): %s" % (total, it["source"], it["title"][:90]))
+        if dry:
+            return
+        compose(it)
+        video = http_get(it["video"], timeout=120, binary=True)
+        if ig.enqueue(it["id"], None, it.get("_title") or it["title"], it.get("_body") or "", it["source"], now, kind="reel", video_bytes=video):
+            print("  🎬 Reels kuyruğuna eklendi")
+    except Exception as e:
+        print("  ! Reels hazırlanamadı: %s" % e)
 
 
 # --------------------------------------------------------------------------
@@ -546,7 +579,7 @@ def main():
     state = load_state()
     today = now.astimezone(TR).strftime("%Y-%m-%d")
     if state.get("day") != today:
-        state["day"], state["day_count"] = today, 0
+        state["day"], state["day_count"], state["night_count"] = today, 0, 0
 
     items = []
     for name, url, w in RSS_SOURCES:
@@ -565,6 +598,22 @@ def main():
     for it in fresh[:8]:
         print("  %5.1f  [%s x%d] %s%s" % (it["score"], it["source"], it["sources_count"], it["title"][:90],
                                         " 🎥" if it["video"] else (" 🖼" if it["image"] else "")))
+
+    # Kota güne yayılır: 07:00'den itibaren saat ilerledikçe hak açılır (sabah hepsi bitmesin, akşam da haber gitsin).
+    local = now.astimezone(TR)
+    night = local.hour < DAY_START_HOUR
+    if picked:
+        if night:
+            if state.get("night_count", 0) >= NIGHT_MAX or picked[0]["score"] < BREAKING_SCORE:
+                print("Gece: yalnızca çok büyük haber (en fazla %d)." % NIGHT_MAX)
+                picked = []
+        else:
+            elapsed = (local.hour - DAY_START_HOUR) + local.minute / 60.0
+            allowed = 1 + int(MAX_PER_DAY * elapsed / (24 - DAY_START_HOUR))
+            day_used = state["day_count"] - state.get("night_count", 0)
+            if day_used >= allowed and picked[0]["score"] < BREAKING_SCORE:
+                print("Kota güne yayılıyor: şu ana kadar %d hak, %d kullanıldı." % (allowed, day_used))
+                picked = []
 
     last = state.get("last_post_at")
     if picked and last and picked[0]["score"] < BREAKING_SCORE:
@@ -589,10 +638,14 @@ def main():
             state["day_count"] += 1
             state["posted"].append({"id": it["id"], "title": it["title"], "at": now.isoformat()})
             state["last_post_at"] = now.isoformat()
+            if now.astimezone(TR).hour < DAY_START_HOUR:
+                state["night_count"] = state.get("night_count", 0) + 1
             print("  ✓ gönderildi")
         else:
             print("  ✗ HATA: %s" % r)
         time.sleep(3)
+
+    instagram_reels(items, now, dry)
 
     if not dry:
         # Atılan ama çok benzer olanlar da tekrar denenmesin diye seçilenleri kaydettik

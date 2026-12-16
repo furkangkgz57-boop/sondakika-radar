@@ -32,9 +32,11 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "furkangkgz57-boop/sondakika-radar")
 IG_MAX_PER_DAY = int(os.environ.get("IG_MAX_PER_DAY", "6"))
 IG_MIN_GAP_MIN = int(os.environ.get("IG_MIN_GAP_MIN", "120"))
 IG_MIN_SCORE = float(os.environ.get("IG_MIN_SCORE", "11"))
-REELS_MAX_PER_DAY = int(os.environ.get("REELS_MAX_PER_DAY", "4"))
-REELS_MIN_GAP_MIN = int(os.environ.get("REELS_MIN_GAP_MIN", "150"))
-REELS_MIN_SCORE = float(os.environ.get("REELS_MIN_SCORE", "9"))
+REELS_MAX_PER_DAY = int(os.environ.get("REELS_MAX_PER_DAY", "5"))
+REELS_MIN_GAP_MIN = int(os.environ.get("REELS_MIN_GAP_MIN", "120"))
+REELS_MIN_SCORE = float(os.environ.get("REELS_MIN_SCORE", "1"))
+STORY_MAX_PER_DAY = int(os.environ.get("STORY_MAX_PER_DAY", "3"))
+STORY_MIN_GAP_MIN = int(os.environ.get("STORY_MIN_GAP_MIN", "180"))
 
 # Instagram'da keşfete düşme şansı yüksek, herkesin cebini/hayatını ilgilendiren konular (ek puan)
 IG_PRIORITY = {
@@ -240,40 +242,97 @@ def _run_ffmpeg(args):
         raise RuntimeError(r.stderr.decode(errors="replace")[-400:])
 
 
+def make_watermark(title, horizontal):
+    """1080x1920 saydam katman: sağ üstte marka (logo + SON DAKİKA RADAR). Yatay videoda üstteki boşluğa başlık."""
+    from PIL import Image, ImageDraw
+    W, H = 1080, 1920
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    f_brand = _font("ExtraBold", 30)
+    label = "SON DAKİKA RADAR"
+    lw = d.textlength(label, font=f_brand)
+    x1 = W - 56
+    d.rounded_rectangle((x1 - 104 - lw - 36, 150, x1 - 52, 202), radius=12, fill=(227, 6, 19, 235))
+    d.text((x1 - 104 - lw - 18, 158), label, font=f_brand, fill=(255, 255, 255, 255))
+    try:
+        logo = Image.open(os.path.join(HERE, "assets", "logo.png")).convert("RGB").resize((104, 104), Image.LANCZOS)
+        mask = Image.new("L", (104, 104), 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, 103, 103), fill=255)
+        ov.paste(logo, (x1 - 104, 124), mask)
+    except Exception:
+        pass
+    if horizontal and title:
+        title = re.sub(r"\s+", " ", title).strip()
+        for size in (64, 58, 52, 48, 44):
+            f_t = _font("ExtraBold", size)
+            lines = _wrap(d, title, f_t, 940)
+            if len(lines) <= 4:
+                break
+        lines = lines[:4]
+        lh = int(size * 1.18)
+        y0 = 640 - lh * len(lines)
+        for k, ln in enumerate(lines):
+            d.text((70, y0 + k * lh), ln, font=f_t, fill=(255, 255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0, 200))
+    out = io.BytesIO()
+    ov.save(out, "PNG")
+    return out.getvalue()
+
+
+def _probe(path):
+    import subprocess
+    r = subprocess.run([ffmpeg_exe(), "-hide_banner", "-i", path], capture_output=True, timeout=60)
+    info = r.stderr.decode(errors="replace")
+    m = re.search(r"Video:.*?(\d{2,5})x(\d{2,5})", info)
+    w, h = (int(m.group(1)), int(m.group(2))) if m else (1920, 1080)
+    rot = re.search(r"rotate\s*:\s*(-?\d+)|rotation of (-?\d+)", info)
+    if rot and abs(int(rot.group(1) or rot.group(2))) in (90, 270):
+        w, h = h, w
+    return w, h, ("Audio:" in info)
+
+
 def make_reel(title, source, photo_bytes=None, video_bytes=None):
-    """Reels videosu (MP4, H.264 + AAC, 1080x1920). Video varsa onu, yoksa fotoğrafı yakınlaşan görüntüye çevirir."""
+    """Reels: haber videosu olduğu gibi (dikeyse tam ekran, yataysa ortada + bulanık arka plan), sağ üstte marka. MP4 H.264+AAC."""
     import tempfile
+    if not video_bytes:
+        raise ValueError("Reels yalnızca gerçek haber videosuyla üretilir")
     with tempfile.TemporaryDirectory() as tmp:
-        ovp, outp = os.path.join(tmp, "ov.png"), os.path.join(tmp, "out.mp4")
+        src, ovp, outp = os.path.join(tmp, "src.mp4"), os.path.join(tmp, "ov.png"), os.path.join(tmp, "out.mp4")
+        with open(src, "wb") as f:
+            f.write(video_bytes)
+        w, h, has_audio = _probe(src)
+        horizontal = w / float(h) > 0.75
         with open(ovp, "wb") as f:
-            f.write(make_reel_overlay(title, source))
-        enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", "-r", "30",
-               "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", outp]
-        if video_bytes:
-            src = os.path.join(tmp, "src.mp4")
-            with open(src, "wb") as f:
-                f.write(video_bytes)
-            fc = ("[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=24:6[bg];"
-                  "[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2-260[m];[m][1:v]overlay=0:0,scale=out_range=tv,format=yuv420p,setsar=1[v]")
-            try:
-                _run_ffmpeg(["-i", src, "-i", ovp, "-filter_complex", fc, "-map", "[v]", "-map", "0:a:0", "-t", "59", "-shortest"] + enc)
-            except RuntimeError:  # sessiz video: boş ses izi ekle
-                _run_ffmpeg(["-i", src, "-i", ovp, "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-filter_complex", fc,
-                             "-map", "[v]", "-map", "2:a", "-t", "59", "-shortest"] + enc)
+            f.write(make_watermark(title, horizontal))
+        if horizontal:
+            fc = ("[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=28:6,eq=brightness=-0.12[bg];"
+                  "[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2[m];[m][1:v]overlay=0:0,scale=out_range=tv,format=yuv420p,setsar=1[v]")
         else:
-            src = os.path.join(tmp, "src.jpg")
-            from PIL import Image
-            try:
-                Image.open(io.BytesIO(photo_bytes)).convert("RGB").save(src, "JPEG", quality=92)
-            except Exception:
-                Image.new("RGB", (1080, 1920), (40, 0, 6)).save(src, "JPEG")
-            fc = ("[0:v]scale=1350:2400:force_original_aspect_ratio=increase,crop=1350:2400,"
-                  "zoompan=z='min(zoom+0.0009,1.18)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=270:s=1080x1920:fps=30[bg];"
-                  "[bg][1:v]overlay=0:0,scale=out_range=tv,format=yuv420p,setsar=1[v]")
+            fc = ("[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920[m];"
+                  "[m][1:v]overlay=0:0,scale=out_range=tv,format=yuv420p,setsar=1[v]")
+        enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
+               "-movflags", "+faststart", "-t", "90", outp]
+        if has_audio:
+            _run_ffmpeg(["-i", src, "-i", ovp, "-filter_complex", fc, "-map", "[v]", "-map", "0:a:0"] + enc)
+        else:
             _run_ffmpeg(["-i", src, "-i", ovp, "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-filter_complex", fc,
-                         "-map", "[v]", "-map", "2:a", "-t", "9"] + enc)
+                         "-map", "[v]", "-map", "2:a", "-shortest"] + enc)
         with open(outp, "rb") as f:
             return f.read()
+
+
+def make_story(photo_bytes, title, source):
+    """Hikâye görseli 1080x1920: haber fotoğrafı tam ekran + kategori, logo, başlık (Reels katmanıyla aynı tasarım)."""
+    from PIL import Image, ImageOps
+    W, H = 1080, 1920
+    try:
+        photo = ImageOps.fit(Image.open(io.BytesIO(photo_bytes)).convert("RGB"), (W, H), method=Image.LANCZOS, centering=(0.5, 0.35))
+    except Exception:
+        photo = Image.new("RGB", (W, H), (40, 0, 6))
+    ov = Image.open(io.BytesIO(make_reel_overlay(title, source))).convert("RGBA")
+    photo.paste(ov, (0, 0), ov)
+    out = io.BytesIO()
+    photo.save(out, "JPEG", quality=90, optimize=True)
+    return out.getvalue()
 
 
 def make_caption(title, body, source):
@@ -314,7 +373,9 @@ def can_queue(now, q, kind="image"):
     local = now.astimezone(TR)
     if local.hour < 8:
         return False
-    max_day, gap = (REELS_MAX_PER_DAY, REELS_MIN_GAP_MIN) if kind == "reel" else (IG_MAX_PER_DAY, IG_MIN_GAP_MIN)
+    max_day, gap = {"reel": (REELS_MAX_PER_DAY, REELS_MIN_GAP_MIN), "story": (STORY_MAX_PER_DAY, STORY_MIN_GAP_MIN)}.get(kind, (IG_MAX_PER_DAY, IG_MIN_GAP_MIN))
+    if kind == "story" and not (9 <= local.hour < 23):
+        return False
     today = local.strftime("%Y-%m-%d")
     stamps = [p["at"] for p in q["posted"] if p.get("kind", "image") == kind] + [i["created"] for i in q["items"] if i.get("kind", "image") == kind]
     if sum(1 for s in stamps if datetime.fromisoformat(s).astimezone(TR).strftime("%Y-%m-%d") == today) >= max_day:
@@ -336,6 +397,9 @@ def enqueue(item_id, photo_bytes, title, body, source, now=None, kind="image", v
     if kind == "reel":
         fname = stem + ".mp4"
         data = make_reel(title, source, photo_bytes=photo_bytes, video_bytes=video_bytes)
+    elif kind == "story":
+        fname = stem + "-hikaye.jpg"
+        data = make_story(photo_bytes, title, source)
     else:
         fname = stem + ".jpg"
         data = make_card(photo_bytes, title, source)
@@ -376,6 +440,8 @@ def upload_reel(token, cid, path):
 def publish_one(token, ig_user, media_url, caption, kind="image", local_path=None):
     if kind == "reel":
         params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true", "access_token": token}
+    elif kind == "story":
+        params = {"media_type": "STORIES", "image_url": media_url, "access_token": token}
     else:
         params = {"image_url": media_url, "caption": caption, "access_token": token}
     c = api("POST", "%s/media" % ig_user, params)
