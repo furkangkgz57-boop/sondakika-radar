@@ -1,33 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:8fde6b622db79fe6",
-   "kind": "image",
-   "file": "202612162310-8fde6b622db7.jpg",
-   "caption": "🔴 Bakan Işıkhan'dan asgari ücret görüşmeleri hakkında açıklama\n\nÇalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, asgari ücret belirleme sürecine ilişkin açıklamalarda bulundu. Görüşmelerin devam ettiğini belirten Işıkhan, hedeflerinin çalışan ve işverenleri en uygun noktada buluşturmak olduğunu ifade etti.\n\n📌 Kaynak: CNN Türk\n🔔 Son dakika gelişmeler için takip et: @sondakika.radar\n\n#sondakika #haber #gündem #asgariücret #zam",
-   "created": "2026-12-16T20:10:29.722053+00:00",
-   "tries": 2
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70183",
-   "kind": "reel",
-   "file": "202612162310-tgtrthaberdi.mp4",
-   "caption": "🔴 Malatya'nın Pütürge ilçesinde 4,7 büyüklüğünde deprem meydana geldi\n\ni. Malatya Valisi Abdullah Erin, sarsıntı sonrası bölgeye ulaşan herhangi bir olumsuz ihbar olmadığını ve ekiplerin saha tarama çalışmalarını sürdürdüğünü açıkladı\n\n📌 Kaynak: TRT Haber\n🔔 Son dakika gelişmeler için takip et: @sondakika.radar\n\n#sondakika #haber #gündem #deprem #afad",
-   "created": "2026-12-16T20:10:29.722053+00:00",
-   "tries": 2
-  },
-  {
-   "id": "image:dca0e091ef8d2d78",
-   "kind": "image",
-   "file": "202612162036-yeniformat.jpg",
-   "files": [
-    "202612162036-yeniformat.jpg",
-    "202612162036-yeniformat-2.jpg"
-   ],
-   "caption": "Dört ilde kar engeli\n\nHakkari, Sivas, Ordu ve Giresun'da olumsuz hava koşulları nedeniyle 17 Aralık Perşembe günü bazı ilçe ve okullarda eğitime bir gün ara verildi.\n\nKaynak: Habertürk",
-   "created": "2026-12-16T20:36:12.342387+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -62,6 +34,18 @@
    "kind": "reel",
    "media": "18148864519720234",
    "at": "2026-12-16T08:32:04.984969+00:00"
+  },
+  {
+   "id": "image:8fde6b622db79fe6",
+   "kind": "image",
+   "media": "17996396709078418",
+   "at": "2026-12-16T20:37:13.270421+00:00"
+  },
+  {
+   "id": "image:dca0e091ef8d2d78",
+   "kind": "image",
+   "media": "18143261863632314",
+   "at": "2026-12-16T20:37:32.678199+00:00"
   }
  ]
 }
