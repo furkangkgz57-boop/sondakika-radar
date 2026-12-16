@@ -1,13 +1,5 @@
 {
- "items": [
-  {
-   "id": "reel:d711865c2ecad729",
-   "kind": "reel",
-   "file": "202612160853-d711865c2eca.mp4",
-   "caption": "🔴 Hatay'ın Kırıkhan ilçesinde deprem meydana geldi\n\nHatay'ın Kırıkhan ilçesinde Richter ölçeğine göre 3.9 büyüklüğünde bir deprem kaydedildi. Sarsıntının ardından bölgedeki hasar durumuna ilişkin henüz resmi bir açıklama yapılmadı.\n\n📌 Kaynak: CNN Türk\n🔔 Son dakika gelişmeler için takip et: @sondakika.radar\n\n#sondakika #haber #gündem #deprem #afad",
-   "created": "2026-12-16T05:53:30.979387+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -24,6 +16,12 @@
    "kind": "reel",
    "media": "18031907921873727",
    "at": "2026-12-15T22:38:12.697543+00:00"
+  },
+  {
+   "id": "reel:d711865c2ecad729",
+   "kind": "reel",
+   "media": "18085652339447744",
+   "at": "2026-12-16T05:55:14.959477+00:00"
   }
  ]
 }
