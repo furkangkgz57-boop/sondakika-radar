@@ -1,17 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:tg-anadoluajansi-54641",
-   "kind": "image",
-   "file": "202612171424-tganadoluaja.jpg",
-   "caption": "Konya-İstanbul YHT hattında 12 yıl\n\nKonya-İstanbul Yüksek Hızlı Tren hattı, hizmete girdiği günden bu yana 13 milyon 991 bin yolcuyu taşıdı.\n\nKaynak: AA",
-   "created": "2026-12-17T11:24:22.685781+00:00",
-   "files": [
-    "202612171424-tganadoluaja.jpg",
-    "202612171424-tganadoluaja-2.jpg"
-   ]
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -100,6 +88,12 @@
    "kind": "reel",
    "media": "18138707044665882",
    "at": "2026-12-17T10:55:42.367804+00:00"
+  },
+  {
+   "id": "image:tg-anadoluajansi-54641",
+   "kind": "image",
+   "media": "18493597111116355",
+   "at": "2026-12-17T11:25:54.939954+00:00"
   }
  ]
 }
