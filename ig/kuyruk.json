@@ -1,17 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:tg-anadoluajansi-54649",
-   "kind": "image",
-   "file": "202612171725-tganadoluaja.jpg",
-   "caption": "Esad Hasan Şeybani: (İsrail'in saldırıları hk.)\n\n\"Bugün Suriye'nin güneyinde göz yumulan şeyin artçı etkileri tüm dünyayı saracaktır.\"\n\nKaynak: AA",
-   "created": "2026-12-17T14:25:42.656795+00:00",
-   "files": [
-    "202612171725-tganadoluaja.jpg",
-    "202612171725-tganadoluaja-2.jpg"
-   ]
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -124,6 +112,12 @@
    "kind": "reel",
    "media": "18097858301498793",
    "at": "2026-12-17T13:42:21.687686+00:00"
+  },
+  {
+   "id": "image:tg-anadoluajansi-54649",
+   "kind": "image",
+   "media": "18361449622171702",
+   "at": "2026-12-17T14:26:59.073675+00:00"
   }
  ]
 }
