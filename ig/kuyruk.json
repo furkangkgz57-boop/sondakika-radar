@@ -1,24 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:47d443cd4904f3e7",
-   "kind": "image",
-   "file": "202612170902-47d443cd4904.jpg",
-   "caption": "Merkez Bankası'ndan faiz indirimi\n\nTürkiye Cumhuriyet Merkez Bankası, reeskont ve avans faiz oranlarını düşürdü.\n\nKaynak: AA",
-   "created": "2026-12-17T06:02:07.493368+00:00",
-   "files": [
-    "202612170902-47d443cd4904.jpg",
-    "202612170902-47d443cd4904-2.jpg"
-   ]
-  },
-  {
-   "id": "story:47d443cd4904f3e7",
-   "kind": "story",
-   "file": "202612170902-47d443cd4904-hikaye.jpg",
-   "caption": "Merkez Bankası'ndan faiz indirimi\n\nTürkiye Cumhuriyet Merkez Bankası, reeskont ve avans faiz oranlarını düşürdü.\n\nKaynak: AA",
-   "created": "2026-12-17T06:02:07.493368+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -65,6 +46,18 @@
    "kind": "image",
    "media": "18143261863632314",
    "at": "2026-12-16T20:37:32.678199+00:00"
+  },
+  {
+   "id": "image:47d443cd4904f3e7",
+   "kind": "image",
+   "media": "18093697256704146",
+   "at": "2026-12-17T06:03:26.948784+00:00"
+  },
+  {
+   "id": "story:47d443cd4904f3e7",
+   "kind": "story",
+   "media": "18104344229419329",
+   "at": "2026-12-17T06:03:33.767964+00:00"
   }
  ]
 }
