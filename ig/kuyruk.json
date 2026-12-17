@@ -1,17 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:e8ea49b39989a5f5",
-   "kind": "image",
-   "file": "202612171048-e8ea49b39989.jpg",
-   "caption": "Ömer Çelik: (Suriye'ye yönelik saldırılar hk.)\n\nSuriye'nin egemenliğine dönük saldırılar kabul edilemez. Bu saldırılar aynı zamanda Suriye'nin istikrar ve barışını da hedef almaktadır.\n\nKaynak: TRT Haber",
-   "created": "2026-12-17T07:48:00.822057+00:00",
-   "files": [
-    "202612171048-e8ea49b39989.jpg",
-    "202612171048-e8ea49b39989-2.jpg"
-   ]
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -70,6 +58,12 @@
    "kind": "story",
    "media": "18104344229419329",
    "at": "2026-12-17T06:03:33.767964+00:00"
+  },
+  {
+   "id": "image:e8ea49b39989a5f5",
+   "kind": "image",
+   "media": "18140485882677063",
+   "at": "2026-12-17T07:49:29.434263+00:00"
   }
  ]
 }
