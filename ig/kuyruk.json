@@ -6,18 +6,7 @@
    "file": "202612171922-tgihacomtr38.mp4",
    "caption": "Düzce'de mobilya mağazasına otomobil girdi\n\nDüzce Çoban Kavşağı'nda takla atarak bir mobilya mağazasına giren otomobilin kaza anı güvenlik kameralarına yansıdı.\n\nKaynak: İHA",
    "created": "2026-12-17T16:22:24.989393+00:00",
-   "tries": 1
-  },
-  {
-   "id": "image:9b32045d7299db2c",
-   "kind": "image",
-   "file": "202612172005-9b32045d7299.jpg",
-   "caption": "75 BM üyesi ülkeden İsrail'e Suriye çağrısı\n\n75 BM üyesi ülke ve kuruluş, İsrail'e Suriye'nin güneyindeki işgali sonlandırmayı amaçlayan 1974 tarihli Kuvvetlerin Ayrıştırılması Anlaşması'na bütünüyle uyma çağrısı yaptı.\n\nKaynak: AA",
-   "created": "2026-12-17T17:05:21.466350+00:00",
-   "files": [
-    "202612172005-9b32045d7299.jpg",
-    "202612172005-9b32045d7299-2.jpg"
-   ]
+   "tries": 2
   }
  ],
  "posted": [
@@ -138,6 +127,12 @@
    "kind": "image",
    "media": "18361449622171702",
    "at": "2026-12-17T14:26:59.073675+00:00"
+  },
+  {
+   "id": "image:9b32045d7299db2c",
+   "kind": "image",
+   "media": "18028663688706861",
+   "at": "2026-12-17T17:06:49.760255+00:00"
   }
  ]
 }
