@@ -1,17 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:ea90607cdc52e80f",
-   "kind": "image",
-   "file": "202612171539-ea90607cdc52.jpg",
-   "caption": "İngiltere Merkez Bankası faiz kararını açıkladı\n\nİngiltere Merkez Bankası, politika faizini yüzde 4 seviyesinde sabit bıraktı.\n\nKaynak: CNN Türk",
-   "created": "2026-12-17T12:39:13.846907+00:00",
-   "files": [
-    "202612171539-ea90607cdc52.jpg",
-    "202612171539-ea90607cdc52-2.jpg"
-   ]
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -106,6 +94,12 @@
    "kind": "image",
    "media": "18493597111116355",
    "at": "2026-12-17T11:25:54.939954+00:00"
+  },
+  {
+   "id": "image:ea90607cdc52e80f",
+   "kind": "image",
+   "media": "18362065645170564",
+   "at": "2026-12-17T12:40:30.830250+00:00"
   }
  ]
 }
