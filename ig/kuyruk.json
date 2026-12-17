@@ -1,13 +1,5 @@
 {
- "items": [
-  {
-   "id": "reel:tg-trthaberdijital-70206",
-   "kind": "reel",
-   "file": "202612172108-tgtrthaberdi.mp4",
-   "caption": "Furkan Ubeyde Çamoğlu'nun İsrail maçı sonrası namaz kılması gündem oldu\n\nAvrupa şampiyonu milli tekvandocu Furkan Ubeyde Çamoğlu, İsrailli rakibiyle yaptığı müsabakanın ardından seccade üzerinde namaz kıldı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-17T18:08:37.142133+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -132,6 +124,12 @@
    "kind": "image",
    "media": "18028663688706861",
    "at": "2026-12-17T17:06:49.760255+00:00"
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70206",
+   "kind": "reel",
+   "media": "18658568074021832",
+   "at": "2026-12-17T18:10:32.757427+00:00"
   }
  ]
 }
