@@ -1,24 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:dfe71f00f494be10",
-   "kind": "image",
-   "file": "202612171310-dfe71f00f494.jpg",
-   "caption": "MSB: (S-400 ve F-35 süreci hk.)\n\nS-400 devir işlemlerinin tamamlanmasının ardından CAATSA yaptırımlarının kaldırılması ve F-35 tedarikinin önündeki engellerin aşılması süreci eş zamanlı yürütülebilir.\n\nKaynak: Hürriyet",
-   "created": "2026-12-17T10:10:47.880842+00:00",
-   "files": [
-    "202612171310-dfe71f00f494.jpg",
-    "202612171310-dfe71f00f494-2.jpg"
-   ]
-  },
-  {
-   "id": "story:dfe71f00f494be10",
-   "kind": "story",
-   "file": "202612171310-dfe71f00f494-hikaye.jpg",
-   "caption": "MSB: (S-400 ve F-35 süreci hk.)\n\nS-400 devir işlemlerinin tamamlanmasının ardından CAATSA yaptırımlarının kaldırılması ve F-35 tedarikinin önündeki engellerin aşılması süreci eş zamanlı yürütülebilir.\n\nKaynak: Hürriyet",
-   "created": "2026-12-17T10:10:47.880842+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -89,6 +70,18 @@
    "kind": "reel",
    "media": "17985747282156513",
    "at": "2026-12-17T08:36:40.090011+00:00"
+  },
+  {
+   "id": "image:dfe71f00f494be10",
+   "kind": "image",
+   "media": "18093646118703332",
+   "at": "2026-12-17T10:11:30.208093+00:00"
+  },
+  {
+   "id": "story:dfe71f00f494be10",
+   "kind": "story",
+   "media": "18020517158987265",
+   "at": "2026-12-17T10:11:40.233164+00:00"
   }
  ]
 }
