@@ -1,20 +1,5 @@
 {
- "items": [
-  {
-   "id": "story:55cb78604ef340b2",
-   "kind": "story",
-   "file": "202612171639-55cb78604ef3-hikaye.jpg",
-   "caption": "Bankacılık sektöründe kredi hacmi yükseldi\n\nBankacılık sektörünün toplam kredi hacmi, 11 Aralık itibarıyla 29 trilyon 803 milyar liraya yükseldi.\n\nKaynak: AA",
-   "created": "2026-12-17T13:39:35.760127+00:00"
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70199",
-   "kind": "reel",
-   "file": "202612171639-tgtrthaberdi.mp4",
-   "caption": "Gazze'de yapışık ikizler hayatını kaybetti\n\nİsrail ablukası altındaki Gazze'de dünyaya gelen yapışık ikizler Asir ve Eymen, tedavi için yurt dışına çıkmayı beklerken yaşamlarını yitirdi.\n\nKaynak: TRT Haber",
-   "created": "2026-12-17T13:39:35.760127+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -115,6 +100,18 @@
    "kind": "image",
    "media": "18362065645170564",
    "at": "2026-12-17T12:40:30.830250+00:00"
+  },
+  {
+   "id": "story:55cb78604ef340b2",
+   "kind": "story",
+   "media": "17980686870173677",
+   "at": "2026-12-17T13:41:49.941497+00:00"
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70199",
+   "kind": "reel",
+   "media": "18097858301498793",
+   "at": "2026-12-17T13:42:21.687686+00:00"
   }
  ]
 }
