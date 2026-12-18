@@ -1,22 +1,12 @@
 {
  "items": [
   {
-   "id": "image:5d5e1310b79583ba",
-   "kind": "image",
-   "file": "202612181654-5d5e1310b795.jpg",
-   "caption": "İzmir Koordinasyon Toplantısı gerçekleştirildi\n\nCumhurbaşkanı Erdoğan'ın başkanlığında İstanbul'da yapılan toplantıya, İzmir Büyükşehir Belediye Başkanı Cemil Tugay ve ilgili bakanlar katıldı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-18T13:54:17.958346+00:00",
-   "files": [
-    "202612181654-5d5e1310b795.jpg",
-    "202612181654-5d5e1310b795-2.jpg"
-   ]
-  },
-  {
    "id": "reel:tg-ihacomtr-38130",
    "kind": "reel",
    "file": "202612181654-tgihacomtr38.mp4",
    "caption": "İsrail'de roket denemesi paniği\n\nİsrail'de gökyüzünde görülen roket izi halkı endişelendirdi. Savunma Bakanlığı, olayın planlı bir roket itki sistemi denemesi olduğunu duyurdu.\n\nKaynak: İHA",
-   "created": "2026-12-18T13:54:17.958346+00:00"
+   "created": "2026-12-18T13:54:17.958346+00:00",
+   "tries": 1
   }
  ],
  "posted": [
@@ -203,6 +193,12 @@
    "kind": "story",
    "media": "18383214043301084",
    "at": "2026-12-18T13:07:35.422691+00:00"
+  },
+  {
+   "id": "image:5d5e1310b79583ba",
+   "kind": "image",
+   "media": "17964422586274413",
+   "at": "2026-12-18T13:57:17.115000+00:00"
   }
  ]
 }
