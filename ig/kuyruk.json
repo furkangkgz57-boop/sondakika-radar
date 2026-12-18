@@ -1,22 +1,12 @@
 {
  "items": [
   {
-   "id": "image:3f9292418ab0124f",
-   "kind": "image",
-   "file": "202612182222-3f9292418ab0.jpg",
-   "caption": "Merkez Bankası 2027 takvimini açıkladı\n\nMerkez Bankası, 2027 yılı para politikası kapsamında Para Politikası Kurulu'nun önümüzdeki yıl toplam 8 toplantı yapacağını duyurdu.\n\nKaynak: TRT Haber",
-   "created": "2026-12-18T19:22:33.090032+00:00",
-   "files": [
-    "202612182222-3f9292418ab0.jpg",
-    "202612182222-3f9292418ab0-2.jpg"
-   ]
-  },
-  {
    "id": "reel:tg-ihacomtr-38130",
    "kind": "reel",
    "file": "202612182222-tgihacomtr38.mp4",
    "caption": "İsrail'de roket denemesi paniği\n\nİsrail'de gerçekleştirilen roket itki sistemi denemesi, gökyüzünde oluşan iz nedeniyle halk arasında paniğe yol açtı. Savunma Bakanlığı denemenin planlı olduğunu duyurdu.\n\nKaynak: İHA",
-   "created": "2026-12-18T19:22:33.090032+00:00"
+   "created": "2026-12-18T19:22:33.090032+00:00",
+   "tries": 1
   }
  ],
  "posted": [
@@ -221,6 +211,12 @@
    "kind": "image",
    "media": "18662362471005950",
    "at": "2026-12-18T16:25:16.910623+00:00"
+  },
+  {
+   "id": "image:3f9292418ab0124f",
+   "kind": "image",
+   "media": "18079279013754836",
+   "at": "2026-12-18T19:25:39.585498+00:00"
   }
  ]
 }
