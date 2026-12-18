@@ -1,17 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:09debf214f619efe",
-   "kind": "image",
-   "file": "202612180830-09debf214f61.jpg",
-   "caption": "TFF yöneticisi Kıray'a yasa dışı bahis gözaltısı\n\nTFF yöneticisi Tahir Ediz Kıray, yasa dışı bahis soruşturması kapsamında gözaltına alındı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-18T05:30:51.909525+00:00",
-   "files": [
-    "202612180830-09debf214f61.jpg",
-    "202612180830-09debf214f61-2.jpg"
-   ]
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -142,6 +130,12 @@
    "kind": "reel",
    "media": "18658568074021832",
    "at": "2026-12-17T18:10:32.757427+00:00"
+  },
+  {
+   "id": "image:09debf214f619efe",
+   "kind": "image",
+   "media": "18215016715369516",
+   "at": "2026-12-18T05:31:43.169282+00:00"
   }
  ]
 }
