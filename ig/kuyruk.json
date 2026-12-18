@@ -1,25 +1,5 @@
 {
- "items": [
-  {
-   "id": "reel:tg-ihacomtr-38130",
-   "kind": "reel",
-   "file": "202612182222-tgihacomtr38.mp4",
-   "caption": "İsrail'de roket denemesi paniği\n\nİsrail'de gerçekleştirilen roket itki sistemi denemesi, gökyüzünde oluşan iz nedeniyle halk arasında paniğe yol açtı. Savunma Bakanlığı denemenin planlı olduğunu duyurdu.\n\nKaynak: İHA",
-   "created": "2026-12-18T19:22:33.090032+00:00",
-   "tries": 2
-  },
-  {
-   "id": "image:8c662433225c00ed",
-   "kind": "image",
-   "file": "202612182328-8c662433225c.jpg",
-   "caption": "Tokat'ta yasa dışı bahis operasyonu\n\nTokat'ta gerçekleştirilen yasa dışı bahis operasyonunda gözaltına alınan 30 şüpheli tutuklanarak cezaevine gönderildi.\n\nKaynak: CNN Türk",
-   "created": "2026-12-18T20:28:53.634128+00:00",
-   "files": [
-    "202612182328-8c662433225c.jpg",
-    "202612182328-8c662433225c-2.jpg"
-   ]
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -228,6 +208,12 @@
    "kind": "image",
    "media": "18079279013754836",
    "at": "2026-12-18T19:25:39.585498+00:00"
+  },
+  {
+   "id": "image:8c662433225c00ed",
+   "kind": "image",
+   "media": "18144749572710948",
+   "at": "2026-12-18T20:30:25.339890+00:00"
   }
  ]
 }
