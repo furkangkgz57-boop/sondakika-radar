@@ -1,21 +1,5 @@
 {
- "items": [
-  {
-   "id": "reel:tg-ihacomtr-38130",
-   "kind": "reel",
-   "file": "202612181440-tgihacomtr38.mp4",
-   "caption": "İsrail'de roket denemesi paniği\n\nİsrail'de gökyüzünde beliren roket izi halkı tedirgin etti. Savunma Bakanlığı, görüntünün planlı bir roket itki sistemi denemesinden kaynaklandığını duyurdu.\n\nKaynak: İHA",
-   "created": "2026-12-18T11:40:02.090105+00:00",
-   "tries": 2
-  },
-  {
-   "id": "story:0782dbb7bb691c74",
-   "kind": "story",
-   "file": "202612181606-0782dbb7bb69-hikaye.jpg",
-   "caption": "Murat İkinci: (Siper 2 hava savunma sistemi hk.)\n\nROKETSAN Genel Müdürü Murat İkinci, Siper 2 füzesinin çok kısa zaman içerisinde seri üretime başlayacağını duyurdu.\n\nKaynak: AA",
-   "created": "2026-12-18T13:06:19.479870+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -194,6 +178,12 @@
    "kind": "image",
    "media": "18140140108676990",
    "at": "2026-12-18T12:16:47.542421+00:00"
+  },
+  {
+   "id": "story:0782dbb7bb691c74",
+   "kind": "story",
+   "media": "18383214043301084",
+   "at": "2026-12-18T13:07:35.422691+00:00"
   }
  ]
 }
