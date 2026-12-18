@@ -1,25 +1,5 @@
 {
- "items": [
-  {
-   "id": "reel:tg-ihacomtr-38130",
-   "kind": "reel",
-   "file": "202612181247-tgihacomtr38.mp4",
-   "caption": "İsrail'de roket denemesi paniği\n\nİsrail'de gökyüzünde beliren roket izleri halkı endişelendirdi. Savunma Bakanlığı, durumun planlı bir roket itki sistemi denemesi olduğunu duyurdu.\n\nKaynak: İHA",
-   "created": "2026-12-18T09:47:17.871391+00:00",
-   "tries": 2
-  },
-  {
-   "id": "image:ca6cfdaf764e95b8",
-   "kind": "image",
-   "file": "202612181404-ca6cfdaf764e.jpg",
-   "caption": "Ankara'da suç örgütü operasyonu\n\nAnkara Cumhuriyet Başsavcılığı tarafından yürütülen soruşturmada, yeni nesil suç örgütlerine yönelik operasyonda 12 şüpheli gözaltına alındı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-18T11:04:19.114597+00:00",
-   "files": [
-    "202612181404-ca6cfdaf764e.jpg",
-    "202612181404-ca6cfdaf764e-2.jpg"
-   ]
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -186,6 +166,12 @@
    "kind": "story",
    "media": "18182905678451128",
    "at": "2026-12-18T09:51:18.030951+00:00"
+  },
+  {
+   "id": "image:ca6cfdaf764e95b8",
+   "kind": "image",
+   "media": "17996085594083727",
+   "at": "2026-12-18T11:05:44.179754+00:00"
   }
  ]
 }
