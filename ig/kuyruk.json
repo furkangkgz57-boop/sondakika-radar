@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:e62b0089d8a1fa2a",
+   "kind": "image",
+   "file": "202612181017-e62b0089d8a1.jpg",
+   "caption": "TFF yöneticisi gözaltına alındı\n\nİstanbul'da yürütülen yasa dışı bahis soruşturması kapsamında TFF yönetim kurulu üyesi Tahir Ediz Kıray gözaltına alındı.\n\nKaynak: AA",
+   "created": "2026-12-18T07:17:09.105251+00:00",
+   "files": [
+    "202612181017-e62b0089d8a1.jpg",
+    "202612181017-e62b0089d8a1-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-ihacomtr-38127",
+   "kind": "reel",
+   "file": "202612181017-tgihacomtr38.mp4",
+   "caption": "Bursa'da trafikte yol verme kavgası\n\nBursa'da trafikte yol verme nedeniyle çıkan tartışma kavgaya dönüştü. Sürücülerden birinin diğerine saldırmaya çalıştığı anlar cep telefonu kamerasına yansıdı.\n\nKaynak: İHA",
+   "created": "2026-12-18T07:17:09.105251+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
