@@ -1,26 +1,6 @@
 {
  "posted": [
   {
-   "id": "4c96119a12e6275b",
-   "title": "Cumhurbaşkanı Erdoğan'dan Zengezur imza törenine ilişkin paylaşım",
-   "at": "2026-12-15T20:02:51.807442+00:00"
-  },
-  {
-   "id": "a13f08576b066ea1",
-   "title": "İlk atışta hedefi imha etti",
-   "at": "2026-12-15T20:20:06.864483+00:00"
-  },
-  {
-   "id": "ec46ef23b19ac0f7",
-   "title": "Batman merkezli yasa dışı bahis operasyonu: 69 gözaltı",
-   "at": "2026-12-15T20:20:06.864483+00:00"
-  },
-  {
-   "id": "315df6533de75731",
-   "title": "Anthropic, OpenAI ve Meta, Rus ağının yapay zeka destekli yabancı asker alımını tespit etti",
-   "at": "2026-12-15T20:27:44.162905+00:00"
-  },
-  {
    "id": "tg-anadoluajansi-54594",
    "title": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi için bulunduğu Miami'de Fransa Cumhurbaşkanı Emmanuel Macron ile görüştü",
    "at": "2026-12-15T21:37:49.609626+00:00"
@@ -234,10 +214,15 @@
    "id": "3f9292418ab0124f",
    "title": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı",
    "at": "2026-12-18T19:22:33.090032+00:00"
+  },
+  {
+   "id": "8c662433225c00ed",
+   "title": "Tokat'ta yasa dışı bahis operasyonunda 30 zanlı tutuklandı",
+   "at": "2026-12-18T20:28:53.634128+00:00"
   }
  ],
  "day": "2026-12-18",
- "day_count": 14,
- "last_post_at": "2026-12-18T19:22:33.090032+00:00",
+ "day_count": 15,
+ "last_post_at": "2026-12-18T20:28:53.634128+00:00",
  "night_count": 0
 }
