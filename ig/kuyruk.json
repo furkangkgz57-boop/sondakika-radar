@@ -1,5 +1,31 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:aa7ae715d2222683",
+   "kind": "image",
+   "file": "202612181247-aa7ae715d222.jpg",
+   "caption": "Yunanistan'da halkın yarısından fazlası hükümetin istifasını istiyor\n\nYunanistan'daki son ankete katılanların yarısından fazlası, İsrail bağlantılı dinleme skandalı nedeniyle hükümetin istifa etmesi gerektiğini ifade etti.\n\nKaynak: AA",
+   "created": "2026-12-18T09:47:17.871391+00:00",
+   "files": [
+    "202612181247-aa7ae715d222.jpg",
+    "202612181247-aa7ae715d222-2.jpg"
+   ]
+  },
+  {
+   "id": "story:aa7ae715d2222683",
+   "kind": "story",
+   "file": "202612181247-aa7ae715d222-hikaye.jpg",
+   "caption": "Yunanistan'da halkın yarısından fazlası hükümetin istifasını istiyor\n\nYunanistan'daki son ankete katılanların yarısından fazlası, İsrail bağlantılı dinleme skandalı nedeniyle hükümetin istifa etmesi gerektiğini ifade etti.\n\nKaynak: AA",
+   "created": "2026-12-18T09:47:17.871391+00:00"
+  },
+  {
+   "id": "reel:tg-ihacomtr-38130",
+   "kind": "reel",
+   "file": "202612181247-tgihacomtr38.mp4",
+   "caption": "İsrail'de roket denemesi paniği\n\nİsrail'de gökyüzünde beliren roket izleri halkı endişelendirdi. Savunma Bakanlığı, durumun planlı bir roket itki sistemi denemesi olduğunu duyurdu.\n\nKaynak: İHA",
+   "created": "2026-12-18T09:47:17.871391+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
