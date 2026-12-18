@@ -1,13 +1,5 @@
 {
- "items": [
-  {
-   "id": "story:977914da56bea20a",
-   "kind": "story",
-   "file": "202612180914-977914da56be-hikaye.jpg",
-   "caption": "İstanbul'da suç örgütüne operasyon\n\nİstanbul Anadolu Yakası'nda faaliyet gösterdiği iddia edilen silahlı suç örgütüne yönelik operasyonda 39 şüpheli gözaltına alındı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-18T06:14:19.446506+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "0ab52c53fb26b4c4",
@@ -144,6 +136,12 @@
    "kind": "image",
    "media": "18215016715369516",
    "at": "2026-12-18T05:31:43.169282+00:00"
+  },
+  {
+   "id": "story:977914da56bea20a",
+   "kind": "story",
+   "media": "18037769372884695",
+   "at": "2026-12-18T06:15:35.828614+00:00"
   }
  ]
 }
