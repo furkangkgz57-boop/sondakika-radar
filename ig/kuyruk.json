@@ -1,26 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:5958ee93c993715f",
-   "kind": "image",
-   "file": "202612192210-5958ee93c993.jpg",
-   "caption": "Hürmüz Boğazı'nda tanker krizi\n\nİran Devrim Muhafızları, Hürmüz Boğazı'nda petrol taşıyan dört tankerde patlama meydana geldiğini açıkladı.\n\nKaynak: Habertürk",
-   "created": "2026-12-19T19:10:38.897939+00:00",
-   "files": [
-    "202612192210-5958ee93c993.jpg",
-    "202612192210-5958ee93c993-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
-   "id": "reel:tg-anadoluajansi-54678",
-   "kind": "reel",
-   "file": "202612192210-tganadoluaja.mp4",
-   "caption": "Günün öne çıkan gelişmeleri\n\nKırmızı bültenle aranan suç örgütü elebaşı Camgöz Türkiye'ye getiriliyor. Gazze'de 3 kişi hayatını kaybederken, ASELSAN'ın akıllı mühimmatı TOLUN F hedeflerini tam isabetle vurdu.\n\nKaynak: AA",
-   "created": "2026-12-19T19:10:38.897939+00:00",
-   "tries": 2
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "image:8fde6b622db79fe6",
