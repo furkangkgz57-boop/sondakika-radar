@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:65a467bcaa4f1f45",
-   "kind": "image",
-   "file": "202612192058-65a467bcaa4f.jpg",
-   "caption": "İstanbul'da 2 polis görevden uzaklaştırıldı\n\nİstanbul Valiliği, mahkemeye sahte evrak sunduğu tespit edilen 2 polis memurunun görevden uzaklaştırıldığını duyurdu.\n\nKaynak: TRT Haber",
-   "created": "2026-12-19T17:58:56.463740+00:00",
-   "files": [
-    "202612192058-65a467bcaa4f.jpg",
-    "202612192058-65a467bcaa4f-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:5958ee93c993715f",
    "kind": "image",
    "file": "202612192210-5958ee93c993.jpg",
@@ -21,14 +9,16 @@
    "files": [
     "202612192210-5958ee93c993.jpg",
     "202612192210-5958ee93c993-2.jpg"
-   ]
+   ],
+   "tries": 1
   },
   {
    "id": "reel:tg-anadoluajansi-54678",
    "kind": "reel",
    "file": "202612192210-tganadoluaja.mp4",
    "caption": "Günün öne çıkan gelişmeleri\n\nKırmızı bültenle aranan suç örgütü elebaşı Camgöz Türkiye'ye getiriliyor. Gazze'de 3 kişi hayatını kaybederken, ASELSAN'ın akıllı mühimmatı TOLUN F hedeflerini tam isabetle vurdu.\n\nKaynak: AA",
-   "created": "2026-12-19T19:10:38.897939+00:00"
+   "created": "2026-12-19T19:10:38.897939+00:00",
+   "tries": 1
   }
  ],
  "posted": [
