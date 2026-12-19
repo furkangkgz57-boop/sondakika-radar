@@ -1,13 +1,5 @@
 {
- "items": [
-  {
-   "id": "reel:tg-trthaberdijital-70226",
-   "kind": "reel",
-   "file": "202612191513-tgtrthaberdi.mp4",
-   "caption": "Ardahan'da dondurucu soğuklar\n\nTürkiye'nin en soğuk noktası sıfırın altında 31,2 derece ile Göle oldu. Aşırı soğuklar nedeniyle dışarı asılan çamaşırlar dondu.\n\nKaynak: TRT Haber",
-   "created": "2026-12-19T12:13:19.332308+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "image:8fde6b622db79fe6",
@@ -230,6 +222,12 @@
    "kind": "image",
    "media": "18355029364287647",
    "at": "2026-12-19T11:13:38.133312+00:00"
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70226",
+   "kind": "reel",
+   "media": "18117467783142504",
+   "at": "2026-12-19T12:15:42.982979+00:00"
   }
  ]
 }
