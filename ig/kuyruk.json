@@ -1,22 +1,18 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:294b47e141b7d6ed",
+   "kind": "image",
+   "file": "202612190828-294b47e141b7.jpg",
+   "caption": "Şırnak'ta silahlı saldırı: 24 yaşındaki Bahar Şimşek hayatını kaybetti\n\nŞırnak'ın İdil ilçesinde sokakta yürürken silahlı saldırıya uğrayan 24 yaşındaki Bahar Şimşek yaşamını yitirdi. Saldırganın yakalandığı ve emniyetteki işlemlerinin sürdüğü bildirildi.\n\nKaynak: Habertürk",
+   "created": "2026-12-19T05:28:51.876610+00:00",
+   "files": [
+    "202612190828-294b47e141b7.jpg",
+    "202612190828-294b47e141b7-2.jpg"
+   ]
+  }
+ ],
  "posted": [
-  {
-   "id": "0ab52c53fb26b4c4",
-   "media": "18104527679406261",
-   "at": "2026-12-15T22:24:41.952602+00:00"
-  },
-  {
-   "id": "0ab52c53fb26b4c4-2",
-   "media": "18154323685538348",
-   "at": "2026-12-15T22:28:42.291603+00:00"
-  },
-  {
-   "id": "reel:3c10955924ce6b1f",
-   "kind": "reel",
-   "media": "18031907921873727",
-   "at": "2026-12-15T22:38:12.697543+00:00"
-  },
   {
    "id": "reel:d711865c2ecad729",
    "kind": "reel",
