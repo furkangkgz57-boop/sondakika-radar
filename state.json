@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "1536a3eb92cc1d4e",
-   "title": "Türkiye'den İsrail'e tepki",
-   "at": "2026-12-16T21:39:52.035524+00:00"
-  },
-  {
    "id": "bf8d38672f16e819",
    "title": "Ukrayna Devlet Başkanı Zelenski, Putin'in Moskova'da görüşme davetini reddetti",
    "at": "2026-12-17T04:37:52.618128+00:00"
@@ -219,10 +214,15 @@
    "id": "5958ee93c993715f",
    "title": "Hürmüz'de iki tankerde patlama",
    "at": "2026-12-19T19:10:38.897939+00:00"
+  },
+  {
+   "id": "931874628e0b3a0a",
+   "title": "Akdeniz'de 4 büyüklüğünde deprem",
+   "at": "2026-12-19T21:42:41.632208+00:00"
   }
  ],
  "day": "2026-12-20",
- "day_count": 0,
- "last_post_at": "2026-12-19T19:10:38.897939+00:00",
- "night_count": 0
+ "day_count": 1,
+ "last_post_at": "2026-12-19T21:42:41.632208+00:00",
+ "night_count": 1
 }
