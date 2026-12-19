@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:b4811bbd5323b747",
+   "kind": "image",
+   "file": "202612191249-b4811bbd5323.jpg",
+   "caption": "Mehmet Fatih Kacır: (Yeşil sanayileşme finansmanı hk.)\n\nİslam Kalkınma Bankası ile yeşil sanayileşme alanında 250 milyon dolarlık finansman anlaşması imzaladık.\n\nKaynak: AA",
+   "created": "2026-12-19T09:49:42.925228+00:00",
+   "files": [
+    "202612191249-b4811bbd5323.jpg",
+    "202612191249-b4811bbd5323-2.jpg"
+   ]
+  },
+  {
+   "id": "story:b4811bbd5323b747",
+   "kind": "story",
+   "file": "202612191249-b4811bbd5323-hikaye.jpg",
+   "caption": "Mehmet Fatih Kacır: (Yeşil sanayileşme finansmanı hk.)\n\nİslam Kalkınma Bankası ile yeşil sanayileşme alanında 250 milyon dolarlık finansman anlaşması imzaladık.\n\nKaynak: AA",
+   "created": "2026-12-19T09:49:42.925228+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "image:8fde6b622db79fe6",
