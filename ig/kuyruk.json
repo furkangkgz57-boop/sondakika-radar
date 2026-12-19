@@ -1,12 +1,25 @@
 {
- "items": [],
- "posted": [
+ "items": [
   {
-   "id": "reel:d711865c2ecad729",
-   "kind": "reel",
-   "media": "18085652339447744",
-   "at": "2026-12-16T05:55:14.959477+00:00"
+   "id": "image:06567a1750d7f117",
+   "kind": "image",
+   "file": "202612190937-06567a1750d7.jpg",
+   "caption": "Gazze'de bir eve hava saldırısı\n\nİsrail ordusunun Gazze Şeridi'nin orta kesiminde bir eve düzenlediği hava saldırısında Filistinli bir çift ve kızları hayatını kaybetti.\n\nKaynak: AA",
+   "created": "2026-12-19T06:37:55.721790+00:00",
+   "files": [
+    "202612190937-06567a1750d7.jpg",
+    "202612190937-06567a1750d7-2.jpg"
+   ]
   },
+  {
+   "id": "story:06567a1750d7f117",
+   "kind": "story",
+   "file": "202612190937-06567a1750d7-hikaye.jpg",
+   "caption": "Gazze'de bir eve hava saldırısı\n\nİsrail ordusunun Gazze Şeridi'nin orta kesiminde bir eve düzenlediği hava saldırısında Filistinli bir çift ve kızları hayatını kaybetti.\n\nKaynak: AA",
+   "created": "2026-12-19T06:37:55.721790+00:00"
+  }
+ ],
+ "posted": [
   {
    "id": "image:9092196d30a43b15",
    "kind": "image",
