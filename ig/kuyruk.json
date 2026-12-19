@@ -1,23 +1,12 @@
 {
  "items": [
   {
-   "id": "image:a2be40511f6ef33f",
-   "kind": "image",
-   "file": "202612191937-a2be40511f6e.jpg",
-   "caption": "İsrail'den Batı Şeria operasyonu açıklaması\n\nİsrail ordusu, Batı Şeria'da başlattığı geniş çaplı operasyonun belirli bir bölgeyle sınırlandırıldığını öne sürdü.\n\nKaynak: AA",
-   "created": "2026-12-19T16:37:30.084583+00:00",
-   "files": [
-    "202612191937-a2be40511f6e.jpg",
-    "202612191937-a2be40511f6e-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-anadoluajansi-54678",
    "kind": "reel",
    "file": "202612192034-tganadoluaja.mp4",
    "caption": "Günün öne çıkan gelişmeleri\n\nKırmızı bültenle aranan suç örgütü elebaşı Camgöz Türkiye'ye getiriliyor, ASELSAN'ın akıllı mühimmatı TOLUN F hedefleri tam isabetle vurdu.\n\nKaynak: AA",
-   "created": "2026-12-19T17:34:07.930808+00:00"
+   "created": "2026-12-19T17:34:07.930808+00:00",
+   "tries": 1
   }
  ],
  "posted": [
