@@ -1,18 +1,18 @@
 {
- "items": [],
- "posted": [
+ "items": [
   {
-   "id": "image:9092196d30a43b15",
+   "id": "image:17e9420254699733",
    "kind": "image",
-   "media": "18061375433804950",
-   "at": "2026-12-16T07:40:21.048662+00:00"
-  },
-  {
-   "id": "reel:tg-anadoluajansi-54607",
-   "kind": "reel",
-   "media": "18148864519720234",
-   "at": "2026-12-16T08:32:04.984969+00:00"
-  },
+   "file": "202612191141-17e942025469.jpg",
+   "caption": "Lider Camgöz Türkiye'ye getirildi\n\nKırmızı bültenle aranan organize suç örgütü yöneticisi Lider Camgöz, Arjantin'de yakalanarak Türkiye'ye getirildi. Camgöz, kasten öldürme ve uyuşturucu suçlarından aranıyordu.\n\nKaynak: Milliyet",
+   "created": "2026-12-19T08:41:46.390658+00:00",
+   "files": [
+    "202612191141-17e942025469.jpg",
+    "202612191141-17e942025469-2.jpg"
+   ]
+  }
+ ],
+ "posted": [
   {
    "id": "image:8fde6b622db79fe6",
    "kind": "image",
