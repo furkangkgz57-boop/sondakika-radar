@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "reel:tg-anadoluajansi-54678",
-   "kind": "reel",
-   "file": "202612191903-tganadoluaja.mp4",
-   "caption": "Günün öne çıkan gelişmeleri\n\nSuç örgütü elebaşı Camgöz Türkiye'ye getiriliyor, Gazze'de 3 kişi hayatını kaybetti ve ASELSAN'ın akıllı mühimmatı TOLUN F hedeflerini tam isabetle vurdu.\n\nKaynak: AA",
-   "created": "2026-12-19T16:03:06.490925+00:00",
-   "tries": 2
-  },
-  {
    "id": "image:a2be40511f6ef33f",
    "kind": "image",
    "file": "202612191937-a2be40511f6e.jpg",
@@ -18,7 +10,7 @@
     "202612191937-a2be40511f6e.jpg",
     "202612191937-a2be40511f6e-2.jpg"
    ],
-   "tries": 1
+   "tries": 2
   }
  ],
  "posted": [
