@@ -1,17 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:4a15d8f6ba9b20ce",
-   "kind": "image",
-   "file": "202612191412-4a15d8f6ba9b.jpg",
-   "caption": "Yasa dışı ameliyat operasyonu\n\nİstanbul merkezli 13 ilde düzenlenen yasa dışı ameliyat operasyonunda gözaltına alınan 40 şüpheliden 19'u tutuklandı.\n\nKaynak: Habertürk",
-   "created": "2026-12-19T11:12:18.541227+00:00",
-   "files": [
-    "202612191412-4a15d8f6ba9b.jpg",
-    "202612191412-4a15d8f6ba9b-2.jpg"
-   ]
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "image:8fde6b622db79fe6",
@@ -228,6 +216,12 @@
    "kind": "story",
    "media": "17960229417292547",
    "at": "2026-12-19T09:51:18.790259+00:00"
+  },
+  {
+   "id": "image:4a15d8f6ba9b20ce",
+   "kind": "image",
+   "media": "18355029364287647",
+   "at": "2026-12-19T11:13:38.133312+00:00"
   }
  ]
 }
