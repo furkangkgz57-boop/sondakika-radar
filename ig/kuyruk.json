@@ -1,13 +1,5 @@
 {
- "items": [
-  {
-   "id": "story:d7a0d7b76a1a03ad",
-   "kind": "story",
-   "file": "202612191630-d7a0d7b76a1a-hikaye.jpg",
-   "caption": "23 yıldır aranan cinayet zanlısı Şanlıurfa'da yakalandı\n\nErzincan'da bir kişinin öldürülmesi ve hayvanlarının yağmalanması suçundan 23 yıldır aranan şüpheli, Şanlıurfa'da bir çiftlikte yakalandı.\n\nKaynak: Hürriyet",
-   "created": "2026-12-19T13:30:43.012143+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "image:8fde6b622db79fe6",
@@ -236,6 +228,12 @@
    "kind": "reel",
    "media": "18117467783142504",
    "at": "2026-12-19T12:15:42.982979+00:00"
+  },
+  {
+   "id": "story:d7a0d7b76a1a03ad",
+   "kind": "story",
+   "media": "18143668150649763",
+   "at": "2026-12-19T13:31:31.278366+00:00"
   }
  ]
 }
