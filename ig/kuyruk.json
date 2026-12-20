@@ -1,33 +1,15 @@
 {
  "items": [
   {
-   "id": "image:da346f69bc23eb2e",
-   "kind": "image",
-   "file": "202612201315-da346f69bc23.jpg",
-   "caption": "Abdulkadir Uraloğlu: (Avrasya Tüneli'nin ekonomik katkısı hk.)\n\nUlaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Avrasya Tüneli'nin 10 yılda ülke ekonomisine 3,1 milyar dolarlık katkı sağladığını bildirdi.\n\nKaynak: AA",
-   "created": "2026-12-20T10:15:27.325742+00:00",
-   "files": [
-    "202612201315-da346f69bc23.jpg",
-    "202612201315-da346f69bc23-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-ihacomtr-38149",
    "kind": "reel",
    "file": "202612201344-tgihacomtr38.mp4",
    "caption": "Kahramanmaraş'taki faciada aile yangının araştırılmasını istiyor\n\nOnikişubat ilçesinde anne ve 2 kızının hayatını kaybettiği yangın sonrası hayatını kaybedenlerin yakınları talepte bulundu: \"Araştırılmasını istiyoruz.\"\n\nKaynak: İHA",
    "created": "2026-12-20T10:44:29.288332+00:00",
-   "tries": 1
+   "tries": 2
   }
  ],
  "posted": [
-  {
-   "id": "reel:tg-ihacomtr-38122",
-   "kind": "reel",
-   "media": "18138707044665882",
-   "at": "2026-12-17T10:55:42.367804+00:00"
-  },
   {
    "id": "image:tg-anadoluajansi-54641",
    "kind": "image",
