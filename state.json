@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "3ee0de5d991dfb24",
-   "title": "Emine Erdoğan, Mevlana Celaleddini Rumi'yi vuslatının 753. yıl dönümünde andı",
-   "at": "2026-12-17T08:34:12.890086+00:00"
-  },
-  {
    "id": "dfe71f00f494be10",
    "title": "MSB'den S-400 ve F-35 açıklaması: Devir işlemlerinin ardından süreç eş zamanlı yürütülebilecek",
    "at": "2026-12-17T10:10:47.880842+00:00"
@@ -224,10 +219,15 @@
    "id": "75ebdf607ad10c16",
    "title": "Kahramanmaraş'ta ev yangını: Anne ile 2 kızı yaşamını yitirdi",
    "at": "2026-12-20T07:56:59.574068+00:00"
+  },
+  {
+   "id": "3744acf5c145aa9f",
+   "title": "Van'da 5,7'lik depremin ardından 205 artçı sarsıntı oldu",
+   "at": "2026-12-20T09:12:08.043147+00:00"
   }
  ],
  "day": "2026-12-20",
- "day_count": 6,
- "last_post_at": "2026-12-20T07:56:59.574068+00:00",
+ "day_count": 7,
+ "last_post_at": "2026-12-20T09:12:08.043147+00:00",
  "night_count": 2
 }
