@@ -10,7 +10,7 @@
     "202612201938-66988b42a4a5.jpg",
     "202612201938-66988b42a4a5-2.jpg"
    ],
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "reel:tg-anadoluajansi-54690",
@@ -18,16 +18,10 @@
    "file": "202612201938-tganadoluaja.mp4",
    "caption": "Van'da deprem, Gazze'de yıkım ve 64 ilde dondurucu soğuk\n\nVan'da 5,7 büyüklüğünde deprem yaşandı. İsrail Gazze'de bir mahalleyi yerle bir ederken, Türkiye'de ise 64 ilde dondurucu soğuklar etkili oldu.\n\nKaynak: AA",
    "created": "2026-12-20T16:38:50.704565+00:00",
-   "tries": 1
+   "tries": 2
   }
  ],
  "posted": [
-  {
-   "id": "image:9b32045d7299db2c",
-   "kind": "image",
-   "media": "18028663688706861",
-   "at": "2026-12-17T17:06:49.760255+00:00"
-  },
   {
    "id": "reel:tg-trthaberdijital-70206",
    "kind": "reel",
