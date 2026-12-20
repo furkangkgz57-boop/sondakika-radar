@@ -1,24 +1,12 @@
 {
  "items": [
   {
-   "id": "image:6419123715cc36a0",
-   "kind": "image",
-   "file": "202612201647-6419123715cc.jpg",
-   "caption": "Malatya İkizce'de konut teslimleri başlıyor\n\nMalatya'nın Yeşilyurt ilçesindeki İkizce Mahallesi'nde yapımı tamamlanan 368 deprem konutu yarın hak sahiplerine teslim ediliyor.\n\nKaynak: AA",
-   "created": "2026-12-20T13:47:38.229596+00:00",
-   "files": [
-    "202612201647-6419123715cc.jpg",
-    "202612201647-6419123715cc-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-anadoluajansi-54690",
    "kind": "reel",
    "file": "202612201733-tganadoluaja.mp4",
    "caption": "Gündemin öne çıkan başlıkları\n\nVan'da 5,7 büyüklüğünde deprem yaşandı, Gazze'de bir mahalle yerle bir edildi ve Türkiye'nin 64 ilinde hava sıcaklığı sıfırın altına indi.\n\nKaynak: AA",
    "created": "2026-12-20T14:33:49.759846+00:00",
-   "tries": 1
+   "tries": 2
   }
  ],
  "posted": [
