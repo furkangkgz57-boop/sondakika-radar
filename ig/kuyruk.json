@@ -10,7 +10,7 @@
     "202612201513-6800233590f7.jpg",
     "202612201513-6800233590f7-2.jpg"
    ],
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "reel:tg-ihacomtr-38149",
@@ -18,16 +18,10 @@
    "file": "202612201513-tgihacomtr38.mp4",
    "caption": "Kahramanmaraş'ta yangın faciası\n\nOnikişubat ilçesinde çıkan yangında anne ve iki kızı yaşamını yitirdi. Hayatını kaybedenlerin yakını, olayın tüm yönleriyle araştırılmasını talep etti.\n\nKaynak: İHA",
    "created": "2026-12-20T12:13:08.377337+00:00",
-   "tries": 1
+   "tries": 2
   }
  ],
  "posted": [
-  {
-   "id": "image:ea90607cdc52e80f",
-   "kind": "image",
-   "media": "18362065645170564",
-   "at": "2026-12-17T12:40:30.830250+00:00"
-  },
   {
    "id": "story:55cb78604ef340b2",
    "kind": "story",
