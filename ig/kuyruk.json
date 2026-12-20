@@ -11,15 +11,27 @@
     "202612200917-3bde780587f2-2.jpg"
    ],
    "tries": 2
+  },
+  {
+   "id": "image:75ebdf607ad10c16",
+   "kind": "image",
+   "file": "202612201056-75ebdf607ad1.jpg",
+   "caption": "Kahramanmaraş'ta acı olay: 3 ölü\n\nKahramanmaraş'ın Onikişubat ilçesinde bir evde çıkan yangında anne ile 3 ve 10 yaşlarındaki iki kızı hayatını kaybetti.\n\nKaynak: TRT Haber",
+   "created": "2026-12-20T07:56:59.574068+00:00",
+   "files": [
+    "202612201056-75ebdf607ad1.jpg",
+    "202612201056-75ebdf607ad1-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70232",
+   "kind": "reel",
+   "file": "202612201056-tgtrthaberdi.mp4",
+   "caption": "Nusayrat Mülteci Kampı'na saldırı\n\nİsrail'in Nusayrat Mülteci Kampı'na düzenlediği saldırı sonrası bölgedeki çadırlarda ve binalarda yangın çıktı.\n\nKaynak: TRT Haber",
+   "created": "2026-12-20T07:56:59.574068+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "image:e8ea49b39989a5f5",
-   "kind": "image",
-   "media": "18140485882677063",
-   "at": "2026-12-17T07:49:29.434263+00:00"
-  },
   {
    "id": "reel:tg-trthaberdijital-70195",
    "kind": "reel",
