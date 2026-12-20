@@ -1,26 +1,6 @@
 {
  "items": [
   {
-   "id": "image:6800233590f75700",
-   "kind": "image",
-   "file": "202612201513-6800233590f7.jpg",
-   "caption": "İran'da iki araçta patlama: Can kaybı bildirildi\n\nTahran'ın Safadaş bölgesinde bir otomobil ile kamyonette meydana gelen patlamada can kaybı olduğu bildirildi.\n\nKaynak: AA",
-   "created": "2026-12-20T12:13:08.377337+00:00",
-   "files": [
-    "202612201513-6800233590f7.jpg",
-    "202612201513-6800233590f7-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
-   "id": "reel:tg-ihacomtr-38149",
-   "kind": "reel",
-   "file": "202612201513-tgihacomtr38.mp4",
-   "caption": "Kahramanmaraş'ta yangın faciası\n\nOnikişubat ilçesinde çıkan yangında anne ve iki kızı yaşamını yitirdi. Hayatını kaybedenlerin yakını, olayın tüm yönleriyle araştırılmasını talep etti.\n\nKaynak: İHA",
-   "created": "2026-12-20T12:13:08.377337+00:00",
-   "tries": 2
-  },
-  {
    "id": "image:6419123715cc36a0",
    "kind": "image",
    "file": "202612201647-6419123715cc.jpg",
@@ -29,14 +9,8 @@
    "files": [
     "202612201647-6419123715cc.jpg",
     "202612201647-6419123715cc-2.jpg"
-   ]
-  },
-  {
-   "id": "story:6419123715cc36a0",
-   "kind": "story",
-   "file": "202612201647-6419123715cc-hikaye.jpg",
-   "caption": "Malatya İkizce'de konut teslimleri başlıyor\n\nMalatya'nın Yeşilyurt ilçesindeki İkizce Mahallesi'nde yapımı tamamlanan 368 deprem konutu yarın hak sahiplerine teslim ediliyor.\n\nKaynak: AA",
-   "created": "2026-12-20T13:47:38.229596+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -219,6 +193,12 @@
    "kind": "story",
    "media": "18084352319418210",
    "at": "2026-12-20T10:17:31.804411+00:00"
+  },
+  {
+   "id": "story:6419123715cc36a0",
+   "kind": "story",
+   "media": "18021220106968637",
+   "at": "2026-12-20T13:49:55.168279+00:00"
   }
  ]
 }
