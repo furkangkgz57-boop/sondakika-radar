@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:b3f2f5ec429edffa",
+   "kind": "image",
+   "file": "202612200816-b3f2f5ec429e.jpg",
+   "caption": "Van'da acı haber: Piyade Er Mehmet Emin Topuz şehit oldu\n\nMilli Savunma Bakanlığı, Van Başkale'de görevi başında rahatsızlanan Piyade Er Mehmet Emin Topuz'un hastanede yapılan tüm müdahalelere rağmen şehit olduğunu bildirdi.\n\nKaynak: TRT Haber",
+   "created": "2026-12-20T05:16:27.506575+00:00",
+   "files": [
+    "202612200816-b3f2f5ec429e.jpg",
+    "202612200816-b3f2f5ec429e-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70236",
+   "kind": "reel",
+   "file": "202612200816-tgtrthaberdi.mp4",
+   "caption": "Van'da 5,7 büyüklüğünde deprem\n\nVan'da 5,7 büyüklüğünde deprem meydana geldi, sarsıntı anı kameralara yansıdı.\n\nKaynak: TRT Haber",
+   "created": "2026-12-20T05:16:27.506575+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "image:47d443cd4904f3e7",
