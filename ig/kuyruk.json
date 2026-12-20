@@ -19,21 +19,27 @@
    "caption": "Kahramanmaraş'ta yangın faciası\n\nOnikişubat ilçesinde çıkan yangında anne ve iki kızı yaşamını yitirdi. Hayatını kaybedenlerin yakını, olayın tüm yönleriyle araştırılmasını talep etti.\n\nKaynak: İHA",
    "created": "2026-12-20T12:13:08.377337+00:00",
    "tries": 2
+  },
+  {
+   "id": "image:6419123715cc36a0",
+   "kind": "image",
+   "file": "202612201647-6419123715cc.jpg",
+   "caption": "Malatya İkizce'de konut teslimleri başlıyor\n\nMalatya'nın Yeşilyurt ilçesindeki İkizce Mahallesi'nde yapımı tamamlanan 368 deprem konutu yarın hak sahiplerine teslim ediliyor.\n\nKaynak: AA",
+   "created": "2026-12-20T13:47:38.229596+00:00",
+   "files": [
+    "202612201647-6419123715cc.jpg",
+    "202612201647-6419123715cc-2.jpg"
+   ]
+  },
+  {
+   "id": "story:6419123715cc36a0",
+   "kind": "story",
+   "file": "202612201647-6419123715cc-hikaye.jpg",
+   "caption": "Malatya İkizce'de konut teslimleri başlıyor\n\nMalatya'nın Yeşilyurt ilçesindeki İkizce Mahallesi'nde yapımı tamamlanan 368 deprem konutu yarın hak sahiplerine teslim ediliyor.\n\nKaynak: AA",
+   "created": "2026-12-20T13:47:38.229596+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "story:55cb78604ef340b2",
-   "kind": "story",
-   "media": "17980686870173677",
-   "at": "2026-12-17T13:41:49.941497+00:00"
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70199",
-   "kind": "reel",
-   "media": "18097858301498793",
-   "at": "2026-12-17T13:42:21.687686+00:00"
-  },
   {
    "id": "image:tg-anadoluajansi-54649",
    "kind": "image",
