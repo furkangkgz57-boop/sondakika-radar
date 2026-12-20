@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:3744acf5c145aa9f",
-   "kind": "image",
-   "file": "202612201212-3744acf5c145.jpg",
-   "caption": "Van'da 5,7 büyüklüğünde deprem\n\nMuradiye merkezli depremin ardından 205 artçı sarsıntı kaydedildi. Yaralanan 5 kişinin tedavisi devam ediyor.\n\nKaynak: TRT Haber",
-   "created": "2026-12-20T09:12:08.043147+00:00",
-   "files": [
-    "202612201212-3744acf5c145.jpg",
-    "202612201212-3744acf5c145-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:da346f69bc23eb2e",
    "kind": "image",
    "file": "202612201315-da346f69bc23.jpg",
@@ -21,14 +9,8 @@
    "files": [
     "202612201315-da346f69bc23.jpg",
     "202612201315-da346f69bc23-2.jpg"
-   ]
-  },
-  {
-   "id": "story:da346f69bc23eb2e",
-   "kind": "story",
-   "file": "202612201315-da346f69bc23-hikaye.jpg",
-   "caption": "Abdulkadir Uraloğlu: (Avrasya Tüneli'nin ekonomik katkısı hk.)\n\nUlaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Avrasya Tüneli'nin 10 yılda ülke ekonomisine 3,1 milyar dolarlık katkı sağladığını bildirdi.\n\nKaynak: AA",
-   "created": "2026-12-20T10:15:27.325742+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -235,6 +217,12 @@
    "kind": "reel",
    "media": "18132208901490688",
    "at": "2026-12-20T07:59:36.680607+00:00"
+  },
+  {
+   "id": "story:da346f69bc23eb2e",
+   "kind": "story",
+   "media": "18084352319418210",
+   "at": "2026-12-20T10:17:31.804411+00:00"
   }
  ]
 }
