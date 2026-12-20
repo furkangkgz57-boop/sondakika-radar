@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:66988b42a4a5faba",
+   "kind": "image",
+   "file": "202612201938-66988b42a4a5.jpg",
+   "caption": "Recep Tayyip Erdoğan: (Şehit Mehmet Emin Topuz hk.)\n\nCumhurbaşkanı Erdoğan, Van'da görevi esnasında rahatsızlanarak şehit olan Piyade Er Mehmet Emin Topuz'un ailesine taziye mesajı gönderdi.\n\nKaynak: AA",
+   "created": "2026-12-20T16:38:50.704565+00:00",
+   "files": [
+    "202612201938-66988b42a4a5.jpg",
+    "202612201938-66988b42a4a5-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-anadoluajansi-54690",
+   "kind": "reel",
+   "file": "202612201938-tganadoluaja.mp4",
+   "caption": "Van'da deprem, Gazze'de yıkım ve 64 ilde dondurucu soğuk\n\nVan'da 5,7 büyüklüğünde deprem yaşandı. İsrail Gazze'de bir mahalleyi yerle bir ederken, Türkiye'de ise 64 ilde dondurucu soğuklar etkili oldu.\n\nKaynak: AA",
+   "created": "2026-12-20T16:38:50.704565+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "image:9b32045d7299db2c",
