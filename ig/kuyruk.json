@@ -9,14 +9,8 @@
    "files": [
     "202612210834-6ff8862d4894.jpg",
     "202612210834-6ff8862d4894-2.jpg"
-   ]
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70247",
-   "kind": "reel",
-   "file": "202612210834-tgtrthaberdi.mp4",
-   "caption": "Şanlıurfa'da kaza: Gelin arabası yayaya çarptı\n\nŞanlıurfa'da kavga eden kedileri izlemek için yol kenarında duran bir kişi, gelin arabasının çarpması sonucu yaralanarak hastaneye kaldırıldı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-21T05:34:29.155709+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -181,6 +175,12 @@
    "kind": "story",
    "media": "18021220106968637",
    "at": "2026-12-20T13:49:55.168279+00:00"
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70247",
+   "kind": "reel",
+   "media": "17961826887317291",
+   "at": "2026-12-21T05:36:57.773692+00:00"
   }
  ]
 }
