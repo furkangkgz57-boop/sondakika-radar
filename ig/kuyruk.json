@@ -1,26 +1,6 @@
 {
  "items": [
   {
-   "id": "image:470259f06074de3a",
-   "kind": "image",
-   "file": "202612211505-470259f06074.jpg",
-   "caption": "Vedat Işıkhan: (Asgari ücret komisyonu hk.)\n\nBakan Işıkhan, Asgari Ücret Tespit Komisyonu'nun yapısına ilişkin ocak ya da şubat ayının başında çalıştay düzenlemeyi planladıklarını bildirdi.\n\nKaynak: AA",
-   "created": "2026-12-21T12:05:19.284861+00:00",
-   "files": [
-    "202612211505-470259f06074.jpg",
-    "202612211505-470259f06074-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
-   "id": "reel:tg-ihacomtr-38160",
-   "kind": "reel",
-   "file": "202612211505-tgihacomtr38.mp4",
-   "caption": "ABD'de kar fırtınası: 610 bin abone elektriksiz\n\nABD'nin Washington, Oregon ve California eyaletlerinde etkili olan kar fırtınası nedeniyle 610 binden fazla haneye elektrik verilemiyor.\n\nKaynak: İHA",
-   "created": "2026-12-21T12:05:19.284861+00:00",
-   "tries": 2
-  },
-  {
    "id": "image:c1f092ecb49226a5",
    "kind": "image",
    "file": "202612211651-c1f092ecb492.jpg",
@@ -29,14 +9,8 @@
    "files": [
     "202612211651-c1f092ecb492.jpg",
     "202612211651-c1f092ecb492-2.jpg"
-   ]
-  },
-  {
-   "id": "story:c1f092ecb49226a5",
-   "kind": "story",
-   "file": "202612211651-c1f092ecb492-hikaye.jpg",
-   "caption": "Van'da 5,4 büyüklüğünde deprem\n\nVan'ın Muradiye ilçesinde saat 15.40'ta 5,4 büyüklüğünde deprem meydana geldi.\n\nKaynak: Sabah",
-   "created": "2026-12-21T13:51:31.298185+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -171,6 +145,12 @@
    "kind": "story",
    "media": "18205505470375708",
    "at": "2026-12-21T09:42:20.302934+00:00"
+  },
+  {
+   "id": "story:c1f092ecb49226a5",
+   "kind": "story",
+   "media": "18152457271598206",
+   "at": "2026-12-21T13:52:50.352544+00:00"
   }
  ]
 }
