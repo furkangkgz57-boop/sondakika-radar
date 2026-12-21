@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:2c29d80f69c97a23",
-   "kind": "image",
-   "file": "202612211056-2c29d80f69c9.jpg",
-   "caption": "Hrant Dink cinayetinde yeni soruşturma\n\nDink ailesinin şikayet dilekçesi üzerine İstanbul Cumhuriyet Başsavcılığı yeni bir soruşturma başlattı.\n\nKaynak: AA",
-   "created": "2026-12-21T07:56:43.903286+00:00",
-   "files": [
-    "202612211056-2c29d80f69c9.jpg",
-    "202612211056-2c29d80f69c9-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:4db83353e4e1bb87",
    "kind": "image",
    "file": "202612211241-4db83353e4e1.jpg",
@@ -21,14 +9,8 @@
    "files": [
     "202612211241-4db83353e4e1.jpg",
     "202612211241-4db83353e4e1-2.jpg"
-   ]
-  },
-  {
-   "id": "story:4db83353e4e1bb87",
-   "kind": "story",
-   "file": "202612211241-4db83353e4e1-hikaye.jpg",
-   "caption": "22 ilde uyuşturucu operasyonu\n\nİçişleri Bakanlığı, 22 ilde düzenlenen operasyonlarda gözaltına alınan 207 kişiden 137'sinin tutuklandığını duyurdu.\n\nKaynak: AA",
-   "created": "2026-12-21T09:41:07.731806+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -187,6 +169,12 @@
    "kind": "story",
    "media": "18094341938315863",
    "at": "2026-12-21T06:31:51.354561+00:00"
+  },
+  {
+   "id": "story:4db83353e4e1bb87",
+   "kind": "story",
+   "media": "18205505470375708",
+   "at": "2026-12-21T09:42:20.302934+00:00"
   }
  ]
 }
