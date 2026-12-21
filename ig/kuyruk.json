@@ -1,18 +1,18 @@
 {
- "items": [],
- "posted": [
+ "items": [
   {
-   "id": "image:e62b0089d8a1fa2a",
+   "id": "image:2c29d80f69c97a23",
    "kind": "image",
-   "media": "18652997947050097",
-   "at": "2026-12-18T07:19:33.279438+00:00"
-  },
-  {
-   "id": "reel:tg-ihacomtr-38127",
-   "kind": "reel",
-   "media": "18125481800283033",
-   "at": "2026-12-18T07:20:01.117252+00:00"
-  },
+   "file": "202612211056-2c29d80f69c9.jpg",
+   "caption": "Hrant Dink cinayetinde yeni soruşturma\n\nDink ailesinin şikayet dilekçesi üzerine İstanbul Cumhuriyet Başsavcılığı yeni bir soruşturma başlattı.\n\nKaynak: AA",
+   "created": "2026-12-21T07:56:43.903286+00:00",
+   "files": [
+    "202612211056-2c29d80f69c9.jpg",
+    "202612211056-2c29d80f69c9-2.jpg"
+   ]
+  }
+ ],
+ "posted": [
   {
    "id": "image:aa7ae715d2222683",
    "kind": "image",
