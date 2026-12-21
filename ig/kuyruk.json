@@ -1,23 +1,12 @@
 {
  "items": [
   {
-   "id": "image:ab0b97284685ceca",
-   "kind": "image",
-   "file": "202612211825-ab0b97284685.jpg",
-   "caption": "Cumhurbaşkanı Erdoğan, 15 Temmuz şehidi Ömer Halisdemir'in kızı ile damadını kabul etti\n\nCumhurbaşkanı Recep Tayyip Erdoğan, 15 Temmuz şehidi Ömer Halisdemir'in kızı Elif Nur Halisdemir ve damadı Muhammed Aslankol'u kabul etti.\n\nKaynak: TRT Haber",
-   "created": "2026-12-21T15:25:28.630012+00:00",
-   "files": [
-    "202612211825-ab0b97284685.jpg",
-    "202612211825-ab0b97284685-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-ihacomtr-38164",
    "kind": "reel",
    "file": "202612211911-tgihacomtr38.mp4",
    "caption": "Van'da 5.4 büyüklüğündeki deprem anı kamerada\n\nVan'ın Tuşba ilçesinde dün kaydedilen 5.4 büyüklüğündeki deprem anı güvenlik kameralarına yansıdı.\n\nKaynak: İHA",
-   "created": "2026-12-21T16:11:09.987874+00:00"
+   "created": "2026-12-21T16:11:09.987874+00:00",
+   "tries": 1
   }
  ],
  "posted": [
