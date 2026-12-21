@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "9386eeedf3c46d18",
-   "title": "14 ildeki yasa dışı bahis operasyonlarında yakalanan 27 şüpheli tutuklandı",
-   "at": "2026-12-18T08:16:50.133569+00:00"
-  },
-  {
    "id": "aa7ae715d2222683",
    "title": "Anket: Yunanistan'da halkın yarısı İsrail bağlantılı dinleme skandalı nedeniyle hükümetin istifasını istiyor",
    "at": "2026-12-18T09:47:17.871391+00:00"
@@ -229,10 +224,15 @@
    "id": "2c29d80f69c97a23",
    "title": "Gazeteci Hrant Dink'in öldürülmesine ilişkin yeni soruşturma",
    "at": "2026-12-21T07:56:43.903286+00:00"
+  },
+  {
+   "id": "tg-anadoluajansi-54697",
+   "title": "ABD'de Kongre üyeleri, İsrail'e 7 milyar dolarlık saldırı silahları satış planına karşı çıkıyor ",
+   "at": "2026-12-21T08:48:08.968696+00:00"
   }
  ],
  "day": "2026-12-21",
- "day_count": 5,
- "last_post_at": "2026-12-21T07:56:43.903286+00:00",
+ "day_count": 6,
+ "last_post_at": "2026-12-21T08:48:08.968696+00:00",
  "night_count": 1
 }
