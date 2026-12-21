@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "1f5ebe475da0bca4",
-   "title": "SON DAKİKA | Bakan Güler'den S-400 açıklaması: \"Elimizden çıkarmak istiyoruz\"",
-   "at": "2026-12-18T16:23:52.844586+00:00"
-  },
-  {
    "id": "tg-anadoluajansi-54667",
    "title": "Bayraktar TB2 SİHA, 1,5 milyon uçuş saatini aşarak Türk havacılık tarihinde yeni bir rekora imza attı",
    "at": "2026-12-18T17:57:07.956869+00:00"
@@ -229,10 +224,15 @@
    "id": "ab0b97284685ceca",
    "title": "Cumhurbaşkanı Erdoğan, 15 Temmuz şehidi Ömer Halisdemir'in kızı ile damadını kabul etti",
    "at": "2026-12-21T15:25:28.630012+00:00"
+  },
+  {
+   "id": "a38541c1aa84676b",
+   "title": "Son dakika haberi: Kabine Toplantısı sona erdi! Cumhurbaşkanı Erdoğan'dan önemli açıklamalar",
+   "at": "2026-12-21T16:58:08.901156+00:00"
   }
  ],
  "day": "2026-12-21",
- "day_count": 12,
- "last_post_at": "2026-12-21T15:25:28.630012+00:00",
+ "day_count": 13,
+ "last_post_at": "2026-12-21T16:58:08.901156+00:00",
  "night_count": 1
 }
