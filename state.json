@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "aa7ae715d2222683",
-   "title": "Anket: Yunanistan'da halkın yarısı İsrail bağlantılı dinleme skandalı nedeniyle hükümetin istifasını istiyor",
-   "at": "2026-12-18T09:47:17.871391+00:00"
-  },
-  {
    "id": "ca6cfdaf764e95b8",
    "title": "Ankara'da yeni nesil suç örgütlerine operasyon: 12 gözaltı",
    "at": "2026-12-18T11:04:19.114597+00:00"
@@ -234,10 +229,15 @@
    "id": "4db83353e4e1bb87",
    "title": "22 ildeki uyuşturucu operasyonlarında gözaltına alınan 207 şüpheliden 137'si tutuklandı",
    "at": "2026-12-21T09:41:07.731806+00:00"
+  },
+  {
+   "id": "tg-trthaberdijital-70255",
+   "title": "Yeni asgari ücret ne olacak?",
+   "at": "2026-12-21T10:34:03.734367+00:00"
   }
  ],
  "day": "2026-12-21",
- "day_count": 7,
- "last_post_at": "2026-12-21T09:41:07.731806+00:00",
+ "day_count": 8,
+ "last_post_at": "2026-12-21T10:34:03.734367+00:00",
  "night_count": 1
 }
