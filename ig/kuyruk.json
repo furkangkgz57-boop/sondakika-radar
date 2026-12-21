@@ -11,15 +11,16 @@
     "202612210834-6ff8862d4894-2.jpg"
    ],
    "tries": 1
+  },
+  {
+   "id": "story:c5d97eab24fcf8e9",
+   "kind": "story",
+   "file": "202612210930-c5d97eab24fc-hikaye.jpg",
+   "caption": "Yılın son kabine toplantısında gündem ekonomi ve dış politika\n\nCumhurbaşkanı Erdoğan başkanlığında toplanan kabinede asgari ücret, emekli maaşları ve dış politikadaki son gelişmeler değerlendirilecek.\n\nKaynak: CNN Türk",
+   "created": "2026-12-21T06:30:31.886879+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "story:977914da56bea20a",
-   "kind": "story",
-   "media": "18037769372884695",
-   "at": "2026-12-18T06:15:35.828614+00:00"
-  },
   {
    "id": "image:e62b0089d8a1fa2a",
    "kind": "image",

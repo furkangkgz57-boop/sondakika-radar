@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "977914da56bea20a",
-   "title": "İstanbul'da silahlı suç örgütüne operasyon: 39 şüpheli yakalandı",
-   "at": "2026-12-18T06:14:19.446506+00:00"
-  },
-  {
    "id": "e62b0089d8a1fa2a",
    "title": "İstanbul'da yasa dışı bahis soruşturmasında futbol federasyonu yönetim kurulu üyesi gözaltına alındı",
    "at": "2026-12-18T07:17:09.105251+00:00"
@@ -229,10 +224,15 @@
    "id": "6ff8862d48941010",
    "title": "Bakan Işıkhan'dan 'emekliye refah payı' açıklaması",
    "at": "2026-12-21T05:34:29.155709+00:00"
+  },
+  {
+   "id": "c5d97eab24fcf8e9",
+   "title": "Yılın son kabinesi bugün toplanıyor: Asgari ücret, emekli maaşı, dış politika masada",
+   "at": "2026-12-21T06:30:31.886879+00:00"
   }
  ],
  "day": "2026-12-21",
- "day_count": 3,
- "last_post_at": "2026-12-21T05:34:29.155709+00:00",
+ "day_count": 4,
+ "last_post_at": "2026-12-21T06:30:31.886879+00:00",
  "night_count": 1
 }
