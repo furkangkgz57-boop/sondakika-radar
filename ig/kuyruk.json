@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:470259f06074de3a",
+   "kind": "image",
+   "file": "202612211505-470259f06074.jpg",
+   "caption": "Vedat Işıkhan: (Asgari ücret komisyonu hk.)\n\nBakan Işıkhan, Asgari Ücret Tespit Komisyonu'nun yapısına ilişkin ocak ya da şubat ayının başında çalıştay düzenlemeyi planladıklarını bildirdi.\n\nKaynak: AA",
+   "created": "2026-12-21T12:05:19.284861+00:00",
+   "files": [
+    "202612211505-470259f06074.jpg",
+    "202612211505-470259f06074-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-ihacomtr-38160",
+   "kind": "reel",
+   "file": "202612211505-tgihacomtr38.mp4",
+   "caption": "ABD'de kar fırtınası: 610 bin abone elektriksiz\n\nABD'nin Washington, Oregon ve California eyaletlerinde etkili olan kar fırtınası nedeniyle 610 binden fazla haneye elektrik verilemiyor.\n\nKaynak: İHA",
+   "created": "2026-12-21T12:05:19.284861+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "image:4bf89eebf747128f",
