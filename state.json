@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "678c87014406e9e6",
-   "title": "Küba, ABD'nin olası askeri operasyonuna tüm gücüyle karşılık verecek",
-   "at": "2026-12-18T04:14:12.108976+00:00"
-  },
-  {
    "id": "09debf214f619efe",
    "title": "Yasa dışı bahis soruşturması: TFF yöneticisi Kıray gözaltına alındı",
    "at": "2026-12-18T05:30:51.909525+00:00"
@@ -229,10 +224,15 @@
    "id": "6c38ac18948e5156",
    "title": "Denizlide iki otomobil çarpıştı: 2 ölü, 5 yaralı",
    "at": "2026-12-21T03:35:35.781669+00:00"
+  },
+  {
+   "id": "fdc854022b68f2eb",
+   "title": "Beştepe'de yılın son kabine toplantısı",
+   "at": "2026-12-21T04:33:59.049720+00:00"
   }
  ],
  "day": "2026-12-21",
- "day_count": 1,
- "last_post_at": "2026-12-21T03:35:35.781669+00:00",
+ "day_count": 2,
+ "last_post_at": "2026-12-21T04:33:59.049720+00:00",
  "night_count": 1
 }
