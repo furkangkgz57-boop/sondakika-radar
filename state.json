@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "09debf214f619efe",
-   "title": "Yasa dışı bahis soruşturması: TFF yöneticisi Kıray gözaltına alındı",
-   "at": "2026-12-18T05:30:51.909525+00:00"
-  },
-  {
    "id": "977914da56bea20a",
    "title": "İstanbul'da silahlı suç örgütüne operasyon: 39 şüpheli yakalandı",
    "at": "2026-12-18T06:14:19.446506+00:00"
@@ -229,10 +224,15 @@
    "id": "fdc854022b68f2eb",
    "title": "Beştepe'de yılın son kabine toplantısı",
    "at": "2026-12-21T04:33:59.049720+00:00"
+  },
+  {
+   "id": "6ff8862d48941010",
+   "title": "Bakan Işıkhan'dan 'emekliye refah payı' açıklaması",
+   "at": "2026-12-21T05:34:29.155709+00:00"
   }
  ],
  "day": "2026-12-21",
- "day_count": 2,
- "last_post_at": "2026-12-21T04:33:59.049720+00:00",
+ "day_count": 3,
+ "last_post_at": "2026-12-21T05:34:29.155709+00:00",
  "night_count": 1
 }
