@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "d7e62e5c05c22e93",
-   "title": "Yasa dışı bahiste 6 gözaltı",
-   "at": "2026-12-19T04:22:00.096452+00:00"
-  },
-  {
    "id": "294b47e141b7d6ed",
    "title": "24 yaşındaki Bahar sokakta öldürüldü",
    "at": "2026-12-19T05:28:51.876610+00:00"
@@ -229,10 +224,15 @@
    "id": "5b93f4af93567cbc",
    "title": "MHK soruşturmasında 3 şüpheli tutuklandı",
    "at": "2026-12-21T22:03:56.351780+00:00"
+  },
+  {
+   "id": "34b2586f22c96edd",
+   "title": "İsrail Savunma Bakanı Liberman, katil Netanyahu'nun İran'a saldırı için yasa dışı emir verdiğini söyledi",
+   "at": "2026-12-22T04:37:48.433410+00:00"
   }
  ],
  "day": "2026-12-22",
- "day_count": 2,
- "last_post_at": "2026-12-21T22:03:56.351780+00:00",
+ "day_count": 3,
+ "last_post_at": "2026-12-22T04:37:48.433410+00:00",
  "night_count": 2
 }
