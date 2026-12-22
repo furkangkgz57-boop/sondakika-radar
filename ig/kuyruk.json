@@ -9,21 +9,8 @@
    "files": [
     "202612221258-4159fa6a43df.jpg",
     "202612221258-4159fa6a43df-2.jpg"
-   ]
-  },
-  {
-   "id": "story:4159fa6a43df3dd5",
-   "kind": "story",
-   "file": "202612221258-4159fa6a43df-hikaye.jpg",
-   "caption": "Ram Ben-Barak: (Netanyahu'nun İran iddiası hk.)\n\nİsrail Meclis Komitesi Başkanı Ram Ben-Barak, Binyamin Netanyahu'nun \"Eisenkot İran'a saldırı emrini iptal etti\" yönündeki iddiasını yalanladı.\n\nKaynak: AA",
-   "created": "2026-12-22T09:58:49.151971+00:00"
-  },
-  {
-   "id": "reel:tg-ihacomtr-38173",
-   "kind": "reel",
-   "file": "202612221258-tgihacomtr38.mp4",
-   "caption": "Esenyurt'ta hareket eden kamyonunu durdurmak isteyen sürücü öldü\n\nEsenyurt'ta kaymaya başlayan kamyonunu durdurmaya çalışan sürücü, yaşanan kaza sonucu hayatını kaybetti.\n\nKaynak: İHA",
-   "created": "2026-12-22T09:58:49.151971+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -110,6 +97,18 @@
    "kind": "reel",
    "media": "18659726215042240",
    "at": "2026-12-22T07:24:36.106283+00:00"
+  },
+  {
+   "id": "story:4159fa6a43df3dd5",
+   "kind": "story",
+   "media": "18115557083179735",
+   "at": "2026-12-22T10:00:47.321062+00:00"
+  },
+  {
+   "id": "reel:tg-ihacomtr-38173",
+   "kind": "reel",
+   "media": "18112798385348072",
+   "at": "2026-12-22T10:01:20.360940+00:00"
   }
  ]
 }
