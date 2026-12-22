@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "294b47e141b7d6ed",
-   "title": "24 yaşındaki Bahar sokakta öldürüldü",
-   "at": "2026-12-19T05:28:51.876610+00:00"
-  },
-  {
    "id": "06567a1750d7f117",
    "title": "İsrail'in Gazze'ye saldırısında anne, baba ve kızları hayatını kaybetti",
    "at": "2026-12-19T06:37:55.721790+00:00"
@@ -234,10 +229,15 @@
    "id": "76972f3ceb7b6485",
    "title": "Alihan Kuriş suç örgütü soruşturmasında 38 şüpheli hakkında gözaltı kararı",
    "at": "2026-12-22T05:26:41.861950+00:00"
+  },
+  {
+   "id": "d98ae20941991e61",
+   "title": "Kripto operasyonuna 34 gözaltı kararı",
+   "at": "2026-12-22T06:12:10.452775+00:00"
   }
  ],
  "day": "2026-12-22",
- "day_count": 4,
- "last_post_at": "2026-12-22T05:26:41.861950+00:00",
+ "day_count": 5,
+ "last_post_at": "2026-12-22T06:12:10.452775+00:00",
  "night_count": 2
 }
