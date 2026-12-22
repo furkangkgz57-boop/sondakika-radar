@@ -1,31 +1,6 @@
 {
- "items": [
-  {
-   "id": "image:76972f3ceb7b6485",
-   "kind": "image",
-   "file": "202612220826-76972f3ceb7b.jpg",
-   "caption": "Alihan Kuriş suç örgütü soruşturması\n\nAnkara Cumhuriyet Başsavcılığı, Alihan Kuriş çıkar amaçlı suç örgütüne yönelik yürütülen soruşturma kapsamında 38 şüpheli hakkında gözaltı kararı verdi.\n\nKaynak: TRT Haber",
-   "created": "2026-12-22T05:26:41.861950+00:00",
-   "files": [
-    "202612220826-76972f3ceb7b.jpg",
-    "202612220826-76972f3ceb7b-2.jpg"
-   ],
-   "tries": 2
-  }
- ],
+ "items": [],
  "posted": [
-  {
-   "id": "image:06567a1750d7f117",
-   "kind": "image",
-   "media": "18114706385357067",
-   "at": "2026-12-19T06:39:20.902968+00:00"
-  },
-  {
-   "id": "story:06567a1750d7f117",
-   "kind": "story",
-   "media": "18140378428742850",
-   "at": "2026-12-19T06:39:28.750417+00:00"
-  },
   {
    "id": "image:17e9420254699733",
    "kind": "image",
