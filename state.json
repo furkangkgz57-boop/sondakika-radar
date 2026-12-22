@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "06567a1750d7f117",
-   "title": "İsrail'in Gazze'ye saldırısında anne, baba ve kızları hayatını kaybetti",
-   "at": "2026-12-19T06:37:55.721790+00:00"
-  },
-  {
    "id": "99e69b475d6680ea",
    "title": "\"Huzur İstanbul\" uygulamasında 1160 kişi yakalandı",
    "at": "2026-12-19T07:28:55.542270+00:00"
@@ -234,10 +229,15 @@
    "id": "d98ae20941991e61",
    "title": "Kripto operasyonuna 34 gözaltı kararı",
    "at": "2026-12-22T06:12:10.452775+00:00"
+  },
+  {
+   "id": "3a3c99bceaf00a38",
+   "title": "Eisenkot, görev tesliminde Netanyahu'nun kendisini İran'a saldırı planına ilişkin bilgilendirmediğini söyledi",
+   "at": "2026-12-22T07:22:03.790161+00:00"
   }
  ],
  "day": "2026-12-22",
- "day_count": 5,
- "last_post_at": "2026-12-22T06:12:10.452775+00:00",
+ "day_count": 6,
+ "last_post_at": "2026-12-22T07:22:03.790161+00:00",
  "night_count": 2
 }
