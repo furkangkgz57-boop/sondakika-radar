@@ -1,12 +1,25 @@
 {
- "items": [],
- "posted": [
+ "items": [
   {
-   "id": "story:d7a0d7b76a1a03ad",
-   "kind": "story",
-   "media": "18143668150649763",
-   "at": "2026-12-19T13:31:31.278366+00:00"
+   "id": "image:ebdfd0690a4ec3db",
+   "kind": "image",
+   "file": "202612221648-ebdfd0690a4e.jpg",
+   "caption": "İmamoğlu davasında mütalaa açıklandı\n\nDava mütalaasında, 'para kuleleri' olarak bilinen olayda paraların kaynağını gizlemek ve delilleri karartmak için sistematik bir mekanizma kurulduğu öne sürüldü.\n\nKaynak: AA",
+   "created": "2026-12-22T13:48:13.252437+00:00",
+   "files": [
+    "202612221648-ebdfd0690a4e.jpg",
+    "202612221648-ebdfd0690a4e-2.jpg"
+   ]
   },
+  {
+   "id": "story:ebdfd0690a4ec3db",
+   "kind": "story",
+   "file": "202612221648-ebdfd0690a4e-hikaye.jpg",
+   "caption": "İmamoğlu davasında mütalaa açıklandı\n\nDava mütalaasında, 'para kuleleri' olarak bilinen olayda paraların kaynağını gizlemek ve delilleri karartmak için sistematik bir mekanizma kurulduğu öne sürüldü.\n\nKaynak: AA",
+   "created": "2026-12-22T13:48:13.252437+00:00"
+  }
+ ],
+ "posted": [
   {
    "id": "reel:tg-trthaberdijital-70236",
    "kind": "reel",
