@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "df79a22729c8630e",
-   "title": "9 ilde yasa dışı üreme hücresi ticareti operasyonu: 3 şüpheli tutuklandı",
-   "at": "2026-12-19T15:34:35.272542+00:00"
-  },
-  {
    "id": "a2be40511f6ef33f",
    "title": "İsrail ordusu, Batı Şeria'ya başlattığı saldırının bir bölgeye odaklanarak sınırlandırıldığını öne sürdü",
    "at": "2026-12-19T16:37:30.084583+00:00"
@@ -234,10 +229,15 @@
    "id": "b78602d8f18438b6",
    "title": "Cumhurbaşkanı Erdoğan, eski KKTC Başbakanı Ünal Üstel'i kabul etti",
    "at": "2026-12-22T15:22:21.632233+00:00"
+  },
+  {
+   "id": "71cdffc40779fb71",
+   "title": "ABD Savunma Bakanı, Senato'da İran konusunda ifade vermeye çağrıldı",
+   "at": "2026-12-22T16:12:18.767160+00:00"
   }
  ],
  "day": "2026-12-22",
- "day_count": 13,
- "last_post_at": "2026-12-22T15:22:21.632233+00:00",
+ "day_count": 14,
+ "last_post_at": "2026-12-22T16:12:18.767160+00:00",
  "night_count": 2
 }
