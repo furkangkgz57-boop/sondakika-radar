@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "4a15d8f6ba9b20ce",
-   "title": "Yasa dışı ameliyatlara 19 tutuklama",
-   "at": "2026-12-19T11:12:18.541227+00:00"
-  },
-  {
    "id": "671781056f8566ef",
    "title": "İstanbul'daki yasa dışı cinsiyet değişikliği işlemlerine ilişkin soruşturmada 19 zanlı tutuklandı",
    "at": "2026-12-19T12:13:19.332308+00:00"
@@ -229,10 +224,15 @@
    "id": "4159fa6a43df3dd5",
    "title": "İsrail Meclis Komitesi Başkanı, Netanyahu'nun \"Eisenkot İran'a saldırı emrini iptal etti\" iddiasını yalanladı",
    "at": "2026-12-22T09:58:49.151971+00:00"
+  },
+  {
+   "id": "a6b4dc083d0318e1",
+   "title": "MSB, Sarıkamış şehitlerini andı",
+   "at": "2026-12-22T11:20:51.884533+00:00"
   }
  ],
  "day": "2026-12-22",
- "day_count": 8,
- "last_post_at": "2026-12-22T09:58:49.151971+00:00",
+ "day_count": 9,
+ "last_post_at": "2026-12-22T11:20:51.884533+00:00",
  "night_count": 2
 }
