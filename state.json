@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "66988b42a4a5faba",
-   "title": "Cumhurbaşkanı Erdoğan'dan şehit Piyade Er Mehmet Emin Topuz'un ailesine başsağlığı mesajı",
-   "at": "2026-12-20T16:38:50.704565+00:00"
-  },
-  {
    "id": "7c0f240fb95388ac",
    "title": "Van'ın Muradiye ilçesinde eğitime 2 gün ara verildi",
    "at": "2026-12-20T17:30:43.407374+00:00"
@@ -224,10 +219,15 @@
    "id": "6aab269e219eda8c",
    "title": "UNICEF: Gazze'de bu kış 5 bebek hipotermi, 7 çocuk kötü hava ve yaşam koşulları nedeniyle hayatını kaybetti",
    "at": "2026-12-23T15:49:10.895435+00:00"
+  },
+  {
+   "id": "2a8dca15a209f360",
+   "title": "Son dakika...Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi",
+   "at": "2026-12-23T17:23:16.623729+00:00"
   }
  ],
  "day": "2026-12-23",
- "day_count": 13,
- "last_post_at": "2026-12-23T15:49:10.895435+00:00",
+ "day_count": 14,
+ "last_post_at": "2026-12-23T17:23:16.623729+00:00",
  "night_count": 2
 }
