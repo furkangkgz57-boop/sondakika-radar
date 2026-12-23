@@ -10,30 +10,18 @@
     "202612231222-46fb87669803.jpg",
     "202612231222-46fb87669803-2.jpg"
    ],
-   "tries": 1
-  },
-  {
-   "id": "story:b19adf3d9c31bfad",
-   "kind": "story",
-   "file": "202612231314-b19adf3d9c31-hikaye.jpg",
-   "caption": "Recep Tayyip Erdoğan: (Ekonomi ve bölgesel barış hk.)\n\n\"Türkiye ekonomisi sapasağlam ayakta. Türkiye, barış ve istikrar adası olarak tüm kaos, çatışma ve savaş çemberinde en güçlü şekilde barışın mücadelesini veriyor.\"\n\nKaynak: AA",
-   "created": "2026-12-23T10:14:59.002076+00:00"
+   "tries": 2
   },
   {
    "id": "reel:tg-ihacomtr-38193",
    "kind": "reel",
    "file": "202612231314-tgihacomtr38.mp4",
    "caption": "Kocaeli'de kaza anı kamerada\n\nBaşiskele'de minibüsten kaçmaya çalışan otomobil, bekleyen taksiye çarptı. Kaza anı araç içi kamerasına yansıdı.\n\nKaynak: İHA",
-   "created": "2026-12-23T10:14:59.002076+00:00"
+   "created": "2026-12-23T10:14:59.002076+00:00",
+   "tries": 1
   }
  ],
  "posted": [
-  {
-   "id": "story:da346f69bc23eb2e",
-   "kind": "story",
-   "media": "18084352319418210",
-   "at": "2026-12-20T10:17:31.804411+00:00"
-  },
   {
    "id": "story:6419123715cc36a0",
    "kind": "story",
@@ -117,6 +105,12 @@
    "kind": "reel",
    "media": "17913323223332218",
    "at": "2026-12-23T07:39:38.560124+00:00"
+  },
+  {
+   "id": "story:b19adf3d9c31bfad",
+   "kind": "story",
+   "media": "18086932196349428",
+   "at": "2026-12-23T10:17:18.190222+00:00"
   }
  ]
 }
