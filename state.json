@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "6baa9b8424a78706",
-   "title": "Soykırımcı İsrail'in yardım girişini kısıtladığı Gazze'de bir bebek daha soğuktan hayatını kaybetti",
-   "at": "2026-12-20T14:33:49.759846+00:00"
-  },
-  {
    "id": "tg-anadoluajansi-54689",
    "title": "Irak Başbakanlık Askeri Ofisi'ne bağlı Güvenlik Medya Birimi: Irak kara sularında petrol tankerine kimliği belirsiz bir İHA ile saldırı düzenlendi",
    "at": "2026-12-20T15:48:10.921105+00:00"
@@ -224,10 +219,15 @@
    "id": "tg-trthaberdijital-70296",
    "title": "Cumhurbaşkanı Erdoğan'dan Suriye ziyaretine ilişkin açıklama:",
    "at": "2026-12-23T13:13:29.741652+00:00"
+  },
+  {
+   "id": "tg-ihacomtr-38198",
+   "title": "Cumhurbaşkanı Erdoğan: \"Türkiye’yi çatışmaların tarafı haline getirmeye yönelik tahrik ve tertiplere rağmen ülkemizin böyle bir tuzağa çekilmesine fırsat vermedik\"",
+   "at": "2026-12-23T15:03:28.113962+00:00"
   }
  ],
  "day": "2026-12-23",
- "day_count": 11,
- "last_post_at": "2026-12-23T13:13:29.741652+00:00",
+ "day_count": 12,
+ "last_post_at": "2026-12-23T15:03:28.113962+00:00",
  "night_count": 2
 }
