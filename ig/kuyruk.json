@@ -1,24 +1,12 @@
 {
  "items": [
   {
-   "id": "image:46fb876698039d14",
-   "kind": "image",
-   "file": "202612231222-46fb87669803.jpg",
-   "caption": "Kemal Memişoğlu: (Konya'daki bina çökmesi hk.)\n\nSağlık Bakanı Kemal Memişoğlu, Konya'da kısmen çöken binada hayatını kaybeden kişi sayısının 3'e yükseldiğini açıkladı.\n\nKaynak: AA",
-   "created": "2026-12-23T09:22:28.447652+00:00",
-   "files": [
-    "202612231222-46fb87669803.jpg",
-    "202612231222-46fb87669803-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-ihacomtr-38193",
    "kind": "reel",
    "file": "202612231314-tgihacomtr38.mp4",
    "caption": "Kocaeli'de kaza anı kamerada\n\nBaşiskele'de minibüsten kaçmaya çalışan otomobil, bekleyen taksiye çarptı. Kaza anı araç içi kamerasına yansıdı.\n\nKaynak: İHA",
    "created": "2026-12-23T10:14:59.002076+00:00",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "image:978dfc8223777bdd",
@@ -29,7 +17,8 @@
    "files": [
     "202612231356-978dfc822377.jpg",
     "202612231356-978dfc822377-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
