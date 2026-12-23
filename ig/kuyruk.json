@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:88012a4c9260f8ea",
-   "kind": "image",
-   "file": "202612231037-88012a4c9260.jpg",
-   "caption": "Gazze'de saldırı: 3 ölü, 8 yaralı\n\nİsrail ordusunun Gazze'nin merkezine düzenlediği saldırılarda 3 Filistinli hayatını kaybetti, 8 kişi yaralandı.\n\nKaynak: AA",
-   "created": "2026-12-23T07:37:48.602594+00:00",
-   "files": [
-    "202612231037-88012a4c9260.jpg",
-    "202612231037-88012a4c9260-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:46fb876698039d14",
    "kind": "image",
    "file": "202612231222-46fb87669803.jpg",
@@ -21,7 +9,8 @@
    "files": [
     "202612231222-46fb87669803.jpg",
     "202612231222-46fb87669803-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
