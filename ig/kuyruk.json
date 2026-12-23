@@ -9,14 +9,8 @@
    "files": [
     "202612231037-88012a4c9260.jpg",
     "202612231037-88012a4c9260-2.jpg"
-   ]
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70288",
-   "kind": "reel",
-   "file": "202612231037-tgtrthaberdi.mp4",
-   "caption": "Kantin işletmecisinden hayat kurtaran müdahale\n\nİstanbul Gaziosmanpaşa'da bir kantin işletmecisi, soluk borusuna yiyecek kaçan öğrenciyi Heimlich manevrası ile kurtardı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-23T07:37:48.602594+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -109,6 +103,12 @@
    "kind": "story",
    "media": "18041531366887729",
    "at": "2026-12-23T06:25:02.463277+00:00"
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70288",
+   "kind": "reel",
+   "media": "17913323223332218",
+   "at": "2026-12-23T07:39:38.560124+00:00"
   }
  ]
 }
