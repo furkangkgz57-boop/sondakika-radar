@@ -1,12 +1,25 @@
 {
- "items": [],
- "posted": [
+ "items": [
   {
-   "id": "reel:tg-trthaberdijital-70236",
-   "kind": "reel",
-   "media": "18056802329601241",
-   "at": "2026-12-20T05:18:44.228583+00:00"
+   "id": "image:c043d659c061a856",
+   "kind": "image",
+   "file": "202612230836-c043d659c061.jpg",
+   "caption": "Erdoğan'dan Reşat Sözen için başsağlığı mesajı\n\nCumhurbaşkanı Recep Tayyip Erdoğan, AK Parti Yalova teşkilatı kurucularından Reşat Sözen'in vefatı üzerine başsağlığı mesajı paylaştı.\n\nKaynak: AA",
+   "created": "2026-12-23T05:36:48.780524+00:00",
+   "files": [
+    "202612230836-c043d659c061.jpg",
+    "202612230836-c043d659c061-2.jpg"
+   ]
   },
+  {
+   "id": "reel:tg-anadoluajansi-54725",
+   "kind": "reel",
+   "file": "202612230836-tganadoluaja.mp4",
+   "caption": "Vedat Işıkhan: (Asgari ücret hk.)\n\n2027 yılında uygulanacak net asgari ücret tutarı 36 bin 521 lira olarak belirlendi. Bakan Işıkhan, asgari ücret desteğinin ise aylık 2 bin 270 lira olacağını duyurdu.\n\nKaynak: AA",
+   "created": "2026-12-23T05:36:48.780524+00:00"
+  }
+ ],
+ "posted": [
   {
    "id": "story:3bde780587f232db",
    "kind": "story",

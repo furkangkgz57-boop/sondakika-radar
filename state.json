@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "b3f2f5ec429edffa",
-   "title": "Van'da görevi başında rahatsızlanan asker şehit oldu",
-   "at": "2026-12-20T05:16:27.506575+00:00"
-  },
-  {
    "id": "3bde780587f232db",
    "title": "MSB: Bir arkadaşımız şehit oldu",
    "at": "2026-12-20T06:17:53.013301+00:00"
@@ -224,10 +219,15 @@
    "id": "4df34aec6d132ee7",
    "title": "İletişim Başkanı Duran'dan Sudan'da hayatını kaybedenler için taziye mesajı",
    "at": "2026-12-23T04:00:51.455897+00:00"
+  },
+  {
+   "id": "c043d659c061a856",
+   "title": "Cumhurbaşkanı Erdoğan'dan vefat eden Reşat Sözen için başsağlığı mesajı",
+   "at": "2026-12-23T05:36:48.780524+00:00"
   }
  ],
  "day": "2026-12-23",
- "day_count": 3,
- "last_post_at": "2026-12-23T04:00:51.455897+00:00",
+ "day_count": 4,
+ "last_post_at": "2026-12-23T05:36:48.780524+00:00",
  "night_count": 2
 }
