@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:2a8dca15a209f360",
-   "kind": "image",
-   "file": "202612232023-2a8dca15a209.jpg",
-   "caption": "Mithat Bülent Özmen tahliye edildi\n\nGörevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen'in tahliyesine karar verildi.\n\nKaynak: Sözcü",
-   "created": "2026-12-23T17:23:16.623729+00:00",
-   "files": [
-    "202612232023-2a8dca15a209.jpg",
-    "202612232023-2a8dca15a209-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:22ea36a29d10d451",
    "kind": "image",
    "file": "202612232150-22ea36a29d10.jpg",
@@ -21,14 +9,8 @@
    "files": [
     "202612232150-22ea36a29d10.jpg",
     "202612232150-22ea36a29d10-2.jpg"
-   ]
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70306",
-   "kind": "reel",
-   "file": "202612232150-tgtrthaberdi.mp4",
-   "caption": "Van'daki 5,4'lük depremden yeni görüntüler\n\nVan'da meydana gelen 5,4 büyüklüğündeki depreme ait yeni görüntüler ortaya çıktı. Sarsıntı anına ait yeni kayıtlar paylaşıldı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-23T18:50:42.094941+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -127,6 +109,12 @@
    "kind": "reel",
    "media": "18139129375708386",
    "at": "2026-12-23T16:32:47.204197+00:00"
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70306",
+   "kind": "reel",
+   "media": "18123342043794130",
+   "at": "2026-12-23T18:53:34.357667+00:00"
   }
  ]
 }
