@@ -1,26 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:tg-ihacomtr-38198",
-   "kind": "image",
-   "file": "202612231803-tgihacomtr38.jpg",
-   "caption": "Recep Tayyip Erdoğan: (Bölgesel çatışmalar hk.)\n\n\"Türkiye'yi çatışmaların tarafı haline getirmeye yönelik tahrik ve tertiplere rağmen ülkemizin böyle bir tuzağa çekilmesine fırsat vermedik.\"\n\nKaynak: İHA",
-   "created": "2026-12-23T15:03:28.113962+00:00",
-   "files": [
-    "202612231803-tgihacomtr38.jpg",
-    "202612231803-tgihacomtr38-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70296",
-   "kind": "reel",
-   "file": "202612231803-tgtrthaberdi.mp4",
-   "caption": "Recep Tayyip Erdoğan: (Suriye ziyareti hk.)\n\n\"Şu anda belirlediğimiz, kesinleşen bir takvimimiz yok. İnşallah en kısa zamanda Suriye ziyaretimizi gerçekleştirmeyi planlıyoruz.\"\n\nKaynak: TRT Haber",
-   "created": "2026-12-23T15:03:28.113962+00:00",
-   "tries": 2
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "reel:tg-trthaberdijital-70247",
