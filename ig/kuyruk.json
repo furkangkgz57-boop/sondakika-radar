@@ -1,23 +1,12 @@
 {
  "items": [
   {
-   "id": "image:978dfc8223777bdd",
-   "kind": "image",
-   "file": "202612231356-978dfc822377.jpg",
-   "caption": "Akın Gürlek: (Tayfun Kahraman kararı hk.)\n\nYerel mahkeme ihlal kararının gereğini yerine getirdi. Orada ihlal kararı gerekçesini tam olarak mahkemenin yerine koymamasıydı.\n\nKaynak: AA",
-   "created": "2026-12-23T10:56:54.887546+00:00",
-   "files": [
-    "202612231356-978dfc822377.jpg",
-    "202612231356-978dfc822377-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-ihacomtr-38195",
    "kind": "reel",
    "file": "202612231515-tgihacomtr38.mp4",
    "caption": "Siirt'te 8 araç birbirine girdi\n\nSiirt'te buzlanma nedeniyle meydana gelen ve 8 aracın karıştığı zincirleme kaza, araç içi kamerasına saniye saniye yansıdı. Olayda 2 kişi yaralandı.\n\nKaynak: İHA",
-   "created": "2026-12-23T12:15:03.567843+00:00"
+   "created": "2026-12-23T12:15:03.567843+00:00",
+   "tries": 1
   }
  ],
  "posted": [
