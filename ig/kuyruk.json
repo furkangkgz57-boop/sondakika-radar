@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:88012a4c9260f8ea",
+   "kind": "image",
+   "file": "202612231037-88012a4c9260.jpg",
+   "caption": "Gazze'de saldırı: 3 ölü, 8 yaralı\n\nİsrail ordusunun Gazze'nin merkezine düzenlediği saldırılarda 3 Filistinli hayatını kaybetti, 8 kişi yaralandı.\n\nKaynak: AA",
+   "created": "2026-12-23T07:37:48.602594+00:00",
+   "files": [
+    "202612231037-88012a4c9260.jpg",
+    "202612231037-88012a4c9260-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70288",
+   "kind": "reel",
+   "file": "202612231037-tgtrthaberdi.mp4",
+   "caption": "Kantin işletmecisinden hayat kurtaran müdahale\n\nİstanbul Gaziosmanpaşa'da bir kantin işletmecisi, soluk borusuna yiyecek kaçan öğrenciyi Heimlich manevrası ile kurtardı.\n\nKaynak: TRT Haber",
+   "created": "2026-12-23T07:37:48.602594+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "reel:tg-trthaberdijital-70232",
