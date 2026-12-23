@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "tg-anadoluajansi-54689",
-   "title": "Irak Başbakanlık Askeri Ofisi'ne bağlı Güvenlik Medya Birimi: Irak kara sularında petrol tankerine kimliği belirsiz bir İHA ile saldırı düzenlendi",
-   "at": "2026-12-20T15:48:10.921105+00:00"
-  },
-  {
    "id": "66988b42a4a5faba",
    "title": "Cumhurbaşkanı Erdoğan'dan şehit Piyade Er Mehmet Emin Topuz'un ailesine başsağlığı mesajı",
    "at": "2026-12-20T16:38:50.704565+00:00"
@@ -224,10 +219,15 @@
    "id": "tg-ihacomtr-38198",
    "title": "Cumhurbaşkanı Erdoğan: \"Türkiye’yi çatışmaların tarafı haline getirmeye yönelik tahrik ve tertiplere rağmen ülkemizin böyle bir tuzağa çekilmesine fırsat vermedik\"",
    "at": "2026-12-23T15:03:28.113962+00:00"
+  },
+  {
+   "id": "6aab269e219eda8c",
+   "title": "UNICEF: Gazze'de bu kış 5 bebek hipotermi, 7 çocuk kötü hava ve yaşam koşulları nedeniyle hayatını kaybetti",
+   "at": "2026-12-23T15:49:10.895435+00:00"
   }
  ],
  "day": "2026-12-23",
- "day_count": 12,
- "last_post_at": "2026-12-23T15:03:28.113962+00:00",
+ "day_count": 13,
+ "last_post_at": "2026-12-23T15:49:10.895435+00:00",
  "night_count": 2
 }
