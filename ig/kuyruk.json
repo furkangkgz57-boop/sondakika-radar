@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:0b2a11ff09513dd3",
-   "kind": "image",
-   "file": "202612241527-0b2a11ff0951.jpg",
-   "caption": "Merkez Bankası rezervlerinde 1 milyar dolarlık düşüş\n\nTCMB'nin toplam rezervleri 18 Aralık haftasında 1 milyar 41 milyon dolar azalarak 143 milyar 260 milyon dolara geriledi.\n\nKaynak: AA",
-   "created": "2026-12-24T12:27:26.297075+00:00",
-   "files": [
-    "202612241527-0b2a11ff0951.jpg",
-    "202612241527-0b2a11ff0951-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:1057728369271ac6",
    "kind": "image",
    "file": "202612241629-105772836927.jpg",
@@ -22,7 +10,7 @@
     "202612241629-105772836927.jpg",
     "202612241629-105772836927-2.jpg"
    ],
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "reel:tg-trthaberdijital-70313",
@@ -30,16 +18,10 @@
    "file": "202612241629-tgtrthaberdi.mp4",
    "caption": "TUSAŞ'tan KAAN paylaşımı\n\nTUSAŞ, KAAN ile ilgili paylaşımında \"Ve sabır olmasaydı yeryüzünde bir gün kalınabilir miydi?\" ifadesine yer verdi.\n\nKaynak: TRT Haber",
    "created": "2026-12-24T13:29:52.793857+00:00",
-   "tries": 1
+   "tries": 2
   }
  ],
  "posted": [
-  {
-   "id": "story:c1f092ecb49226a5",
-   "kind": "story",
-   "media": "18152457271598206",
-   "at": "2026-12-21T13:52:50.352544+00:00"
-  },
   {
    "id": "story:d98ae20941991e61",
    "kind": "story",
