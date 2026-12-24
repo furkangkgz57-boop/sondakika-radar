@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "2c29d80f69c97a23",
-   "title": "Gazeteci Hrant Dink'in öldürülmesine ilişkin yeni soruşturma",
-   "at": "2026-12-21T07:56:43.903286+00:00"
-  },
-  {
    "id": "tg-anadoluajansi-54697",
    "title": "ABD'de Kongre üyeleri, İsrail'e 7 milyar dolarlık saldırı silahları satış planına karşı çıkıyor ",
    "at": "2026-12-21T08:48:08.968696+00:00"
@@ -234,10 +229,15 @@
    "id": "484b37923d64888f",
    "title": "Van'da yolcu otobüsü şarampole yuvarlandı: 13 yaralı",
    "at": "2026-12-24T07:39:03.239295+00:00"
+  },
+  {
+   "id": "tg-trthaberdijital-70309",
+   "title": "Kalkınma Yolu'nda tarihi imza.",
+   "at": "2026-12-24T08:34:02.491139+00:00"
   }
  ],
  "day": "2026-12-24",
- "day_count": 6,
- "last_post_at": "2026-12-24T07:39:03.239295+00:00",
+ "day_count": 7,
+ "last_post_at": "2026-12-24T08:34:02.491139+00:00",
  "night_count": 2
 }
