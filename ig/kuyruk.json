@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:484b37923d64888f",
+   "kind": "image",
+   "file": "202612241039-484b37923d64.jpg",
+   "caption": "Van'da yolcu otobüsü kazası\n\nVan'ın Gevaş ilçesinde şarampole devrilen yolcu otobüsünde 13 kişi yaralandı. Yaralılar çevredeki hastanelere kaldırıldı.\n\nKaynak: TRT Haber",
+   "created": "2026-12-24T07:39:03.239295+00:00",
+   "files": [
+    "202612241039-484b37923d64.jpg",
+    "202612241039-484b37923d64-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-ihacomtr-38202",
+   "kind": "reel",
+   "file": "202612241039-tgihacomtr38.mp4",
+   "caption": "Gaziantep'te otomobilin yan yattığı kaza kamerada\n\nGaziantep'te ara sokaktan çıkan araca çarpan otomobil yan yatarak metrelerce savruldu. Kaza anı kameralara yansıdı.\n\nKaynak: İHA",
+   "created": "2026-12-24T07:39:03.239295+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "story:4db83353e4e1bb87",

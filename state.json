@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "c5d97eab24fcf8e9",
-   "title": "Yılın son kabinesi bugün toplanıyor: Asgari ücret, emekli maaşı, dış politika masada",
-   "at": "2026-12-21T06:30:31.886879+00:00"
-  },
-  {
    "id": "2c29d80f69c97a23",
    "title": "Gazeteci Hrant Dink'in öldürülmesine ilişkin yeni soruşturma",
    "at": "2026-12-21T07:56:43.903286+00:00"
@@ -234,10 +229,15 @@
    "id": "3f6a8172522b869c",
    "title": "ABD'li kongre üyelerinden Trump yönetimine Suriye'de yatırıma izin verilmesi çağrısı",
    "at": "2026-12-24T06:25:42.400029+00:00"
+  },
+  {
+   "id": "484b37923d64888f",
+   "title": "Van'da yolcu otobüsü şarampole yuvarlandı: 13 yaralı",
+   "at": "2026-12-24T07:39:03.239295+00:00"
   }
  ],
  "day": "2026-12-24",
- "day_count": 5,
- "last_post_at": "2026-12-24T06:25:42.400029+00:00",
+ "day_count": 6,
+ "last_post_at": "2026-12-24T07:39:03.239295+00:00",
  "night_count": 2
 }
