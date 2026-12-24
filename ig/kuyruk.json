@@ -1,26 +1,6 @@
 {
  "items": [
   {
-   "id": "image:8ed4b5abfb460ffc",
-   "kind": "image",
-   "file": "202612241850-8ed4b5abfb46.jpg",
-   "caption": "Şam'da araç patlaması: 2 ölü, 6 yaralı\n\nSuriye'nin başkenti Şam'da bir araçta meydana gelen patlamada 2 kişi hayatını kaybetti, 6 kişi yaralandı.\n\nKaynak: AA",
-   "created": "2026-12-24T15:50:08.471078+00:00",
-   "files": [
-    "202612241850-8ed4b5abfb46.jpg",
-    "202612241850-8ed4b5abfb46-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70313",
-   "kind": "reel",
-   "file": "202612241850-tgtrthaberdi.mp4",
-   "caption": "TUSAŞ'tan dikkat çeken KAAN paylaşımı\n\nTUSAŞ, KAAN paylaşımında \"Ve sabır olmasaydı yeryüzünde bir gün kalınabilir miydi?\" ifadesine yer verdi.\n\nKaynak: TRT Haber",
-   "created": "2026-12-24T15:50:08.471078+00:00",
-   "tries": 2
-  },
-  {
    "id": "image:f58fcdc340c3df77",
    "kind": "image",
    "file": "202612242013-f58fcdc340c3.jpg",
@@ -29,7 +9,8 @@
    "files": [
     "202612242013-f58fcdc340c3.jpg",
     "202612242013-f58fcdc340c3-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
