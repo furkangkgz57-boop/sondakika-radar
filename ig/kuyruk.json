@@ -1,5 +1,17 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:0b2a11ff09513dd3",
+   "kind": "image",
+   "file": "202612241527-0b2a11ff0951.jpg",
+   "caption": "Merkez Bankası rezervlerinde 1 milyar dolarlık düşüş\n\nTCMB'nin toplam rezervleri 18 Aralık haftasında 1 milyar 41 milyon dolar azalarak 143 milyar 260 milyon dolara geriledi.\n\nKaynak: AA",
+   "created": "2026-12-24T12:27:26.297075+00:00",
+   "files": [
+    "202612241527-0b2a11ff0951.jpg",
+    "202612241527-0b2a11ff0951-2.jpg"
+   ]
+  }
+ ],
  "posted": [
   {
    "id": "story:c1f092ecb49226a5",
