@@ -1,25 +1,6 @@
 {
- "items": [
-  {
-   "id": "image:2aab2761705f660f",
-   "kind": "image",
-   "file": "202612240838-2aab2761705f.jpg",
-   "caption": "Bazı atama ve görevden alma kararları Resmi Gazete'de\n\nCumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla Resmi Gazete'de bazı atama ve görevden alma kararları yayımlandı.\n\nKaynak: AA",
-   "created": "2026-12-24T05:38:15.431315+00:00",
-   "files": [
-    "202612240838-2aab2761705f.jpg",
-    "202612240838-2aab2761705f-2.jpg"
-   ],
-   "tries": 2
-  }
- ],
+ "items": [],
  "posted": [
-  {
-   "id": "story:c5d97eab24fcf8e9",
-   "kind": "story",
-   "media": "18094341938315863",
-   "at": "2026-12-21T06:31:51.354561+00:00"
-  },
   {
    "id": "story:4db83353e4e1bb87",
    "kind": "story",
