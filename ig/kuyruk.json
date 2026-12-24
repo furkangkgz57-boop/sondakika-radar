@@ -9,14 +9,8 @@
    "files": [
     "202612241312-tganadoluaja.jpg",
     "202612241312-tganadoluaja-2.jpg"
-   ]
-  },
-  {
-   "id": "story:tg-anadoluajansi-54741",
-   "kind": "story",
-   "file": "202612241312-tganadoluaja-hikaye.jpg",
-   "caption": "Zeki Aktürk: (S-400 devri ve F-35 süreci hk.)\n\n\"S-400'lerin devir işlemlerinin tamamlanmasının ardından CAATSA yaptırımlarının kaldırılması ve F-35 tedarikinin önündeki hukuki engellerin aşılmasına yönelik süreç eş zamanlı yürütülebilecek.\"\n\nKaynak: AA",
-   "created": "2026-12-24T10:12:42.269000+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -115,6 +109,12 @@
    "kind": "reel",
    "media": "18429385159158954",
    "at": "2026-12-24T07:41:45.800171+00:00"
+  },
+  {
+   "id": "story:tg-anadoluajansi-54741",
+   "kind": "story",
+   "media": "18130547416915259",
+   "at": "2026-12-24T10:14:07.688326+00:00"
   }
  ]
 }
