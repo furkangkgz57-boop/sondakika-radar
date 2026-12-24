@@ -9,14 +9,8 @@
    "files": [
     "202612241039-484b37923d64.jpg",
     "202612241039-484b37923d64-2.jpg"
-   ]
-  },
-  {
-   "id": "reel:tg-ihacomtr-38202",
-   "kind": "reel",
-   "file": "202612241039-tgihacomtr38.mp4",
-   "caption": "Gaziantep'te otomobilin yan yattığı kaza kamerada\n\nGaziantep'te ara sokaktan çıkan araca çarpan otomobil yan yatarak metrelerce savruldu. Kaza anı kameralara yansıdı.\n\nKaynak: İHA",
-   "created": "2026-12-24T07:39:03.239295+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -115,6 +109,12 @@
    "kind": "story",
    "media": "18001454853050935",
    "at": "2026-12-24T06:26:59.945639+00:00"
+  },
+  {
+   "id": "reel:tg-ihacomtr-38202",
+   "kind": "reel",
+   "media": "18429385159158954",
+   "at": "2026-12-24T07:41:45.800171+00:00"
   }
  ]
 }
