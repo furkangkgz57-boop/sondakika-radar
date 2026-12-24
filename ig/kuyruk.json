@@ -10,7 +10,7 @@
     "202612241527-0b2a11ff0951.jpg",
     "202612241527-0b2a11ff0951-2.jpg"
    ],
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "image:1057728369271ac6",
@@ -21,21 +21,16 @@
    "files": [
     "202612241629-105772836927.jpg",
     "202612241629-105772836927-2.jpg"
-   ]
-  },
-  {
-   "id": "story:1057728369271ac6",
-   "kind": "story",
-   "file": "202612241629-105772836927-hikaye.jpg",
-   "caption": "Erdoğan Öz: (Grip vakaları hk.)\n\n\"Şu an için bir salgından bahsetmek mümkün değil.\" Sağlık Bakanlığı, kış aylarındaki artışın mevsimsel olduğunu açıkladı.\n\nKaynak: AA",
-   "created": "2026-12-24T13:29:52.793857+00:00"
+   ],
+   "tries": 1
   },
   {
    "id": "reel:tg-trthaberdijital-70313",
    "kind": "reel",
    "file": "202612241629-tgtrthaberdi.mp4",
    "caption": "TUSAŞ'tan KAAN paylaşımı\n\nTUSAŞ, KAAN ile ilgili paylaşımında \"Ve sabır olmasaydı yeryüzünde bir gün kalınabilir miydi?\" ifadesine yer verdi.\n\nKaynak: TRT Haber",
-   "created": "2026-12-24T13:29:52.793857+00:00"
+   "created": "2026-12-24T13:29:52.793857+00:00",
+   "tries": 1
   }
  ],
  "posted": [
@@ -140,6 +135,12 @@
    "kind": "story",
    "media": "18130547416915259",
    "at": "2026-12-24T10:14:07.688326+00:00"
+  },
+  {
+   "id": "story:1057728369271ac6",
+   "kind": "story",
+   "media": "17955387897362871",
+   "at": "2026-12-24T13:32:52.857246+00:00"
   }
  ]
 }
