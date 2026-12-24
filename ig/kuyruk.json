@@ -1,24 +1,12 @@
 {
  "items": [
   {
-   "id": "image:f58fcdc340c3df77",
-   "kind": "image",
-   "file": "202612242013-f58fcdc340c3.jpg",
-   "caption": "Erdoğan, AYM Başkanı İnce'yi kabul etti\n\nCumhurbaşkanı Recep Tayyip Erdoğan, Anayasa Mahkemesi Başkanı Muhterem İnce ile görüştü.\n\nKaynak: AA",
-   "created": "2026-12-24T17:13:24.431878+00:00",
-   "files": [
-    "202612242013-f58fcdc340c3.jpg",
-    "202612242013-f58fcdc340c3-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-trthaberdijital-70313",
    "kind": "reel",
    "file": "202612242051-tgtrthaberdi.mp4",
    "caption": "TUSAŞ: (KAAN paylaşımı hk.)\n\n\"Ve sabır olmasaydı yeryüzünde bir gün kalınabilir miydi?\"\n\nKaynak: TRT Haber",
    "created": "2026-12-24T17:51:56.723797+00:00",
-   "tries": 1
+   "tries": 2
   }
  ],
  "posted": [
