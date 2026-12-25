@@ -1,24 +1,12 @@
 {
  "items": [
   {
-   "id": "image:35344bb20e1d08b6",
-   "kind": "image",
-   "file": "202612251440-35344bb20e1d.jpg",
-   "caption": "Donald Trump: (İran ve Rusya hk.)\n\nİran ile diplomatik çözümden yana olduğunu belirten Trump, İsrail'in İran'a saldırabileceğini söyledi ve Rusya ile Ukrayna'nın kendisini hayal kırıklığına uğrattığını açıkladı.\n\nKaynak: Habertürk",
-   "created": "2026-12-25T11:40:52.261069+00:00",
-   "files": [
-    "202612251440-35344bb20e1d.jpg",
-    "202612251440-35344bb20e1d-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-ihacomtr-38215",
    "kind": "reel",
    "file": "202612251520-tgihacomtr38.mp4",
    "caption": "KAAN-1'in ilk uçuşundan yeni görüntüler\n\nSavunma Sanayii Başkanlığı, Milli Muharip Uçak KAAN'ın seri üretime esas prototipi KAAN-1'in ilk uçuşuna ilişkin yeni görüntüleri paylaştı.\n\nKaynak: İHA",
    "created": "2026-12-25T12:20:27.470852+00:00",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "image:eecb2630f359f3e2",
@@ -29,7 +17,8 @@
    "files": [
     "202612251621-eecb2630f359.jpg",
     "202612251621-eecb2630f359-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
