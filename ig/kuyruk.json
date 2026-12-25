@@ -1,5 +1,17 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:ca36b3d4c1aecdec",
+   "kind": "image",
+   "file": "202612250814-ca36b3d4c1ae.jpg",
+   "caption": "Hamad Amar: (Netanyahu hk.)\n\n\"Netanyahu Arap vatandaşlara yönelik nefreti körüklüyor. Ülkeyi iç savaşa sürükleyen eski başbakan yargılanıp hapse atılmalı.\"\n\nKaynak: CNN Türk",
+   "created": "2026-12-25T05:14:47.698880+00:00",
+   "files": [
+    "202612250814-ca36b3d4c1ae.jpg",
+    "202612250814-ca36b3d4c1ae-2.jpg"
+   ]
+  }
+ ],
  "posted": [
   {
    "id": "story:d98ae20941991e61",
