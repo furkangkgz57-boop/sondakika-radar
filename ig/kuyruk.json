@@ -1,18 +1,32 @@
 {
- "items": [],
- "posted": [
+ "items": [
   {
-   "id": "story:4159fa6a43df3dd5",
+   "id": "image:d1c872a5775e0fc9",
+   "kind": "image",
+   "file": "202612251320-d1c872a5775e.jpg",
+   "caption": "İsrail ordusundan esir asker itirafı\n\nİsrail ordusu, 2023'ten beri Gazze'de tutulan esir asker Tamir Nimrodi'nin, düzenlenen hava saldırıları sırasında büyük olasılıkla öldüğünü açıkladı.\n\nKaynak: AA",
+   "created": "2026-12-25T10:20:56.156354+00:00",
+   "files": [
+    "202612251320-d1c872a5775e.jpg",
+    "202612251320-d1c872a5775e-2.jpg"
+   ]
+  },
+  {
+   "id": "story:d1c872a5775e0fc9",
    "kind": "story",
-   "media": "18115557083179735",
-   "at": "2026-12-22T10:00:47.321062+00:00"
+   "file": "202612251320-d1c872a5775e-hikaye.jpg",
+   "caption": "İsrail ordusundan esir asker itirafı\n\nİsrail ordusu, 2023'ten beri Gazze'de tutulan esir asker Tamir Nimrodi'nin, düzenlenen hava saldırıları sırasında büyük olasılıkla öldüğünü açıkladı.\n\nKaynak: AA",
+   "created": "2026-12-25T10:20:56.156354+00:00"
   },
   {
-   "id": "reel:tg-ihacomtr-38173",
+   "id": "reel:tg-ihacomtr-38215",
    "kind": "reel",
-   "media": "18112798385348072",
-   "at": "2026-12-22T10:01:20.360940+00:00"
-  },
+   "file": "202612251320-tgihacomtr38.mp4",
+   "caption": "KAAN-1 prototipinin ilk uçuş görüntüleri yayımlandı\n\nSavunma Sanayii Başkanlığı, TUSAŞ tarafından yürütülen Milli Muharip Uçak projesinin KAAN-1 prototipine ait ilk uçuş görüntülerini paylaştı.\n\nKaynak: İHA",
+   "created": "2026-12-25T10:20:56.156354+00:00"
+  }
+ ],
+ "posted": [
   {
    "id": "reel:tg-ihacomtr-38175",
    "kind": "reel",

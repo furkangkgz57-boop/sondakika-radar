@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "4159fa6a43df3dd5",
-   "title": "İsrail Meclis Komitesi Başkanı, Netanyahu'nun \"Eisenkot İran'a saldırı emrini iptal etti\" iddiasını yalanladı",
-   "at": "2026-12-22T09:58:49.151971+00:00"
-  },
-  {
    "id": "a6b4dc083d0318e1",
    "title": "MSB, Sarıkamış şehitlerini andı",
    "at": "2026-12-22T11:20:51.884533+00:00"
@@ -224,10 +219,15 @@
    "id": "tg-ihacomtr-38215",
    "title": "Cumhurbaşkanlığı Savunma Sanayii Başkanlığı (SSB), TUSAŞ ana yükleniciliğinde yürütülen Milli Muharip Uçak KAAN projesinin seri üretime esas prototipi KAAN-1’in ilk uçuşuna ilişkin yeni görüntüleri pa",
    "at": "2026-12-25T08:55:17.927741+00:00"
+  },
+  {
+   "id": "d1c872a5775e0fc9",
+   "title": "İsrail ordusu, Gazze'ye düzenlediği hava saldırılarında esir askerini öldürdüğünü itiraf etti",
+   "at": "2026-12-25T10:20:56.156354+00:00"
   }
  ],
  "day": "2026-12-25",
- "day_count": 7,
- "last_post_at": "2026-12-25T08:55:17.927741+00:00",
+ "day_count": 8,
+ "last_post_at": "2026-12-25T10:20:56.156354+00:00",
  "night_count": 2
 }
