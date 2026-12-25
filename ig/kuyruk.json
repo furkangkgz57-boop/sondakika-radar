@@ -9,14 +9,8 @@
    "files": [
     "202612251003-bbd734cf8a4e.jpg",
     "202612251003-bbd734cf8a4e-2.jpg"
-   ]
-  },
-  {
-   "id": "story:bbd734cf8a4ece36",
-   "kind": "story",
-   "file": "202612251003-bbd734cf8a4e-hikaye.jpg",
-   "caption": "Bilal Erdoğan ve Vladimir Putin bir araya geldi\n\nDünya Etnospor Birliği Başkanı Necmeddin Bilal Erdoğan, Rusya Devlet Başkanı Vladimir Putin ile bir görüşme gerçekleştirdi.\n\nKaynak: AA",
-   "created": "2026-12-25T07:03:05.074886+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -121,6 +115,12 @@
    "kind": "reel",
    "media": "18041654438913288",
    "at": "2026-12-24T19:53:55.429760+00:00"
+  },
+  {
+   "id": "story:bbd734cf8a4ece36",
+   "kind": "story",
+   "media": "18103341686449341",
+   "at": "2026-12-25T07:04:20.198345+00:00"
   }
  ]
 }
