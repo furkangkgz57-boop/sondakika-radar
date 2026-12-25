@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:bbd734cf8a4ece36",
-   "kind": "image",
-   "file": "202612251003-bbd734cf8a4e.jpg",
-   "caption": "Bilal Erdoğan ve Vladimir Putin bir araya geldi\n\nDünya Etnospor Birliği Başkanı Necmeddin Bilal Erdoğan, Rusya Devlet Başkanı Vladimir Putin ile bir görüşme gerçekleştirdi.\n\nKaynak: AA",
-   "created": "2026-12-25T07:03:05.074886+00:00",
-   "files": [
-    "202612251003-bbd734cf8a4e.jpg",
-    "202612251003-bbd734cf8a4e-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:ebfb31c7bb77b252",
    "kind": "image",
    "file": "202612251109-ebfb31c7bb77.jpg",
@@ -22,7 +10,7 @@
     "202612251109-ebfb31c7bb77.jpg",
     "202612251109-ebfb31c7bb77-2.jpg"
    ],
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "reel:tg-ihacomtr-38213",
@@ -30,7 +18,7 @@
    "file": "202612251109-tgihacomtr38.mp4",
    "caption": "Bursa'da okul önünde kadın velilerin kavgası\n\nBursa'da bir okulun önünde kadın veliler arasında çıkan tartışma kavgaya dönüştü. Yaşananlar cep telefonu kamerasına yansıdı.\n\nKaynak: İHA",
    "created": "2026-12-25T08:09:11.046999+00:00",
-   "tries": 1
+   "tries": 2
   }
  ],
  "posted": [
