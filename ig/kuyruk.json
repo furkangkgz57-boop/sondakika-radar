@@ -11,15 +11,27 @@
     "202612251003-bbd734cf8a4e-2.jpg"
    ],
    "tries": 1
+  },
+  {
+   "id": "image:ebfb31c7bb77b252",
+   "kind": "image",
+   "file": "202612251109-ebfb31c7bb77.jpg",
+   "caption": "KAAN-1'in ilk uçuşundan yeni görüntüler\n\nSavunma Sanayii Başkanlığı, TUSAŞ ana yükleniciliğinde yürütülen KAAN-1'in ilk uçuşuna ait yeni görüntüleri paylaştı.\n\nKaynak: AA",
+   "created": "2026-12-25T08:09:11.046999+00:00",
+   "files": [
+    "202612251109-ebfb31c7bb77.jpg",
+    "202612251109-ebfb31c7bb77-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-ihacomtr-38213",
+   "kind": "reel",
+   "file": "202612251109-tgihacomtr38.mp4",
+   "caption": "Bursa'da okul önünde kadın velilerin kavgası\n\nBursa'da bir okulun önünde kadın veliler arasında çıkan tartışma kavgaya dönüştü. Yaşananlar cep telefonu kamerasına yansıdı.\n\nKaynak: İHA",
+   "created": "2026-12-25T08:09:11.046999+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "reel:tg-trthaberdijital-70277",
-   "kind": "reel",
-   "media": "18659726215042240",
-   "at": "2026-12-22T07:24:36.106283+00:00"
-  },
   {
    "id": "story:4159fa6a43df3dd5",
    "kind": "story",
