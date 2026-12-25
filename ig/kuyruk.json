@@ -1,26 +1,6 @@
 {
  "items": [
   {
-   "id": "image:d1c872a5775e0fc9",
-   "kind": "image",
-   "file": "202612251320-d1c872a5775e.jpg",
-   "caption": "İsrail ordusundan esir asker itirafı\n\nİsrail ordusu, 2023'ten beri Gazze'de tutulan esir asker Tamir Nimrodi'nin, düzenlenen hava saldırıları sırasında büyük olasılıkla öldüğünü açıkladı.\n\nKaynak: AA",
-   "created": "2026-12-25T10:20:56.156354+00:00",
-   "files": [
-    "202612251320-d1c872a5775e.jpg",
-    "202612251320-d1c872a5775e-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
-   "id": "reel:tg-ihacomtr-38215",
-   "kind": "reel",
-   "file": "202612251320-tgihacomtr38.mp4",
-   "caption": "KAAN-1 prototipinin ilk uçuş görüntüleri yayımlandı\n\nSavunma Sanayii Başkanlığı, TUSAŞ tarafından yürütülen Milli Muharip Uçak projesinin KAAN-1 prototipine ait ilk uçuş görüntülerini paylaştı.\n\nKaynak: İHA",
-   "created": "2026-12-25T10:20:56.156354+00:00",
-   "tries": 2
-  },
-  {
    "id": "image:35344bb20e1d08b6",
    "kind": "image",
    "file": "202612251440-35344bb20e1d.jpg",
@@ -29,7 +9,8 @@
    "files": [
     "202612251440-35344bb20e1d.jpg",
     "202612251440-35344bb20e1d-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
