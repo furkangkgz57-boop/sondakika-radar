@@ -19,15 +19,16 @@
     "202612251621-eecb2630f359-2.jpg"
    ],
    "tries": 1
+  },
+  {
+   "id": "story:4f2ff06a89edbe96",
+   "kind": "story",
+   "file": "202612251712-4f2ff06a89ed-hikaye.jpg",
+   "caption": "İstanbul Boğazı'nda gemi trafiği durduruldu\n\nKaradeniz açıklarında saldırıya uğrayan \"BARRA\" isimli yük gemisinin geçişi nedeniyle İstanbul Boğazı'nda gemi trafiği çift yönlü olarak geçici şekilde askıya alındı.\n\nKaynak: AA",
+   "created": "2026-12-25T14:12:13.783372+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "story:ebdfd0690a4ec3db",
-   "kind": "story",
-   "media": "18057745895600717",
-   "at": "2026-12-22T13:49:09.530679+00:00"
-  },
   {
    "id": "reel:tg-ihacomtr-38181",
    "kind": "reel",

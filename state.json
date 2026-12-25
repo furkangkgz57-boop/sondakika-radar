@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "ebdfd0690a4ec3db",
-   "title": "\"İmamoğlu çıkar amaçlı suç örgütü\" davası mütalaasında \"para kuleleri\" detayı",
-   "at": "2026-12-22T13:48:13.252437+00:00"
-  },
-  {
    "id": "205a43b07b192980",
    "title": "Asgari Ücret Tespit Komisyonu'nun üçüncü toplantısı başladı",
    "at": "2026-12-22T14:31:37.190648+00:00"
@@ -224,10 +219,15 @@
    "id": "eecb2630f359f3e2",
    "title": "İletişim Başkanı Duran, Suriye'deki bombalı saldırıyı kınadı",
    "at": "2026-12-25T13:21:27.621932+00:00"
+  },
+  {
+   "id": "4f2ff06a89edbe96",
+   "title": "İstanbul Boğazı'nda gemi trafiği çift yönlü askıya alındı",
+   "at": "2026-12-25T14:12:13.783372+00:00"
   }
  ],
  "day": "2026-12-25",
- "day_count": 10,
- "last_post_at": "2026-12-25T13:21:27.621932+00:00",
+ "day_count": 11,
+ "last_post_at": "2026-12-25T14:12:13.783372+00:00",
  "night_count": 2
 }
