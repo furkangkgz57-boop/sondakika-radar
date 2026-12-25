@@ -10,7 +10,7 @@
     "202612251003-bbd734cf8a4e.jpg",
     "202612251003-bbd734cf8a4e-2.jpg"
    ],
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "image:ebfb31c7bb77b252",
@@ -21,14 +21,16 @@
    "files": [
     "202612251109-ebfb31c7bb77.jpg",
     "202612251109-ebfb31c7bb77-2.jpg"
-   ]
+   ],
+   "tries": 1
   },
   {
    "id": "reel:tg-ihacomtr-38213",
    "kind": "reel",
    "file": "202612251109-tgihacomtr38.mp4",
    "caption": "Bursa'da okul önünde kadın velilerin kavgası\n\nBursa'da bir okulun önünde kadın veliler arasında çıkan tartışma kavgaya dönüştü. Yaşananlar cep telefonu kamerasına yansıdı.\n\nKaynak: İHA",
-   "created": "2026-12-25T08:09:11.046999+00:00"
+   "created": "2026-12-25T08:09:11.046999+00:00",
+   "tries": 1
   }
  ],
  "posted": [
