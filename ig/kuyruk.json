@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:bbd734cf8a4ece36",
+   "kind": "image",
+   "file": "202612251003-bbd734cf8a4e.jpg",
+   "caption": "Bilal Erdoğan ve Vladimir Putin bir araya geldi\n\nDünya Etnospor Birliği Başkanı Necmeddin Bilal Erdoğan, Rusya Devlet Başkanı Vladimir Putin ile bir görüşme gerçekleştirdi.\n\nKaynak: AA",
+   "created": "2026-12-25T07:03:05.074886+00:00",
+   "files": [
+    "202612251003-bbd734cf8a4e.jpg",
+    "202612251003-bbd734cf8a4e-2.jpg"
+   ]
+  },
+  {
+   "id": "story:bbd734cf8a4ece36",
+   "kind": "story",
+   "file": "202612251003-bbd734cf8a4e-hikaye.jpg",
+   "caption": "Bilal Erdoğan ve Vladimir Putin bir araya geldi\n\nDünya Etnospor Birliği Başkanı Necmeddin Bilal Erdoğan, Rusya Devlet Başkanı Vladimir Putin ile bir görüşme gerçekleştirdi.\n\nKaynak: AA",
+   "created": "2026-12-25T07:03:05.074886+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "reel:tg-trthaberdijital-70277",
