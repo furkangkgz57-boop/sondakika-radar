@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "reel:tg-ihacomtr-38215",
-   "kind": "reel",
-   "file": "202612251520-tgihacomtr38.mp4",
-   "caption": "KAAN-1'in ilk uçuşundan yeni görüntüler\n\nSavunma Sanayii Başkanlığı, Milli Muharip Uçak KAAN'ın seri üretime esas prototipi KAAN-1'in ilk uçuşuna ilişkin yeni görüntüleri paylaştı.\n\nKaynak: İHA",
-   "created": "2026-12-25T12:20:27.470852+00:00",
-   "tries": 2
-  },
-  {
    "id": "image:eecb2630f359f3e2",
    "kind": "image",
    "file": "202612251621-eecb2630f359.jpg",
@@ -18,14 +10,7 @@
     "202612251621-eecb2630f359.jpg",
     "202612251621-eecb2630f359-2.jpg"
    ],
-   "tries": 1
-  },
-  {
-   "id": "story:4f2ff06a89edbe96",
-   "kind": "story",
-   "file": "202612251712-4f2ff06a89ed-hikaye.jpg",
-   "caption": "İstanbul Boğazı'nda gemi trafiği durduruldu\n\nKaradeniz açıklarında saldırıya uğrayan \"BARRA\" isimli yük gemisinin geçişi nedeniyle İstanbul Boğazı'nda gemi trafiği çift yönlü olarak geçici şekilde askıya alındı.\n\nKaynak: AA",
-   "created": "2026-12-25T14:12:13.783372+00:00"
+   "tries": 2
   }
  ],
  "posted": [
@@ -112,6 +97,12 @@
    "kind": "story",
    "media": "17872692183696348",
    "at": "2026-12-25T10:23:57.130029+00:00"
+  },
+  {
+   "id": "story:4f2ff06a89edbe96",
+   "kind": "story",
+   "media": "18111890615353906",
+   "at": "2026-12-25T14:13:02.914328+00:00"
   }
  ]
 }
