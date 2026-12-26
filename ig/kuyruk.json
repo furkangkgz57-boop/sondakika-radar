@@ -9,14 +9,8 @@
    "files": [
     "202612260828-030b502f503e.jpg",
     "202612260828-030b502f503e-2.jpg"
-   ]
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70336",
-   "kind": "reel",
-   "file": "202612260828-tgtrthaberdi.mp4",
-   "caption": "İsrail ordusunda tartışmalı eğitim\n\nEmekli bir yarbayın, zorunlu askerlik öncesi eğitimde gençlere \"4 yaşındaki bir çocuğa ateş etmeleri gerektiğini\" söylediği iddia edildi.\n\nKaynak: TRT Haber",
-   "created": "2026-12-26T05:28:21.305656+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -109,6 +103,12 @@
    "kind": "reel",
    "media": "18034721234923575",
    "at": "2026-12-25T16:09:10.880119+00:00"
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70336",
+   "kind": "reel",
+   "media": "17871373320680494",
+   "at": "2026-12-26T05:31:42.688180+00:00"
   }
  ]
 }
