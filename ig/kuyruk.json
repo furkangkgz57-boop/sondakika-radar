@@ -10,14 +10,7 @@
     "202612260955-tganadoluaja.jpg",
     "202612260955-tganadoluaja-2.jpg"
    ],
-   "tries": 1
-  },
-  {
-   "id": "reel:tg-ihacomtr-38223",
-   "kind": "reel",
-   "file": "202612261042-tgihacomtr38.mp4",
-   "caption": "Kayseri'de akaryakıt istasyonunda kaza\n\nKayseri'de bir otomobilin akaryakıt istasyonuna çarptığı kazada ölen ya da yaralanan olmazken, maddi hasar meydana geldi.\n\nKaynak: İHA",
-   "created": "2026-12-26T07:42:16.982959+00:00"
+   "tries": 2
   }
  ],
  "posted": [
@@ -110,6 +103,12 @@
    "kind": "story",
    "media": "18653568187015354",
    "at": "2026-12-26T06:57:11.395731+00:00"
+  },
+  {
+   "id": "reel:tg-ihacomtr-38223",
+   "kind": "reel",
+   "media": "17922132804548077",
+   "at": "2026-12-26T07:44:49.967618+00:00"
   }
  ]
 }
