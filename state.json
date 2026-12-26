@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "0b3e6ba6819d7faf",
-   "title": "Konya'da çöken binada hayatını kaybedenlerin sayısı 3'e yükseldi",
-   "at": "2026-12-23T08:30:26.390049+00:00"
-  },
-  {
    "id": "46fb876698039d14",
    "title": "Konya'da kısmen çöken binada can kaybı 3'e yükseldi",
    "at": "2026-12-23T09:22:28.447652+00:00"
@@ -224,10 +219,15 @@
    "id": "852d85b2d6a2fbca",
    "title": "Cumhurbaşkanı Erdoğan İzmir'de konuşacak!",
    "at": "2026-12-26T07:42:16.982959+00:00"
+  },
+  {
+   "id": "bba95793fd427483",
+   "title": "Noel ateşkesi sona erdi! Rusya'dan Ukrayna'ya bombardıman",
+   "at": "2026-12-26T09:03:24.187788+00:00"
   }
  ],
  "day": "2026-12-26",
- "day_count": 6,
- "last_post_at": "2026-12-26T07:42:16.982959+00:00",
+ "day_count": 7,
+ "last_post_at": "2026-12-26T09:03:24.187788+00:00",
  "night_count": 2
 }
