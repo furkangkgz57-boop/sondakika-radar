@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "f62667d893ac47d7",
-   "title": "Türkiye'den Peru'ya taziye mesajı",
-   "at": "2026-12-23T21:26:20.977622+00:00"
-  },
-  {
    "id": "294f5e26568471e3",
    "title": "Ukrayna ile Rusya arasında iki günlük Noel ateşkesi başladı",
    "at": "2026-12-23T22:40:55.722305+00:00"
@@ -224,10 +219,15 @@
    "id": "a1b4fe941435cf4d",
    "title": "Çad'da terör örgütü Boko Haram'ın düzenlediği saldırıda 56 asker hayatını kaybetti",
    "at": "2026-12-26T17:42:55.006769+00:00"
+  },
+  {
+   "id": "e018d27dc5873d01",
+   "title": "Cumhurbaşkanı Erdoğan'dan Bulgaristan Türklerinin direnişinin sembolü \"Türkan bebek\" paylaşımı",
+   "at": "2026-12-26T21:51:44.331000+00:00"
   }
  ],
  "day": "2026-12-27",
- "day_count": 0,
- "last_post_at": "2026-12-26T17:42:55.006769+00:00",
- "night_count": 0
+ "day_count": 1,
+ "last_post_at": "2026-12-26T21:51:44.331000+00:00",
+ "night_count": 1
 }
