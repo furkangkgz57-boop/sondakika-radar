@@ -1,18 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:tg-anadoluajansi-54793",
-   "kind": "image",
-   "file": "202612260955-tganadoluaja.jpg",
-   "caption": "Endonezya'da 5,5 büyüklüğünde deprem\n\nSulawesi Adası açıklarında 35 kilometre derinlikte 5,5 büyüklüğünde deprem meydana geldi. Ülke basınında henüz ölü veya yaralı bilgisi paylaşılmadı.\n\nKaynak: AA",
-   "created": "2026-12-26T06:55:35.260308+00:00",
-   "files": [
-    "202612260955-tganadoluaja.jpg",
-    "202612260955-tganadoluaja-2.jpg"
-   ],
-   "tries": 2
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "story:b19adf3d9c31bfad",
