@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "88012a4c9260f8ea",
-   "title": "İsrail ordusunun Gazze'nin merkezine düzenlediği saldırılarda 3 kişi hayatını kaybetti",
-   "at": "2026-12-23T07:37:48.602594+00:00"
-  },
-  {
    "id": "0b3e6ba6819d7faf",
    "title": "Konya'da çöken binada hayatını kaybedenlerin sayısı 3'e yükseldi",
    "at": "2026-12-23T08:30:26.390049+00:00"
@@ -224,10 +219,15 @@
    "id": "tg-anadoluajansi-54793",
    "title": "Endonezya'da 5,5 büyüklüğünde deprem meydana geldi",
    "at": "2026-12-26T06:55:35.260308+00:00"
+  },
+  {
+   "id": "852d85b2d6a2fbca",
+   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuşacak!",
+   "at": "2026-12-26T07:42:16.982959+00:00"
   }
  ],
  "day": "2026-12-26",
- "day_count": 5,
- "last_post_at": "2026-12-26T06:55:35.260308+00:00",
+ "day_count": 6,
+ "last_post_at": "2026-12-26T07:42:16.982959+00:00",
  "night_count": 2
 }
