@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:030b502f503ee49e",
+   "kind": "image",
+   "file": "202612260828-030b502f503e.jpg",
+   "caption": "Ankara'da sosyal medya operasyonu\n\nAnkara'da sosyal medya üzerinden silahlı fotoğraf ve video paylaşımı yapan 11 çocuk, Çocuk Şube Müdürlüğü ekiplerinin düzenlediği operasyonla gözaltına alındı.\n\nKaynak: AA",
+   "created": "2026-12-26T05:28:21.305656+00:00",
+   "files": [
+    "202612260828-030b502f503e.jpg",
+    "202612260828-030b502f503e-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70336",
+   "kind": "reel",
+   "file": "202612260828-tgtrthaberdi.mp4",
+   "caption": "İsrail ordusunda tartışmalı eğitim\n\nEmekli bir yarbayın, zorunlu askerlik öncesi eğitimde gençlere \"4 yaşındaki bir çocuğa ateş etmeleri gerektiğini\" söylediği iddia edildi.\n\nKaynak: TRT Haber",
+   "created": "2026-12-26T05:28:21.305656+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "story:4eb6fb24470a8c83",
