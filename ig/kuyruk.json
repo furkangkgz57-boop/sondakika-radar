@@ -9,14 +9,8 @@
    "files": [
     "202612261815-5bd35122a55c.jpg",
     "202612261815-5bd35122a55c-2.jpg"
-   ]
-  },
-  {
-   "id": "reel:tg-ihacomtr-38231",
-   "kind": "reel",
-   "file": "202612261815-tgihacomtr38.mp4",
-   "caption": "MİT'ten siber suç şebekelerine operasyon\n\nMilli İstihbarat Teşkilatı, siber suçlardan elde edilen gelirlerin aklanmasında kullanılan finansal altyapıyı hedef alan bir operasyon gerçekleştirdi.\n\nKaynak: İHA",
-   "created": "2026-12-26T15:15:18.784771+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -115,6 +109,12 @@
    "kind": "story",
    "media": "18133812077299949",
    "at": "2026-12-26T13:40:06.504194+00:00"
+  },
+  {
+   "id": "reel:tg-ihacomtr-38231",
+   "kind": "reel",
+   "media": "17903891652397823",
+   "at": "2026-12-26T15:17:36.980322+00:00"
   }
  ]
 }
