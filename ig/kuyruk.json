@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:bba95793fd427483",
-   "kind": "image",
-   "file": "202612261203-bba95793fd42.jpg",
-   "caption": "Vitali Klitschko: (Kiev saldırısı hk.)\n\n\"Kiev'de patlamalar var. Başkent balistik saldırı altında. Sığınaklara girin\" mesajını paylaştı.\n\nKaynak: Milliyet",
-   "created": "2026-12-26T09:03:24.187788+00:00",
-   "files": [
-    "202612261203-bba95793fd42.jpg",
-    "202612261203-bba95793fd42-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:1db20d04395d207d",
    "kind": "image",
    "file": "202612261310-1db20d04395d.jpg",
@@ -21,14 +9,8 @@
    "files": [
     "202612261310-1db20d04395d.jpg",
     "202612261310-1db20d04395d-2.jpg"
-   ]
-  },
-  {
-   "id": "story:1db20d04395d207d",
-   "kind": "story",
-   "file": "202612261310-1db20d04395d-hikaye.jpg",
-   "caption": "Uludağ'da telesiyej arızalandı: 72 kişi mahsur\n\nUludağ'da telesiyejin arızalanması sonucu 72 kişi mahsur kaldı. Ekipler kurtarma çalışması başlattı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-26T10:10:54.676325+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -127,6 +109,12 @@
    "kind": "reel",
    "media": "17922132804548077",
    "at": "2026-12-26T07:44:49.967618+00:00"
+  },
+  {
+   "id": "story:1db20d04395d207d",
+   "kind": "story",
+   "media": "18039321878912374",
+   "at": "2026-12-26T10:12:25.684778+00:00"
   }
  ]
 }
