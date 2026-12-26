@@ -11,15 +11,27 @@
     "202612260828-030b502f503e-2.jpg"
    ],
    "tries": 2
+  },
+  {
+   "id": "image:tg-anadoluajansi-54793",
+   "kind": "image",
+   "file": "202612260955-tganadoluaja.jpg",
+   "caption": "Endonezya'da 5,5 büyüklüğünde deprem\n\nSulawesi Adası açıklarında 35 kilometre derinlikte 5,5 büyüklüğünde deprem meydana geldi. Ülke basınında henüz ölü veya yaralı bilgisi paylaşılmadı.\n\nKaynak: AA",
+   "created": "2026-12-26T06:55:35.260308+00:00",
+   "files": [
+    "202612260955-tganadoluaja.jpg",
+    "202612260955-tganadoluaja-2.jpg"
+   ]
+  },
+  {
+   "id": "story:tg-anadoluajansi-54793",
+   "kind": "story",
+   "file": "202612260955-tganadoluaja-hikaye.jpg",
+   "caption": "Endonezya'da 5,5 büyüklüğünde deprem\n\nSulawesi Adası açıklarında 35 kilometre derinlikte 5,5 büyüklüğünde deprem meydana geldi. Ülke basınında henüz ölü veya yaralı bilgisi paylaşılmadı.\n\nKaynak: AA",
+   "created": "2026-12-26T06:55:35.260308+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "story:4eb6fb24470a8c83",
-   "kind": "story",
-   "media": "18041531366887729",
-   "at": "2026-12-23T06:25:02.463277+00:00"
-  },
   {
    "id": "reel:tg-trthaberdijital-70288",
    "kind": "reel",

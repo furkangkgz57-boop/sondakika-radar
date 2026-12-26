@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "4eb6fb24470a8c83",
-   "title": "Oscarlı oyuncu ve yönetmen Clint Eastwood 96 yaşında hayatını kaybetti",
-   "at": "2026-12-23T06:23:54.254779+00:00"
-  },
-  {
    "id": "88012a4c9260f8ea",
    "title": "İsrail ordusunun Gazze'nin merkezine düzenlediği saldırılarda 3 kişi hayatını kaybetti",
    "at": "2026-12-23T07:37:48.602594+00:00"
@@ -224,10 +219,15 @@
    "id": "030b502f503ee49e",
    "title": "Başkentte \"sanal tetik\" operasyonlarında 11 şüpheli gözaltına alındı",
    "at": "2026-12-26T05:28:21.305656+00:00"
+  },
+  {
+   "id": "tg-anadoluajansi-54793",
+   "title": "Endonezya'da 5,5 büyüklüğünde deprem meydana geldi",
+   "at": "2026-12-26T06:55:35.260308+00:00"
   }
  ],
  "day": "2026-12-26",
- "day_count": 4,
- "last_post_at": "2026-12-26T05:28:21.305656+00:00",
+ "day_count": 5,
+ "last_post_at": "2026-12-26T06:55:35.260308+00:00",
  "night_count": 2
 }
