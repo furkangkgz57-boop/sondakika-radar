@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "b19adf3d9c31bfad",
-   "title": "Cumhurbaşkanı Erdoğan: Türkiye, barışın mücadelesini veriyor",
-   "at": "2026-12-23T10:14:59.002076+00:00"
-  },
-  {
    "id": "978dfc8223777bdd",
    "title": "Adalet Bakanı Gürlek, İstanbul 13. Ağır Ceza Mahkemesinin \"Tayfun Kahraman\" kararını değerlendirdi",
    "at": "2026-12-23T10:56:54.887546+00:00"
@@ -224,10 +219,15 @@
    "id": "1db20d04395d207d",
    "title": "Uludağda telesiyej arızası: 72 kişi mahsur kaldı",
    "at": "2026-12-26T10:10:54.676325+00:00"
+  },
+  {
+   "id": "883697839b9b8f4f",
+   "title": "CANLI- Cumhurbaşkanı Erdoğan konuşuyor",
+   "at": "2026-12-26T10:44:46.171153+00:00"
   }
  ],
  "day": "2026-12-26",
- "day_count": 8,
- "last_post_at": "2026-12-26T10:10:54.676325+00:00",
+ "day_count": 9,
+ "last_post_at": "2026-12-26T10:44:46.171153+00:00",
  "night_count": 2
 }
