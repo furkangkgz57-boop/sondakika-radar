@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:030b502f503ee49e",
-   "kind": "image",
-   "file": "202612260828-030b502f503e.jpg",
-   "caption": "Ankara'da sosyal medya operasyonu\n\nAnkara'da sosyal medya üzerinden silahlı fotoğraf ve video paylaşımı yapan 11 çocuk, Çocuk Şube Müdürlüğü ekiplerinin düzenlediği operasyonla gözaltına alındı.\n\nKaynak: AA",
-   "created": "2026-12-26T05:28:21.305656+00:00",
-   "files": [
-    "202612260828-030b502f503e.jpg",
-    "202612260828-030b502f503e-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:tg-anadoluajansi-54793",
    "kind": "image",
    "file": "202612260955-tganadoluaja.jpg",
@@ -21,14 +9,8 @@
    "files": [
     "202612260955-tganadoluaja.jpg",
     "202612260955-tganadoluaja-2.jpg"
-   ]
-  },
-  {
-   "id": "story:tg-anadoluajansi-54793",
-   "kind": "story",
-   "file": "202612260955-tganadoluaja-hikaye.jpg",
-   "caption": "Endonezya'da 5,5 büyüklüğünde deprem\n\nSulawesi Adası açıklarında 35 kilometre derinlikte 5,5 büyüklüğünde deprem meydana geldi. Ülke basınında henüz ölü veya yaralı bilgisi paylaşılmadı.\n\nKaynak: AA",
-   "created": "2026-12-26T06:55:35.260308+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -121,6 +103,12 @@
    "kind": "reel",
    "media": "17871373320680494",
    "at": "2026-12-26T05:31:42.688180+00:00"
+  },
+  {
+   "id": "story:tg-anadoluajansi-54793",
+   "kind": "story",
+   "media": "18653568187015354",
+   "at": "2026-12-26T06:57:11.395731+00:00"
   }
  ]
 }
