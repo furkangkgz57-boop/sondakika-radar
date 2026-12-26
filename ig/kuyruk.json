@@ -1,12 +1,18 @@
 {
- "items": [],
- "posted": [
+ "items": [
   {
-   "id": "reel:tg-trthaberdijital-70296",
-   "kind": "reel",
-   "media": "18139129375708386",
-   "at": "2026-12-23T16:32:47.204197+00:00"
-  },
+   "id": "image:8a506ab4dc55a033",
+   "kind": "image",
+   "file": "202612261948-8a506ab4dc55.jpg",
+   "caption": "Çad'daki terör saldırısına Türkiye'den kınama\n\nDışişleri Bakanlığı, Çad'da çok sayıda askerin yaşamını yitirmesine yol açan terör saldırısını kınadı.\n\nKaynak: AA",
+   "created": "2026-12-26T16:48:10.868938+00:00",
+   "files": [
+    "202612261948-8a506ab4dc55.jpg",
+    "202612261948-8a506ab4dc55-2.jpg"
+   ]
+  }
+ ],
+ "posted": [
   {
    "id": "reel:tg-trthaberdijital-70306",
    "kind": "reel",
