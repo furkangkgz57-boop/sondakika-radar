@@ -9,14 +9,8 @@
    "files": [
     "202612261639-84b372c95cab.jpg",
     "202612261639-84b372c95cab-2.jpg"
-   ]
-  },
-  {
-   "id": "story:84b372c95caba876",
-   "kind": "story",
-   "file": "202612261639-84b372c95cab-hikaye.jpg",
-   "caption": "Murat Kurum: (Yarısı Bizden kampanyası hk.)\n\nBakan Murat Kurum, Cumhurbaşkanı Erdoğan'ın İzmir için açıkladığı 'Yarısı Bizden' kampanyasının detaylarını kamuoyuyla paylaştı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-26T13:39:01.769565+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -115,6 +109,12 @@
    "kind": "story",
    "media": "18039321878912374",
    "at": "2026-12-26T10:12:25.684778+00:00"
+  },
+  {
+   "id": "story:84b372c95caba876",
+   "kind": "story",
+   "media": "18133812077299949",
+   "at": "2026-12-26T13:40:06.504194+00:00"
   }
  ]
 }
