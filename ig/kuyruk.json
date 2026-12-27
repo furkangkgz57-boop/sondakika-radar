@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:480911b1aeaf83d3",
-   "kind": "image",
-   "file": "202612271407-480911b1aeaf.jpg",
-   "caption": "İsrail'in Gazze saldırılarında 3 Filistinli hayatını kaybetti\n\nİsrail ordusunun Gazze Şeridi'ne düzenlediği saldırılarda biri çocuk 3 Filistinli hayatını kaybetti, çok sayıda kişi yaralandı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-27T11:07:42.811421+00:00",
-   "files": [
-    "202612271407-480911b1aeaf.jpg",
-    "202612271407-480911b1aeaf-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:d7989ab7870bf6e1",
    "kind": "image",
    "file": "202612271516-d7989ab7870b.jpg",
@@ -21,7 +9,8 @@
    "files": [
     "202612271516-d7989ab7870b.jpg",
     "202612271516-d7989ab7870b-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
