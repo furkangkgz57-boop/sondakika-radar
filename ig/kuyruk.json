@@ -9,14 +9,8 @@
    "files": [
     "202612271718-d0a31b59ae14.jpg",
     "202612271718-d0a31b59ae14-2.jpg"
-   ]
-  },
-  {
-   "id": "reel:tg-ihacomtr-38240",
-   "kind": "reel",
-   "file": "202612271718-tgihacomtr38.mp4",
-   "caption": "Bursa'da itfaiye tankeri devrildi\n\nBursa'da kayganlaşan yolda devrilen itfaiye tankeri, yoldan geçen bir otomobili saniyelerle teğet geçti. Kazada şans eseri yaralanan olmadı.\n\nKaynak: İHA",
-   "created": "2026-12-27T14:18:56.142051+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -109,6 +103,12 @@
    "kind": "story",
    "media": "18142578301759210",
    "at": "2026-12-27T13:04:23.212654+00:00"
+  },
+  {
+   "id": "reel:tg-ihacomtr-38240",
+   "kind": "reel",
+   "media": "18148917397613169",
+   "at": "2026-12-27T14:20:31.504996+00:00"
   }
  ]
 }
