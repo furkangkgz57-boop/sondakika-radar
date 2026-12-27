@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "091bbd75763102f3",
-   "title": "Cumhurbaşkanı Erdoğan, Azerbaycan Cumhurbaşkanı Aliyev ile telefonda görüştü",
-   "at": "2026-12-24T11:00:42.605110+00:00"
-  },
-  {
    "id": "0b2a11ff09513dd3",
    "title": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
    "at": "2026-12-24T12:27:26.297075+00:00"
@@ -214,10 +209,15 @@
    "id": "9764b30577d5a92d",
    "title": "İsrail Başbakanı Eisenkot'tan Gazze ve Lübnan'da saldırıların süreceği mesajı",
    "at": "2026-12-27T10:00:37.823718+00:00"
+  },
+  {
+   "id": "480911b1aeaf83d3",
+   "title": "Katil İsrail'in Gazze'ye düzenlediği saldırılarda biri çocuk 3 Filistinli hayatını kaybetti",
+   "at": "2026-12-27T11:07:42.811421+00:00"
   }
  ],
  "day": "2026-12-27",
- "day_count": 6,
- "last_post_at": "2026-12-27T10:00:37.823718+00:00",
+ "day_count": 7,
+ "last_post_at": "2026-12-27T11:07:42.811421+00:00",
  "night_count": 1
 }
