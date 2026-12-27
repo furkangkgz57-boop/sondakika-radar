@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "0b2a11ff09513dd3",
-   "title": "Merkez Bankası rezervleri 143,3 milyar dolar oldu",
-   "at": "2026-12-24T12:27:26.297075+00:00"
-  },
-  {
    "id": "1057728369271ac6",
    "title": "Sağlık Bakanlığından grip vakalarına ilişkin açıklama",
    "at": "2026-12-24T13:29:52.793857+00:00"
@@ -219,10 +214,15 @@
    "id": "d7989ab7870bf6e1",
    "title": "Karşıyaka'ya Cumhurbaşkanı Erdoğan müjdesi",
    "at": "2026-12-27T12:16:16.914038+00:00"
+  },
+  {
+   "id": "3c2286410b455154",
+   "title": "İsrail’den Lübnan’a hava saldırısı: Hizbullah’ın en üst düzey askeri komutanı öldürüldü",
+   "at": "2026-12-27T13:03:20.732334+00:00"
   }
  ],
  "day": "2026-12-27",
- "day_count": 8,
- "last_post_at": "2026-12-27T12:16:16.914038+00:00",
+ "day_count": 9,
+ "last_post_at": "2026-12-27T13:03:20.732334+00:00",
  "night_count": 1
 }
