@@ -10,14 +10,7 @@
     "202612271300-9764b30577d5.jpg",
     "202612271300-9764b30577d5-2.jpg"
    ],
-   "tries": 1
-  },
-  {
-   "id": "reel:tg-ihacomtr-38236",
-   "kind": "reel",
-   "file": "202612271337-tgihacomtr38.mp4",
-   "caption": "Pendik'te doğalgaz patlaması\n\nPendik'te bir binada meydana gelen doğalgaz patlaması sonucu 4 kişi yaralandı. Patlama anı çevredeki bir güvenlik kamerasına saniye saniye yansıdı.\n\nKaynak: İHA",
-   "created": "2026-12-27T10:37:08.649992+00:00"
+   "tries": 2
   }
  ],
  "posted": [
@@ -104,6 +97,12 @@
    "kind": "story",
    "media": "18442867087151801",
    "at": "2026-12-27T10:03:18.238594+00:00"
+  },
+  {
+   "id": "reel:tg-ihacomtr-38236",
+   "kind": "reel",
+   "media": "18484719733138910",
+   "at": "2026-12-27T10:39:06.151987+00:00"
   }
  ]
 }
