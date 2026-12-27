@@ -1,25 +1,6 @@
 {
- "items": [
-  {
-   "id": "image:d7989ab7870bf6e1",
-   "kind": "image",
-   "file": "202612271516-d7989ab7870b.jpg",
-   "caption": "Recep Tayyip Erdoğan: (Karşıyaka hk.)\n\nCumhurbaşkanı Erdoğan'ın Karşıyaka için bir müjde verdiği belirtildi.\n\nKaynak: CNN Türk",
-   "created": "2026-12-27T12:16:16.914038+00:00",
-   "files": [
-    "202612271516-d7989ab7870b.jpg",
-    "202612271516-d7989ab7870b-2.jpg"
-   ],
-   "tries": 2
-  }
- ],
+ "items": [],
  "posted": [
-  {
-   "id": "story:1057728369271ac6",
-   "kind": "story",
-   "media": "17955387897362871",
-   "at": "2026-12-24T13:32:52.857246+00:00"
-  },
   {
    "id": "reel:tg-trthaberdijital-70317",
    "kind": "reel",
