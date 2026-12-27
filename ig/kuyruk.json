@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:d0a31b59ae1447eb",
-   "kind": "image",
-   "file": "202612271718-d0a31b59ae14.jpg",
-   "caption": "Burhanettin Duran: (Mehmet Akif Ersoy'u anma mesajı)\n\nCumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, İstiklal Marşı'nın şairi Mehmet Akif Ersoy'un vefatının 90. yıl dönümü nedeniyle bir mesaj yayımladı.\n\nKaynak: AA",
-   "created": "2026-12-27T14:18:56.142051+00:00",
-   "files": [
-    "202612271718-d0a31b59ae14.jpg",
-    "202612271718-d0a31b59ae14-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:907d4ed29304a7fe",
    "kind": "image",
    "file": "202612271820-907d4ed29304.jpg",
@@ -21,7 +9,8 @@
    "files": [
     "202612271820-907d4ed29304.jpg",
     "202612271820-907d4ed29304-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
