@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:d0a31b59ae1447eb",
+   "kind": "image",
+   "file": "202612271718-d0a31b59ae14.jpg",
+   "caption": "Burhanettin Duran: (Mehmet Akif Ersoy'u anma mesajı)\n\nCumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, İstiklal Marşı'nın şairi Mehmet Akif Ersoy'un vefatının 90. yıl dönümü nedeniyle bir mesaj yayımladı.\n\nKaynak: AA",
+   "created": "2026-12-27T14:18:56.142051+00:00",
+   "files": [
+    "202612271718-d0a31b59ae14.jpg",
+    "202612271718-d0a31b59ae14-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-ihacomtr-38240",
+   "kind": "reel",
+   "file": "202612271718-tgihacomtr38.mp4",
+   "caption": "Bursa'da itfaiye tankeri devrildi\n\nBursa'da kayganlaşan yolda devrilen itfaiye tankeri, yoldan geçen bir otomobili saniyelerle teğet geçti. Kazada şans eseri yaralanan olmadı.\n\nKaynak: İHA",
+   "created": "2026-12-27T14:18:56.142051+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "reel:tg-trthaberdijital-70317",
