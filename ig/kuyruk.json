@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:8ed1fd70b077c49a",
-   "kind": "image",
-   "file": "202612271029-8ed1fd70b077.jpg",
-   "caption": "Beyrut Havalimanı yolunda eyleme ara\n\nHizbullah destekçileri, İsrail saldırısında hayatını kaybeden Muhammed Ali Şeref'in cenaze töreni nedeniyle havalimanı yolundaki kapatma eylemini durdurdu.\n\nKaynak: AA",
-   "created": "2026-12-27T07:29:56.195924+00:00",
-   "files": [
-    "202612271029-8ed1fd70b077.jpg",
-    "202612271029-8ed1fd70b077-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:e233648cede30734",
    "kind": "image",
    "file": "202612271154-e233648cede3.jpg",
@@ -21,14 +9,16 @@
    "files": [
     "202612271154-e233648cede3.jpg",
     "202612271154-e233648cede3-2.jpg"
-   ]
+   ],
+   "tries": 1
   },
   {
    "id": "reel:tg-ihacomtr-38234",
    "kind": "reel",
    "file": "202612271154-tgihacomtr38.mp4",
    "caption": "Tel Aviv'de protesto gerginliği\n\nTel Aviv'de düzenlenen gösteriler sırasında polis ve protestocular arasında çıkan arbedede 67 kişi yaralandı.\n\nKaynak: İHA",
-   "created": "2026-12-27T08:54:11.781416+00:00"
+   "created": "2026-12-27T08:54:11.781416+00:00",
+   "tries": 1
   }
  ],
  "posted": [
