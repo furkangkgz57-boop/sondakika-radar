@@ -9,14 +9,8 @@
    "files": [
     "202612270928-7755806206d4.jpg",
     "202612270928-7755806206d4-2.jpg"
-   ]
-  },
-  {
-   "id": "story:7755806206d44eb4",
-   "kind": "story",
-   "file": "202612270928-7755806206d4-hikaye.jpg",
-   "caption": "Husilerden Suudi Arabistan'a füze saldırısı\n\nHusilerin Suudi Arabistan'daki elektrik santralleri ve radar sistemine yönelik füze saldırısında 2 kişi hayatını kaybetti, 24 kişi yaralandı.\n\nKaynak: CNN Türk",
-   "created": "2026-12-27T06:28:16.897917+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -103,6 +97,12 @@
    "kind": "reel",
    "media": "17903891652397823",
    "at": "2026-12-26T15:17:36.980322+00:00"
+  },
+  {
+   "id": "story:7755806206d44eb4",
+   "kind": "story",
+   "media": "18030247139942109",
+   "at": "2026-12-27T06:29:13.721628+00:00"
   }
  ]
 }
