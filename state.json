@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "3f6a8172522b869c",
-   "title": "ABD'li kongre üyelerinden Trump yönetimine Suriye'de yatırıma izin verilmesi çağrısı",
-   "at": "2026-12-24T06:25:42.400029+00:00"
-  },
-  {
    "id": "484b37923d64888f",
    "title": "Van'da yolcu otobüsü şarampole yuvarlandı: 13 yaralı",
    "at": "2026-12-24T07:39:03.239295+00:00"
@@ -214,10 +209,15 @@
    "id": "d6526cdb03eb8a99",
    "title": "MHP'li isim kazada hayatını kaybetti",
    "at": "2026-12-27T05:13:32.880422+00:00"
+  },
+  {
+   "id": "7755806206d44eb4",
+   "title": "Husiler, Riyad'ı hedef aldı: 2 ölü, 24 yaralı",
+   "at": "2026-12-27T06:28:16.897917+00:00"
   }
  ],
  "day": "2026-12-27",
- "day_count": 2,
- "last_post_at": "2026-12-27T05:13:32.880422+00:00",
+ "day_count": 3,
+ "last_post_at": "2026-12-27T06:28:16.897917+00:00",
  "night_count": 1
 }
