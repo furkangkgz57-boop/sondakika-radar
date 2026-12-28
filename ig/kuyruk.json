@@ -1,23 +1,12 @@
 {
  "items": [
   {
-   "id": "image:7c929634c0974dcc",
-   "kind": "image",
-   "file": "202612281820-7c929634c097.jpg",
-   "caption": "Donald Trump: (Küba'ya yönelik saldırı hk.)\n\nKüba misilleme yaparsa hiç görmediği güçle karşılaşırlar. Gerekli olursa hazırız bunu yapmaya, çok daha yıkıcı, yakıcı saldırı olur.\n\nKaynak: Habertürk",
-   "created": "2026-12-28T15:20:27.070504+00:00",
-   "files": [
-    "202612281820-7c929634c097.jpg",
-    "202612281820-7c929634c097-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-trthaberdijital-70391",
    "kind": "reel",
    "file": "202612281908-tgtrthaberdi.mp4",
    "caption": "Erdoğan'dan yeni ambulans ve UMKE aracı teslimi\n\nCumhurbaşkanı Erdoğan, Ankara Havalimanı'ndaki törende yeni ambulans ve UMKE araçlarını hizmete alarak GÖKBEY helikopterini imzaladı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-28T16:08:04.249610+00:00"
+   "created": "2026-12-28T16:08:04.249610+00:00",
+   "tries": 1
   }
  ],
  "posted": [
