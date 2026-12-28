@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "305a3d9a3010345e",
-   "title": "Eren Bülbül'e hakarete tutuklama",
-   "at": "2026-12-25T18:29:02.897467+00:00"
-  },
-  {
    "id": "26c6dca0f348d19b",
    "title": "Irak’taki İran destekli Ketaib Hizbullah’tan Kuveyt’teki ABD üssüne saldırı",
    "at": "2026-12-25T21:29:27.015827+00:00"
@@ -224,10 +219,15 @@
    "id": "1056c36ddc8fc6f3",
    "title": "Orta Avrupa ülkelerinden ABD'nin Küba'ya saldırısına tepki",
    "at": "2026-12-28T17:34:07.800877+00:00"
+  },
+  {
+   "id": "6caaa12d044bb7de",
+   "title": "Bakanlar Çiftçi ve Ersoy, Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını değerlendirdi",
+   "at": "2026-12-28T19:02:51.869304+00:00"
   }
  ],
  "day": "2026-12-28",
- "day_count": 14,
- "last_post_at": "2026-12-28T17:34:07.800877+00:00",
+ "day_count": 15,
+ "last_post_at": "2026-12-28T19:02:51.869304+00:00",
  "night_count": 1
 }
