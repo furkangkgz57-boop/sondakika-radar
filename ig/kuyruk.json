@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:875dda40f00bffd8",
-   "kind": "image",
-   "file": "202612281113-875dda40f00b.jpg",
-   "caption": "Donald Trump: (Küba'ya düzenlenen saldırı hk.)\n\nABD Başkanı Trump, ordunun Küba'ya saldırdığını belirterek operasyonun \"insansız hava aracı ve füze programını ortadan kaldırmak için\" düzenlendiğini bildirdi.\n\nKaynak: AA",
-   "created": "2026-12-28T08:13:00.215691+00:00",
-   "files": [
-    "202612281113-875dda40f00b.jpg",
-    "202612281113-875dda40f00b-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:90b259f87ba465b6",
    "kind": "image",
    "file": "202612281216-90b259f87ba4.jpg",
@@ -22,14 +10,7 @@
     "202612281216-90b259f87ba4.jpg",
     "202612281216-90b259f87ba4-2.jpg"
    ],
-   "tries": 1
-  },
-  {
-   "id": "story:tg-anadoluajansi-54829",
-   "kind": "story",
-   "file": "202612281315-tganadoluaja-hikaye.jpg",
-   "caption": "Recep Tayyip Erdoğan: (Medaim Yanık'ın vefatı hk.)\n\n\"Çok değerli psikiyatrist, akademisyen ve yazar, bir gönül insanı Prof. Dr. Medaim Yanık’a Allah’tan rahmet niyaz ediyor; ailesine, yakınlarına ve tüm dostlarına taziyelerimi iletiyorum.\"\n\nKaynak: AA",
-   "created": "2026-12-28T10:15:28.824758+00:00"
+   "tries": 2
   }
  ],
  "posted": [
@@ -128,6 +109,12 @@
    "kind": "story",
    "media": "18141285052736303",
    "at": "2026-12-28T06:50:56.403363+00:00"
+  },
+  {
+   "id": "story:tg-anadoluajansi-54829",
+   "kind": "story",
+   "media": "18123267521047493",
+   "at": "2026-12-28T10:17:24.031516+00:00"
   }
  ]
 }
