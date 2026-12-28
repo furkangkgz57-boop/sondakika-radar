@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "35344bb20e1d08b6",
-   "title": "ABD Başkanı Trump: İsrail İran'ı vurabilir",
-   "at": "2026-12-25T11:40:52.261069+00:00"
-  },
-  {
    "id": "eecb2630f359f3e2",
    "title": "İletişim Başkanı Duran, Suriye'deki bombalı saldırıyı kınadı",
    "at": "2026-12-25T13:21:27.621932+00:00"
@@ -224,10 +219,15 @@
    "id": "tg-ihacomtr-38250",
    "title": "ABD Başkanı Donald Trump, Küba'ya yönelik saldırıya ilişkin yaptığı açıklamada, Küba'daki hedeflere yönelik 32 güdümlü bombanın kullanıldığını ve ABD Dışişleri Bakanı Marco Rubio'nun saldırının ardınd",
    "at": "2026-12-28T11:02:15.412798+00:00"
+  },
+  {
+   "id": "138059a9ffeae5cb",
+   "title": "Muğla açıklarında 4.6 büyüklüğünde deprem",
+   "at": "2026-12-28T11:49:16.852653+00:00"
   }
  ],
  "day": "2026-12-28",
- "day_count": 8,
- "last_post_at": "2026-12-28T11:02:15.412798+00:00",
+ "day_count": 9,
+ "last_post_at": "2026-12-28T11:49:16.852653+00:00",
  "night_count": 1
 }
