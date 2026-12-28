@@ -11,15 +11,20 @@
     "202612281216-90b259f87ba4-2.jpg"
    ],
    "tries": 2
+  },
+  {
+   "id": "image:tg-ihacomtr-38250",
+   "kind": "image",
+   "file": "202612281402-tgihacomtr38.jpg",
+   "caption": "Donald Trump: (Küba'ya yönelik saldırı hk.)\n\nDonald Trump, Küba'daki hedeflere 32 adet güdümlü bomba kullanıldığını ve saldırının arkasında Dışişleri Bakanı Marco Rubio'nun bulunduğunu açıkladı.\n\nKaynak: İHA",
+   "created": "2026-12-28T11:02:15.412798+00:00",
+   "files": [
+    "202612281402-tgihacomtr38.jpg",
+    "202612281402-tgihacomtr38-2.jpg"
+   ]
   }
  ],
  "posted": [
-  {
-   "id": "story:d1c872a5775e0fc9",
-   "kind": "story",
-   "media": "17872692183696348",
-   "at": "2026-12-25T10:23:57.130029+00:00"
-  },
   {
    "id": "story:4f2ff06a89edbe96",
    "kind": "story",
