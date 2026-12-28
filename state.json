@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "cf97e68d008eaab6",
-   "title": "Gök vatanda yeni seviye! KAAN’dan tarihi uçuş",
-   "at": "2026-12-25T04:19:39.893467+00:00"
-  },
-  {
    "id": "ca36b3d4c1aecdec",
    "title": "İsrail'de Netanyahu kargaşası: \"İç savaşa sürükleyeceksiniz\"",
    "at": "2026-12-25T05:14:47.698880+00:00"
@@ -219,10 +214,15 @@
    "id": "774203c9044cf564",
    "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
    "at": "2026-12-27T23:14:40.401439+00:00"
+  },
+  {
+   "id": "tg-anadoluajansi-54821",
+   "title": "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde art arda patlama sesleri duyuldu",
+   "at": "2026-12-28T04:57:54.885430+00:00"
   }
  ],
  "day": "2026-12-28",
- "day_count": 1,
- "last_post_at": "2026-12-27T23:14:40.401439+00:00",
+ "day_count": 2,
+ "last_post_at": "2026-12-28T04:57:54.885430+00:00",
  "night_count": 1
 }
