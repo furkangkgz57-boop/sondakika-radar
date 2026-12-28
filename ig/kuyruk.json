@@ -1,5 +1,17 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:875dda40f00bffd8",
+   "kind": "image",
+   "file": "202612281113-875dda40f00b.jpg",
+   "caption": "Donald Trump: (Küba'ya düzenlenen saldırı hk.)\n\nABD Başkanı Trump, ordunun Küba'ya saldırdığını belirterek operasyonun \"insansız hava aracı ve füze programını ortadan kaldırmak için\" düzenlendiğini bildirdi.\n\nKaynak: AA",
+   "created": "2026-12-28T08:13:00.215691+00:00",
+   "files": [
+    "202612281113-875dda40f00b.jpg",
+    "202612281113-875dda40f00b-2.jpg"
+   ]
+  }
+ ],
  "posted": [
   {
    "id": "story:d1c872a5775e0fc9",
