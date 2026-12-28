@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:90b259f87ba465b6",
-   "kind": "image",
-   "file": "202612281216-90b259f87ba4.jpg",
-   "caption": "ABD'den Küba'ya askeri saldırı\n\nABD, Küba'nın füze ve İHA programını gerekçe göstererek ülkeye askeri saldırı düzenledi. Uzmanlar, operasyonun arkasında rejim değişikliği hedefi olduğunu iddia ediyor.\n\nKaynak: Habertürk",
-   "created": "2026-12-28T09:16:38.353639+00:00",
-   "files": [
-    "202612281216-90b259f87ba4.jpg",
-    "202612281216-90b259f87ba4-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:tg-ihacomtr-38250",
    "kind": "image",
    "file": "202612281402-tgihacomtr38.jpg",
@@ -21,7 +9,8 @@
    "files": [
     "202612281402-tgihacomtr38.jpg",
     "202612281402-tgihacomtr38-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
