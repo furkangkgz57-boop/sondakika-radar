@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "eecb2630f359f3e2",
-   "title": "İletişim Başkanı Duran, Suriye'deki bombalı saldırıyı kınadı",
-   "at": "2026-12-25T13:21:27.621932+00:00"
-  },
-  {
    "id": "4f2ff06a89edbe96",
    "title": "İstanbul Boğazı'nda gemi trafiği çift yönlü askıya alındı",
    "at": "2026-12-25T14:12:13.783372+00:00"
@@ -224,10 +219,15 @@
    "id": "138059a9ffeae5cb",
    "title": "Muğla açıklarında 4.6 büyüklüğünde deprem",
    "at": "2026-12-28T11:49:16.852653+00:00"
+  },
+  {
+   "id": "cf1c77de5401e07f",
+   "title": "ABD'nin Küba saldırısı Miami'de kutlandı",
+   "at": "2026-12-28T13:42:11.387591+00:00"
   }
  ],
  "day": "2026-12-28",
- "day_count": 9,
- "last_post_at": "2026-12-28T11:49:16.852653+00:00",
+ "day_count": 10,
+ "last_post_at": "2026-12-28T13:42:11.387591+00:00",
  "night_count": 1
 }
