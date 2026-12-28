@@ -1,24 +1,12 @@
 {
  "items": [
   {
-   "id": "image:cf1c77de5401e07f",
-   "kind": "image",
-   "file": "202612281642-cf1c77de5401.jpg",
-   "caption": "ABD'nin Küba saldırısı Miami'de kutlandı\n\nABD'nin Küba'ya yönelik askeri operasyonunun ardından Miami'de yüzlerce kişi Küba bayraklarıyla sokaklara çıkarak sevinç gösterilerinde bulundu.\n\nKaynak: Habertürk",
-   "created": "2026-12-28T13:42:11.387591+00:00",
-   "files": [
-    "202612281642-cf1c77de5401.jpg",
-    "202612281642-cf1c77de5401-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-trthaberdijital-70391",
    "kind": "reel",
    "file": "202612281733-tgtrthaberdi.mp4",
    "caption": "Erdoğan'dan GÖKBEY helikopterine imza\n\nCumhurbaşkanı Erdoğan, Ankara Havalimanı'nda düzenlenen yeni ambulans ve UMKE araçlarının hizmete alım töreninde GÖKBEY helikopterini imzaladı.\n\nKaynak: TRT Haber",
    "created": "2026-12-28T14:33:36.211594+00:00",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "image:7c929634c0974dcc",
@@ -29,7 +17,8 @@
    "files": [
     "202612281820-7c929634c097.jpg",
     "202612281820-7c929634c097-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
