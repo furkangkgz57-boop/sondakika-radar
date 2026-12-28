@@ -9,14 +9,8 @@
    "files": [
     "202612280851-0d3556d09d4e.jpg",
     "202612280851-0d3556d09d4e-2.jpg"
-   ]
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70378",
-   "kind": "reel",
-   "file": "202612280851-tgtrthaberdi.mp4",
-   "caption": "Gazze'de 11 yaşındaki çocuk İsrail ateşinde hayatını kaybetti\n\nGazze'de okuldan evine döndüğü sırada İsrail askerlerinin açtığı ateşe hedef olan 11 yaşındaki kız çocuğu hayatını kaybetti.\n\nKaynak: TRT Haber",
-   "created": "2026-12-28T05:51:46.309575+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -109,6 +103,12 @@
    "kind": "reel",
    "media": "18148917397613169",
    "at": "2026-12-27T14:20:31.504996+00:00"
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70378",
+   "kind": "reel",
+   "media": "17984670540144825",
+   "at": "2026-12-28T05:54:07.309683+00:00"
   }
  ]
 }
