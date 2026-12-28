@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "35e7f34e3e1fd1aa",
-   "title": "Cumhurbaşkanı Erdoğan, BM Genel Sekreteri Guterres ile görüştü",
-   "at": "2026-12-25T17:24:05.436372+00:00"
-  },
-  {
    "id": "305a3d9a3010345e",
    "title": "Eren Bülbül'e hakarete tutuklama",
    "at": "2026-12-25T18:29:02.897467+00:00"
@@ -224,10 +219,15 @@
    "id": "tg-anadoluajansi-54847",
    "title": "Dışişleri Bakanlığı, ABD'nin Küba’ya yönelik saldırıları hakkında açıklama yaptı ",
    "at": "2026-12-28T16:55:26.719142+00:00"
+  },
+  {
+   "id": "1056c36ddc8fc6f3",
+   "title": "Orta Avrupa ülkelerinden ABD'nin Küba'ya saldırısına tepki",
+   "at": "2026-12-28T17:34:07.800877+00:00"
   }
  ],
  "day": "2026-12-28",
- "day_count": 13,
- "last_post_at": "2026-12-28T16:55:26.719142+00:00",
+ "day_count": 14,
+ "last_post_at": "2026-12-28T17:34:07.800877+00:00",
  "night_count": 1
 }
