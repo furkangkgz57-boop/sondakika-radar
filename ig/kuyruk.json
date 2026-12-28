@@ -1,23 +1,12 @@
 {
  "items": [
   {
-   "id": "image:6caaa12d044bb7de",
-   "kind": "image",
-   "file": "202612282202-6caaa12d044b.jpg",
-   "caption": "Vize uygulamaları masaya yatırıldı\n\nİçişleri Bakanı Ali Yerlikaya ve Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Körfez ve Avrupa ülkelerine yönelik vize uygulamalarını değerlendirmek üzere bir toplantı gerçekleştirdi.\n\nKaynak: AA",
-   "created": "2026-12-28T19:02:51.869304+00:00",
-   "files": [
-    "202612282202-6caaa12d044b.jpg",
-    "202612282202-6caaa12d044b-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-anadoluajansi-54840",
    "kind": "reel",
    "file": "202612282323-tganadoluaja.mp4",
    "caption": "Gündemden öne çıkan gelişmeler\n\nGÖKBEY ambulans helikopteri 2027'de göreve başlıyor. ABD Küba'ya hava saldırısı düzenledi, Tarım Bakanlığı ise 81 ilde gıda denetimlerini artırdı.\n\nKaynak: AA",
-   "created": "2026-12-28T20:23:06.918340+00:00"
+   "created": "2026-12-28T20:23:06.918340+00:00",
+   "tries": 1
   }
  ],
  "posted": [
