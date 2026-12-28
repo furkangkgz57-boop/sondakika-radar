@@ -1,25 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:tg-anadoluajansi-54847",
-   "kind": "image",
-   "file": "202612281955-tganadoluaja.jpg",
-   "caption": "Dışişleri Bakanlığı: (Küba'daki gelişmeler hk.)\n\n\"Gelişmelerin uluslararası güvenliği olumsuz etkilememesi gerektiğini vurguluyor, sorunların uluslararası hukuk temelinde ve diyalog yoluyla çözülmesini destekliyoruz.\"\n\nKaynak: AA",
-   "created": "2026-12-28T16:55:26.719142+00:00",
-   "files": [
-    "202612281955-tganadoluaja.jpg",
-    "202612281955-tganadoluaja-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70391",
-   "kind": "reel",
-   "file": "202612282114-tgtrthaberdi.mp4",
-   "caption": "Erdoğan, GÖKBEY helikopterini imzaladı\n\nCumhurbaşkanı Erdoğan, Ankara Havalimanı'nda düzenlenen yeni ambulans ve UMKE araçlarının hizmete alım töreninde GÖKBEY helikopterini imzaladı.\n\nKaynak: TRT Haber",
-   "created": "2026-12-28T18:14:10.325777+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "reel:tg-trthaberdijital-70336",
@@ -110,6 +90,12 @@
    "kind": "story",
    "media": "17922935289469770",
    "at": "2026-12-28T13:43:17.335049+00:00"
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70391",
+   "kind": "reel",
+   "media": "18098491412204992",
+   "at": "2026-12-28T18:16:10.206292+00:00"
   }
  ]
 }
