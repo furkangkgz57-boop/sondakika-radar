@@ -1,24 +1,12 @@
 {
  "items": [
   {
-   "id": "image:aab2226833f0a643",
-   "kind": "image",
-   "file": "202612291227-aab2226833f0.jpg",
-   "caption": "Selahattin Bilgen: (İstanbul Havalimanı yolcu verileri hk.)\n\nİGA CEO'su Selahattin Bilgen, 90 milyon yolcu hedefiyle başladıkları yılı, yaşanan olumsuz etkiler nedeniyle 86 milyon yolcu civarında kapatacaklarını açıkladı.\n\nKaynak: AA",
-   "created": "2026-12-29T09:27:31.054251+00:00",
-   "files": [
-    "202612291227-aab2226833f0.jpg",
-    "202612291227-aab2226833f0-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-trthaberdijital-70403",
    "kind": "reel",
    "file": "202612291317-tgtrthaberdi.mp4",
    "caption": "Küba hakkında merak edilenler\n\nRenkli sokakları ve klasik otomobilleriyle bilinen Küba'nın 60 yıllık ambargo süreci ve devrim sonrası durumu 5 soruda incelendi.\n\nKaynak: TRT Haber",
    "created": "2026-12-29T10:17:19.017201+00:00",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "image:4b4c165bb4d44a02",
@@ -29,7 +17,8 @@
    "files": [
     "202612291403-4b4c165bb4d4.jpg",
     "202612291403-4b4c165bb4d4-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
