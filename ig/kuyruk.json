@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:6367ebe21098c264",
+   "kind": "image",
+   "file": "202612291940-6367ebe21098.jpg",
+   "caption": "Google Gemini modellerine siber saldırı\n\nGoogle, Gemini yapay zeka modellerinin barındırıldığı test ortamına düzenlenen saldırıda iki modelin kodlarının ele geçirildiğini duyurdu.\n\nKaynak: AA",
+   "created": "2026-12-29T16:40:17.882029+00:00",
+   "files": [
+    "202612291940-6367ebe21098.jpg",
+    "202612291940-6367ebe21098-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-anadoluajansi-54863",
+   "kind": "reel",
+   "file": "202612291940-tganadoluaja.mp4",
+   "caption": "Günün öne çıkan gelişmeleri\n\nCumhurbaşkanı Erdoğan teknolojik kapasitenin zirveye ulaştığını belirtirken, İsrail saldırılarında 2 çocuk hayatını kaybetti ve ATAK helikopteri Bangladeş'e ihraç edildi.\n\nKaynak: AA",
+   "created": "2026-12-29T16:40:17.882029+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "story:7755806206d44eb4",
