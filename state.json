@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "tg-anadoluajansi-54793",
-   "title": "Endonezya'da 5,5 büyüklüğünde deprem meydana geldi",
-   "at": "2026-12-26T06:55:35.260308+00:00"
-  },
-  {
    "id": "852d85b2d6a2fbca",
    "title": "Cumhurbaşkanı Erdoğan İzmir'de konuşacak!",
    "at": "2026-12-26T07:42:16.982959+00:00"
@@ -214,10 +209,15 @@
    "id": "ddc1442d3f75eb93",
    "title": "Kolombiya'da Küba polemiği",
    "at": "2026-12-29T06:13:56.304195+00:00"
+  },
+  {
+   "id": "c585765f1ea2114d",
+   "title": "Hatay'daki Nilüfer Apartmanı davasının firari şüphelisi Irak'tan Türkiye'ye getirildi",
+   "at": "2026-12-29T07:33:11.188853+00:00"
   }
  ],
  "day": "2026-12-29",
- "day_count": 2,
- "last_post_at": "2026-12-29T06:13:56.304195+00:00",
+ "day_count": 3,
+ "last_post_at": "2026-12-29T07:33:11.188853+00:00",
  "night_count": 0
 }
