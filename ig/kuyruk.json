@@ -10,7 +10,7 @@
     "202612291811-2b0508a7d17d.jpg",
     "202612291811-2b0508a7d17d-2.jpg"
    ],
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "reel:tg-anadoluajansi-54863",
@@ -18,16 +18,10 @@
    "file": "202612291811-tganadoluaja.mp4",
    "caption": "Recep Tayyip Erdoğan: (Teknoloji hk.)\n\n\"Teknolojik imkan ve kabiliyetlerimizi tarihimizin zirvesine çıkardık.\"\n\nKaynak: AA",
    "created": "2026-12-29T15:11:58.493851+00:00",
-   "tries": 1
+   "tries": 2
   }
  ],
  "posted": [
-  {
-   "id": "reel:tg-ihacomtr-38231",
-   "kind": "reel",
-   "media": "17903891652397823",
-   "at": "2026-12-26T15:17:36.980322+00:00"
-  },
   {
    "id": "story:7755806206d44eb4",
    "kind": "story",
