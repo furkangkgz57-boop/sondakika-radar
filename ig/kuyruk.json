@@ -1,5 +1,24 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:1a0f83aceb0986ed",
+   "kind": "image",
+   "file": "202612292153-1a0f83aceb09.jpg",
+   "caption": "ABD'nin Havana Limanı saldırısına dünya genelinden tepkiler\n\nABD'nin Havana Limanı'na düzenlediği saldırının ardından Kremlin, Putin'in bilgilendirilmediğini açıkladı. İran ise Washington'ı uluslararası hukuku yok saymakla suçladı.\n\nKaynak: CNN Türk",
+   "created": "2026-12-29T18:53:49.938111+00:00",
+   "files": [
+    "202612292153-1a0f83aceb09.jpg",
+    "202612292153-1a0f83aceb09-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-anadoluajansi-54863",
+   "kind": "reel",
+   "file": "202612292153-tganadoluaja.mp4",
+   "caption": "Günün öne çıkan başlıkları\n\nErdoğan teknoloji kapasitesinin zirvede olduğunu açıkladı. İsrail saldırılarında iki çocuk yaşamını yitirdi, ATAK helikopterinin yeni ihracat adresi Bangladeş oldu.\n\nKaynak: AA",
+   "created": "2026-12-29T18:53:49.938111+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "story:7755806206d44eb4",
