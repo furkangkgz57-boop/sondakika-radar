@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "1db20d04395d207d",
-   "title": "Uludağda telesiyej arızası: 72 kişi mahsur kaldı",
-   "at": "2026-12-26T10:10:54.676325+00:00"
-  },
-  {
    "id": "883697839b9b8f4f",
    "title": "CANLI- Cumhurbaşkanı Erdoğan konuşuyor",
    "at": "2026-12-26T10:44:46.171153+00:00"
@@ -214,10 +209,15 @@
    "id": "aab2226833f0a643",
    "title": "İstanbul Havalimanı 2026 yılını 86 milyon yolcuyla kapatacak",
    "at": "2026-12-29T09:27:31.054251+00:00"
+  },
+  {
+   "id": "f82b889c7add194d",
+   "title": "Gıda standartlarında yeni dönem",
+   "at": "2026-12-29T10:17:19.017201+00:00"
   }
  ],
  "day": "2026-12-29",
- "day_count": 5,
- "last_post_at": "2026-12-29T09:27:31.054251+00:00",
+ "day_count": 6,
+ "last_post_at": "2026-12-29T10:17:19.017201+00:00",
  "night_count": 0
 }
