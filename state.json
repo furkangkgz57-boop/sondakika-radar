@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "bba95793fd427483",
-   "title": "Noel ateşkesi sona erdi! Rusya'dan Ukrayna'ya bombardıman",
-   "at": "2026-12-26T09:03:24.187788+00:00"
-  },
-  {
    "id": "1db20d04395d207d",
    "title": "Uludağda telesiyej arızası: 72 kişi mahsur kaldı",
    "at": "2026-12-26T10:10:54.676325+00:00"
@@ -214,10 +209,15 @@
    "id": "91980b93ec198aa0",
    "title": "Kafede kahve makinası patladı",
    "at": "2026-12-29T08:32:12.681956+00:00"
+  },
+  {
+   "id": "aab2226833f0a643",
+   "title": "İstanbul Havalimanı 2026 yılını 86 milyon yolcuyla kapatacak",
+   "at": "2026-12-29T09:27:31.054251+00:00"
   }
  ],
  "day": "2026-12-29",
- "day_count": 4,
- "last_post_at": "2026-12-29T08:32:12.681956+00:00",
+ "day_count": 5,
+ "last_post_at": "2026-12-29T09:27:31.054251+00:00",
  "night_count": 0
 }
