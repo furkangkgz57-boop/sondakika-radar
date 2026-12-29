@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "852d85b2d6a2fbca",
-   "title": "Cumhurbaşkanı Erdoğan İzmir'de konuşacak!",
-   "at": "2026-12-26T07:42:16.982959+00:00"
-  },
-  {
    "id": "bba95793fd427483",
    "title": "Noel ateşkesi sona erdi! Rusya'dan Ukrayna'ya bombardıman",
    "at": "2026-12-26T09:03:24.187788+00:00"
@@ -214,10 +209,15 @@
    "id": "c585765f1ea2114d",
    "title": "Hatay'daki Nilüfer Apartmanı davasının firari şüphelisi Irak'tan Türkiye'ye getirildi",
    "at": "2026-12-29T07:33:11.188853+00:00"
+  },
+  {
+   "id": "91980b93ec198aa0",
+   "title": "Kafede kahve makinası patladı",
+   "at": "2026-12-29T08:32:12.681956+00:00"
   }
  ],
  "day": "2026-12-29",
- "day_count": 3,
- "last_post_at": "2026-12-29T07:33:11.188853+00:00",
+ "day_count": 4,
+ "last_post_at": "2026-12-29T08:32:12.681956+00:00",
  "night_count": 0
 }
