@@ -9,14 +9,8 @@
    "files": [
     "202612291630-5366842c9738.jpg",
     "202612291630-5366842c9738-2.jpg"
-   ]
-  },
-  {
-   "id": "story:5366842c973852da",
-   "kind": "story",
-   "file": "202612291630-5366842c9738-hikaye.jpg",
-   "caption": "Nijerya'da trafik kazası: 41 ölü, 71 yaralı\n\nNijerya'nın Niger eyaletinde yaşanan trafik kazasında 41 kişi yaşamını yitirdi, 71 kişi yaralandı.\n\nKaynak: AA",
-   "created": "2026-12-29T13:30:25.128994+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -115,6 +109,12 @@
    "kind": "reel",
    "media": "18129339397723137",
    "at": "2026-12-29T12:30:01.247683+00:00"
+  },
+  {
+   "id": "story:5366842c973852da",
+   "kind": "story",
+   "media": "18110983775371030",
+   "at": "2026-12-29T13:31:38.871635+00:00"
   }
  ]
 }
