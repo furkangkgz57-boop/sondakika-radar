@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "8a506ab4dc55a033",
-   "title": "Türkiye, Çad'da düzenlenen terör saldırısını şiddetle kınadı",
-   "at": "2026-12-26T16:48:10.868938+00:00"
-  },
-  {
    "id": "a1b4fe941435cf4d",
    "title": "Çad'da terör örgütü Boko Haram'ın düzenlediği saldırıda 56 asker hayatını kaybetti",
    "at": "2026-12-26T17:42:55.006769+00:00"
@@ -219,10 +214,15 @@
    "id": "6367ebe21098c264",
    "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
    "at": "2026-12-29T16:40:17.882029+00:00"
+  },
+  {
+   "id": "3df2f98ea5eb5481",
+   "title": "Bakan Kurum'dan Bahçelievler'deki \"Yarısı Bizden\" kampanyasına ilişkin paylaşım",
+   "at": "2026-12-29T17:28:51.549810+00:00"
   }
  ],
  "day": "2026-12-29",
- "day_count": 12,
- "last_post_at": "2026-12-29T16:40:17.882029+00:00",
+ "day_count": 13,
+ "last_post_at": "2026-12-29T17:28:51.549810+00:00",
  "night_count": 0
 }
