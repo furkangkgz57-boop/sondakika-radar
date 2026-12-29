@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "tg-trthaberdijital-70342",
-   "title": "Bursa Uludağ'da telesiyejde meydana gelen teknik arıza nedeniyle 64 kişi mahsur kaldı. Ekiplerin kurtarma çalışması sürüyor.",
-   "at": "2026-12-26T11:44:10.399159+00:00"
-  },
-  {
    "id": "84b372c95caba876",
    "title": "İzmir'de başlatılan 'Yarısı Bizden' kampanyasının detayları belli oldu",
    "at": "2026-12-26T13:39:01.769565+00:00"
@@ -214,10 +209,15 @@
    "id": "4b4c165bb4d44a02",
    "title": "SSB Başkanı Görgün: TAYFUN Blok3ü Türk Silahlı Kuvvetlerimizin envanterine kazandırdık.",
    "at": "2026-12-29T11:03:08.763863+00:00"
+  },
+  {
+   "id": "43d08942f3eaaad4",
+   "title": "CANLI - Cumhurbaşkanı Erdoğan konuşuyor",
+   "at": "2026-12-29T11:45:51.533171+00:00"
   }
  ],
  "day": "2026-12-29",
- "day_count": 7,
- "last_post_at": "2026-12-29T11:03:08.763863+00:00",
+ "day_count": 8,
+ "last_post_at": "2026-12-29T11:45:51.533171+00:00",
  "night_count": 0
 }
