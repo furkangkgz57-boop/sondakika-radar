@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "883697839b9b8f4f",
-   "title": "CANLI- Cumhurbaşkanı Erdoğan konuşuyor",
-   "at": "2026-12-26T10:44:46.171153+00:00"
-  },
-  {
    "id": "tg-trthaberdijital-70342",
    "title": "Bursa Uludağ'da telesiyejde meydana gelen teknik arıza nedeniyle 64 kişi mahsur kaldı. Ekiplerin kurtarma çalışması sürüyor.",
    "at": "2026-12-26T11:44:10.399159+00:00"
@@ -214,10 +209,15 @@
    "id": "f82b889c7add194d",
    "title": "Gıda standartlarında yeni dönem",
    "at": "2026-12-29T10:17:19.017201+00:00"
+  },
+  {
+   "id": "4b4c165bb4d44a02",
+   "title": "SSB Başkanı Görgün: TAYFUN Blok3ü Türk Silahlı Kuvvetlerimizin envanterine kazandırdık.",
+   "at": "2026-12-29T11:03:08.763863+00:00"
   }
  ],
  "day": "2026-12-29",
- "day_count": 6,
- "last_post_at": "2026-12-29T10:17:19.017201+00:00",
+ "day_count": 7,
+ "last_post_at": "2026-12-29T11:03:08.763863+00:00",
  "night_count": 0
 }
