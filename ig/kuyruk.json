@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:ddc1442d3f75eb93",
-   "kind": "image",
-   "file": "202612290913-ddc1442d3f75.jpg",
-   "caption": "Petro: (ABD'nin Küba operasyonu hk.)\n\n\"Ne Gazze'de ne Küba'da ne de Kolombiya'da çocukların bombalanmasından utanmıyor musun?\"\n\nKaynak: Habertürk",
-   "created": "2026-12-29T06:13:56.304195+00:00",
-   "files": [
-    "202612290913-ddc1442d3f75.jpg",
-    "202612290913-ddc1442d3f75-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:c585765f1ea2114d",
    "kind": "image",
    "file": "202612291033-c585765f1ea2.jpg",
@@ -21,14 +9,8 @@
    "files": [
     "202612291033-c585765f1ea2.jpg",
     "202612291033-c585765f1ea2-2.jpg"
-   ]
-  },
-  {
-   "id": "reel:tg-ihacomtr-38259",
-   "kind": "reel",
-   "file": "202612291033-tgihacomtr38.mp4",
-   "caption": "Erzincan'da yeni nesil yaka kamerası dönemi\n\nErzincan'da emniyet ekipleri, 4K çözünürlük, gece görüşü ve canlı aktarım özelliklerine sahip yeni nesil yaka kameralarını kullanmaya başladı.\n\nKaynak: İHA",
-   "created": "2026-12-29T07:33:11.188853+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -121,6 +103,12 @@
    "kind": "story",
    "media": "18008109596800768",
    "at": "2026-12-29T06:15:18.724633+00:00"
+  },
+  {
+   "id": "reel:tg-ihacomtr-38259",
+   "kind": "reel",
+   "media": "18089822384741301",
+   "at": "2026-12-29T07:35:24.794349+00:00"
   }
  ]
 }
