@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:5366842c973852da",
-   "kind": "image",
-   "file": "202612291630-5366842c9738.jpg",
-   "caption": "Nijerya'da trafik kazası: 41 ölü, 71 yaralı\n\nNijerya'nın Niger eyaletinde yaşanan trafik kazasında 41 kişi yaşamını yitirdi, 71 kişi yaralandı.\n\nKaynak: AA",
-   "created": "2026-12-29T13:30:25.128994+00:00",
-   "files": [
-    "202612291630-5366842c9738.jpg",
-    "202612291630-5366842c9738-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:2b0508a7d17dd86b",
    "kind": "image",
    "file": "202612291811-2b0508a7d17d.jpg",
@@ -21,14 +9,16 @@
    "files": [
     "202612291811-2b0508a7d17d.jpg",
     "202612291811-2b0508a7d17d-2.jpg"
-   ]
+   ],
+   "tries": 1
   },
   {
    "id": "reel:tg-anadoluajansi-54863",
    "kind": "reel",
    "file": "202612291811-tganadoluaja.mp4",
    "caption": "Recep Tayyip Erdoğan: (Teknoloji hk.)\n\n\"Teknolojik imkan ve kabiliyetlerimizi tarihimizin zirvesine çıkardık.\"\n\nKaynak: AA",
-   "created": "2026-12-29T15:11:58.493851+00:00"
+   "created": "2026-12-29T15:11:58.493851+00:00",
+   "tries": 1
   }
  ],
  "posted": [
