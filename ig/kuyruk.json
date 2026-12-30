@@ -9,21 +9,8 @@
    "files": [
     "202612301310-9d5bbd6164f1.jpg",
     "202612301310-9d5bbd6164f1-2.jpg"
-   ]
-  },
-  {
-   "id": "story:9d5bbd6164f13239",
-   "kind": "story",
-   "file": "202612301310-9d5bbd6164f1-hikaye.jpg",
-   "caption": "Fransa Ulusal Meclisi ve seçim sitelerine siber saldırı\n\nFransa Ulusal Meclisinin internet sitesi ile milletvekili seçimlerine ait web sitelerinin eş zamanlı siber saldırıya uğradığı duyuruldu.\n\nKaynak: AA",
-   "created": "2026-12-30T10:10:48.866720+00:00"
-  },
-  {
-   "id": "reel:tg-ihacomtr-38275",
-   "kind": "reel",
-   "file": "202612301310-tgihacomtr38.mp4",
-   "caption": "Kara saplanan aracı otobüsteki yolcular kurtardı\n\nErzurum'da yoğun kar nedeniyle yoldan çıkarak kara saplanan hafif ticari araç, otobüsten inen vatandaşların yardımıyla kurtarıldı.\n\nKaynak: İHA",
-   "created": "2026-12-30T10:10:48.866720+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -116,6 +103,18 @@
    "kind": "story",
    "media": "18109622738536606",
    "at": "2026-12-30T06:37:26.071456+00:00"
+  },
+  {
+   "id": "story:9d5bbd6164f13239",
+   "kind": "story",
+   "media": "18092376083707878",
+   "at": "2026-12-30T10:12:51.763425+00:00"
+  },
+  {
+   "id": "reel:tg-ihacomtr-38275",
+   "kind": "reel",
+   "media": "18176137252480812",
+   "at": "2026-12-30T10:13:23.899486+00:00"
   }
  ]
 }
