@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "7755806206d44eb4",
-   "title": "Husiler, Riyad'ı hedef aldı: 2 ölü, 24 yaralı",
-   "at": "2026-12-27T06:28:16.897917+00:00"
-  },
-  {
    "id": "8ed1fd70b077c49a",
    "title": "Lübnan'da Hizbullah destekçileri Beyrut Havalimanı'na çıkan yolları kapatma eylemine ara verdi",
    "at": "2026-12-27T07:29:56.195924+00:00"
@@ -229,10 +224,15 @@
    "id": "e1edbf225807bc57",
    "title": "Sağlık operasyonunda 8 beyin cerrahı tutuklandı",
    "at": "2026-12-30T05:42:58.079641+00:00"
+  },
+  {
+   "id": "867f484d1727ec07",
+   "title": "Son dakika... Beyoğlu'nda otel yangını",
+   "at": "2026-12-30T06:36:01.154447+00:00"
   }
  ],
  "day": "2026-12-30",
- "day_count": 3,
- "last_post_at": "2026-12-30T05:42:58.079641+00:00",
+ "day_count": 4,
+ "last_post_at": "2026-12-30T06:36:01.154447+00:00",
  "night_count": 1
 }
