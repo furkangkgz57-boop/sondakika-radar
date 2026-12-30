@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "907d4ed29304a7fe",
-   "title": "Putin: \"Başkan Trump'a güveniyorum, umarım o da bana güveniyordur\"",
-   "at": "2026-12-27T15:20:23.152164+00:00"
-  },
-  {
    "id": "tg-anadoluajansi-54814",
    "title": "Kalemini milletinin mücadelesine adayan şair: Mehmet Akif Ersoy",
    "at": "2026-12-27T16:24:34.703675+00:00"
@@ -229,10 +224,15 @@
    "id": "3394f8906bea0124",
    "title": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın yeni yılını kutladı",
    "at": "2026-12-30T14:53:15.220473+00:00"
+  },
+  {
+   "id": "ec7c5a05f3594970",
+   "title": "Dışişleri Bakanı Fidan, Arap Birliği Genel Sekreteri Fehmi ile telefonda görüştü",
+   "at": "2026-12-30T15:36:28.827511+00:00"
   }
  ],
  "day": "2026-12-30",
- "day_count": 11,
- "last_post_at": "2026-12-30T14:53:15.220473+00:00",
+ "day_count": 12,
+ "last_post_at": "2026-12-30T15:36:28.827511+00:00",
  "night_count": 1
 }
