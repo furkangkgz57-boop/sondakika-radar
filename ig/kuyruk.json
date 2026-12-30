@@ -11,15 +11,27 @@
     "202612301430-5b33f2fc4127-2.jpg"
    ],
    "tries": 2
+  },
+  {
+   "id": "image:1c4273bf2144c72e",
+   "kind": "image",
+   "file": "202612301608-1c4273bf2144.jpg",
+   "caption": "Yedi ilde organize suç operasyonu\n\nİçişleri Bakanlığı, 7 ilde düzenlenen organize suç operasyonlarında 153 şüpheliden 81'inin tutuklandığını duyurdu.\n\nKaynak: TRT Haber",
+   "created": "2026-12-30T13:08:50.811534+00:00",
+   "files": [
+    "202612301608-1c4273bf2144.jpg",
+    "202612301608-1c4273bf2144-2.jpg"
+   ]
+  },
+  {
+   "id": "reel:tg-ihacomtr-38278",
+   "kind": "reel",
+   "file": "202612301608-tgihacomtr38.mp4",
+   "caption": "Samsun'da çamur kazaya yol açtı: Otomobil su kanalına girdi\n\nSamsun'da yoldaki çamur nedeniyle kontrolden çıkıp su kanalına giren otomobilin sürücüsü yaralandı. Kaza anı güvenlik kamerasına yansıdı.\n\nKaynak: İHA",
+   "created": "2026-12-30T13:08:50.811534+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "story:3c2286410b455154",
-   "kind": "story",
-   "media": "18142578301759210",
-   "at": "2026-12-27T13:04:23.212654+00:00"
-  },
   {
    "id": "reel:tg-ihacomtr-38240",
    "kind": "reel",
