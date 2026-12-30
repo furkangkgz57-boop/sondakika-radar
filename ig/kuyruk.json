@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:5b33f2fc412762c9",
-   "kind": "image",
-   "file": "202612301430-5b33f2fc4127.jpg",
-   "caption": "Mehmet Nuri Ersoy: (2026 yılının kelimesi hk.)\n\n\"Vatandaşlarımızın 'gerçeklik' kelimesinde buluşmasını, çağımızın getirdiği değişimler karşısında hakikate ve doğru bilgiye duyulan ihtiyacın anlamlı bir ifadesi olarak görüyorum.\"\n\nKaynak: AA",
-   "created": "2026-12-30T11:30:17.586485+00:00",
-   "files": [
-    "202612301430-5b33f2fc4127.jpg",
-    "202612301430-5b33f2fc4127-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:1c4273bf2144c72e",
    "kind": "image",
    "file": "202612301608-1c4273bf2144.jpg",
@@ -21,14 +9,16 @@
    "files": [
     "202612301608-1c4273bf2144.jpg",
     "202612301608-1c4273bf2144-2.jpg"
-   ]
+   ],
+   "tries": 1
   },
   {
    "id": "reel:tg-ihacomtr-38278",
    "kind": "reel",
    "file": "202612301608-tgihacomtr38.mp4",
    "caption": "Samsun'da çamur kazaya yol açtı: Otomobil su kanalına girdi\n\nSamsun'da yoldaki çamur nedeniyle kontrolden çıkıp su kanalına giren otomobilin sürücüsü yaralandı. Kaza anı güvenlik kamerasına yansıdı.\n\nKaynak: İHA",
-   "created": "2026-12-30T13:08:50.811534+00:00"
+   "created": "2026-12-30T13:08:50.811534+00:00",
+   "tries": 1
   }
  ],
  "posted": [
