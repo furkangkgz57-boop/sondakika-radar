@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:9d5bbd6164f13239",
-   "kind": "image",
-   "file": "202612301310-9d5bbd6164f1.jpg",
-   "caption": "Fransa Ulusal Meclisi ve seçim sitelerine siber saldırı\n\nFransa Ulusal Meclisinin internet sitesi ile milletvekili seçimlerine ait web sitelerinin eş zamanlı siber saldırıya uğradığı duyuruldu.\n\nKaynak: AA",
-   "created": "2026-12-30T10:10:48.866720+00:00",
-   "files": [
-    "202612301310-9d5bbd6164f1.jpg",
-    "202612301310-9d5bbd6164f1-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:5b33f2fc412762c9",
    "kind": "image",
    "file": "202612301430-5b33f2fc4127.jpg",
@@ -21,7 +9,8 @@
    "files": [
     "202612301430-5b33f2fc4127.jpg",
     "202612301430-5b33f2fc4127-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
