@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:efc5c215dae4f8c2",
-   "kind": "image",
-   "file": "202612302047-efc5c215dae4.jpg",
-   "caption": "Cumhurbaşkanı Erdoğan'dan Ahmet Türk'e taziye telefonu\n\nCumhurbaşkanı Erdoğan, kızı vefat eden Mardin Büyükşehir Belediye Başkanı Ahmet Türk'ü telefonda arayarak taziyelerini iletti.\n\nKaynak: AA",
-   "created": "2026-12-30T17:47:18.177683+00:00",
-   "files": [
-    "202612302047-efc5c215dae4.jpg",
-    "202612302047-efc5c215dae4-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:0a2f51dbb711d908",
    "kind": "image",
    "file": "202612302222-0a2f51dbb711.jpg",
@@ -21,14 +9,16 @@
    "files": [
     "202612302222-0a2f51dbb711.jpg",
     "202612302222-0a2f51dbb711-2.jpg"
-   ]
+   ],
+   "tries": 1
   },
   {
    "id": "reel:tg-anadoluajansi-54874",
    "kind": "reel",
    "file": "202612302222-tganadoluaja.mp4",
    "caption": "Türkiye gündeminden öne çıkan başlıklar\n\nMSB, S-400 sistemlerinin Türkiye'den ayrıldığını duyurdu. Yılbaşı tedbirleri kapsamında ise 310 bin 548 güvenlik personeli görev alacak.\n\nKaynak: AA",
-   "created": "2026-12-30T19:22:07.364196+00:00"
+   "created": "2026-12-30T19:22:07.364196+00:00",
+   "tries": 1
   }
  ],
  "posted": [
