@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "a505ff97ae560e9d",
-   "title": "Çad'da kanlı Boko Haram saldırısı: 56 ölü, 145 yaralı",
-   "at": "2026-12-27T19:10:19.678219+00:00"
-  },
-  {
    "id": "774203c9044cf564",
    "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
    "at": "2026-12-27T23:14:40.401439+00:00"
@@ -224,10 +219,15 @@
    "id": "efc5c215dae4f8c2",
    "title": "Cumhurbaşkanı Erdoğan'dan kızı vefat eden Ahmet Türk'e başsağlığı dileği",
    "at": "2026-12-30T17:47:18.177683+00:00"
+  },
+  {
+   "id": "0a2f51dbb711d908",
+   "title": "Ünlü isimlerden 1 Ocak'ta Galata Köprüsü'ndeki Gazze'ye destek yürüyüşüne katılım çağrısı",
+   "at": "2026-12-30T19:22:07.364196+00:00"
   }
  ],
  "day": "2026-12-30",
- "day_count": 14,
- "last_post_at": "2026-12-30T17:47:18.177683+00:00",
+ "day_count": 15,
+ "last_post_at": "2026-12-30T19:22:07.364196+00:00",
  "night_count": 1
 }
