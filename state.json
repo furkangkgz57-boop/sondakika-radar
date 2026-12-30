@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "480911b1aeaf83d3",
-   "title": "Katil İsrail'in Gazze'ye düzenlediği saldırılarda biri çocuk 3 Filistinli hayatını kaybetti",
-   "at": "2026-12-27T11:07:42.811421+00:00"
-  },
-  {
    "id": "d7989ab7870bf6e1",
    "title": "Karşıyaka'ya Cumhurbaşkanı Erdoğan müjdesi",
    "at": "2026-12-27T12:16:16.914038+00:00"
@@ -234,10 +229,15 @@
    "id": "796c68c0d173b879",
    "title": "Trump'ın Hamas silah bırakmazsa Gazze'ye saldırması için İsrail'e onay verdiği öne sürüldü",
    "at": "2026-12-30T10:56:13.199074+00:00"
+  },
+  {
+   "id": "5b33f2fc412762c9",
+   "title": "Bakan Ersoy, 2026 yılının kelimesinin \"gerçeklik\" olduğunu duyurdu",
+   "at": "2026-12-30T11:30:17.586485+00:00"
   }
  ],
  "day": "2026-12-30",
- "day_count": 8,
- "last_post_at": "2026-12-30T10:56:13.199074+00:00",
+ "day_count": 9,
+ "last_post_at": "2026-12-30T11:30:17.586485+00:00",
  "night_count": 1
 }
