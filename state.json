@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "d0a31b59ae1447eb",
-   "title": "İletişim Başkanı Duran, milli şair Mehmet Akif Ersoy'u vefatının 90. yılında andı",
-   "at": "2026-12-27T14:18:56.142051+00:00"
-  },
-  {
    "id": "907d4ed29304a7fe",
    "title": "Putin: \"Başkan Trump'a güveniyorum, umarım o da bana güveniyordur\"",
    "at": "2026-12-27T15:20:23.152164+00:00"
@@ -229,10 +224,15 @@
    "id": "1c4273bf2144c72e",
    "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
    "at": "2026-12-30T13:08:50.811534+00:00"
+  },
+  {
+   "id": "3394f8906bea0124",
+   "title": "Rusya Devlet Başkanı Putin, Cumhurbaşkanı Erdoğan'ın yeni yılını kutladı",
+   "at": "2026-12-30T14:53:15.220473+00:00"
   }
  ],
  "day": "2026-12-30",
- "day_count": 10,
- "last_post_at": "2026-12-30T13:08:50.811534+00:00",
+ "day_count": 11,
+ "last_post_at": "2026-12-30T14:53:15.220473+00:00",
  "night_count": 1
 }

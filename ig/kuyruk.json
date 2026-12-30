@@ -19,15 +19,27 @@
    "caption": "Samsun'da çamur kazaya yol açtı: Otomobil su kanalına girdi\n\nSamsun'da yoldaki çamur nedeniyle kontrolden çıkıp su kanalına giren otomobilin sürücüsü yaralandı. Kaza anı güvenlik kamerasına yansıdı.\n\nKaynak: İHA",
    "created": "2026-12-30T13:08:50.811534+00:00",
    "tries": 2
+  },
+  {
+   "id": "image:3394f8906bea0124",
+   "kind": "image",
+   "file": "202612301753-3394f8906bea.jpg",
+   "caption": "Putin'den Erdoğan'a yeni yıl mesajı\n\nRusya Devlet Başkanı Vladimir Putin, Cumhurbaşkanı Recep Tayyip Erdoğan'a yeni yıl dolayısıyla tebrik mesajı iletti.\n\nKaynak: AA",
+   "created": "2026-12-30T14:53:15.220473+00:00",
+   "files": [
+    "202612301753-3394f8906bea.jpg",
+    "202612301753-3394f8906bea-2.jpg"
+   ]
+  },
+  {
+   "id": "story:3394f8906bea0124",
+   "kind": "story",
+   "file": "202612301753-3394f8906bea-hikaye.jpg",
+   "caption": "Putin'den Erdoğan'a yeni yıl mesajı\n\nRusya Devlet Başkanı Vladimir Putin, Cumhurbaşkanı Recep Tayyip Erdoğan'a yeni yıl dolayısıyla tebrik mesajı iletti.\n\nKaynak: AA",
+   "created": "2026-12-30T14:53:15.220473+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "reel:tg-ihacomtr-38240",
-   "kind": "reel",
-   "media": "18148917397613169",
-   "at": "2026-12-27T14:20:31.504996+00:00"
-  },
   {
    "id": "reel:tg-trthaberdijital-70378",
    "kind": "reel",
