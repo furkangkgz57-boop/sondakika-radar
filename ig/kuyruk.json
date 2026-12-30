@@ -10,14 +10,7 @@
     "202612300842-e1edbf225807.jpg",
     "202612300842-e1edbf225807-2.jpg"
    ],
-   "tries": 1
-  },
-  {
-   "id": "story:867f484d1727ec07",
-   "kind": "story",
-   "file": "202612300936-867f484d1727-hikaye.jpg",
-   "caption": "Beyoğlu'nda otel yangını\n\nBeyoğlu'nda bir otelde yangın çıktı. İhbar üzerine bölgeye müdahale ekipleri sevk edildi.\n\nKaynak: Sözcü",
-   "created": "2026-12-30T06:36:01.154447+00:00"
+   "tries": 2
   }
  ],
  "posted": [
@@ -110,6 +103,12 @@
    "kind": "reel",
    "media": "17974012656247190",
    "at": "2026-12-30T05:46:44.856384+00:00"
+  },
+  {
+   "id": "story:867f484d1727ec07",
+   "kind": "story",
+   "media": "18109622738536606",
+   "at": "2026-12-30T06:37:26.071456+00:00"
   }
  ]
 }
