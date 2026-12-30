@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "reel:tg-anadoluajansi-54874",
-   "kind": "reel",
-   "file": "202612301836-tganadoluaja.mp4",
-   "caption": "S-400 sistemleri Türkiye'den ayrıldı\n\nMSB, S-400 sistemlerinin Türkiye'den ayrıldığını açıkladı. Yılbaşı tedbirleri kapsamında ise 310 bin 548 güvenlik personeli görev yapacak.\n\nKaynak: AA",
-   "created": "2026-12-30T15:36:28.827511+00:00",
-   "tries": 2
-  },
-  {
    "id": "image:604fe562a429342b",
    "kind": "image",
    "file": "202612301923-604fe562a429.jpg",
@@ -17,7 +9,8 @@
    "files": [
     "202612301923-604fe562a429.jpg",
     "202612301923-604fe562a429-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
