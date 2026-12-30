@@ -1,26 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:0a2f51dbb711d908",
-   "kind": "image",
-   "file": "202612302222-0a2f51dbb711.jpg",
-   "caption": "Gazze'ye destek yürüyüşü için çağrı\n\nSanat, televizyon ve spor dünyasından isimler, 1 Ocak'ta Galata Köprüsü'nde düzenlenecek Gazze'ye destek yürüyüşüne katılım çağrısı yaptı.\n\nKaynak: AA",
-   "created": "2026-12-30T19:22:07.364196+00:00",
-   "files": [
-    "202612302222-0a2f51dbb711.jpg",
-    "202612302222-0a2f51dbb711-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
-   "id": "reel:tg-anadoluajansi-54874",
-   "kind": "reel",
-   "file": "202612302222-tganadoluaja.mp4",
-   "caption": "Türkiye gündeminden öne çıkan başlıklar\n\nMSB, S-400 sistemlerinin Türkiye'den ayrıldığını duyurdu. Yılbaşı tedbirleri kapsamında ise 310 bin 548 güvenlik personeli görev alacak.\n\nKaynak: AA",
-   "created": "2026-12-30T19:22:07.364196+00:00",
-   "tries": 2
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "reel:tg-trthaberdijital-70378",
