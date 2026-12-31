@@ -19,15 +19,27 @@
    "caption": "Uludağ'da teleski kuyruğunda kayak takımlı kavga\n\nUludağ'da teleski kuyruğunda öne geçme nedeniyle çıkan kavgada taraflar birbirine kayak takımlarıyla saldırdı. Bir kişinin omzunun çıktığı bildirildi.\n\nKaynak: İHA",
    "created": "2026-12-31T13:17:55.260808+00:00",
    "tries": 1
+  },
+  {
+   "id": "image:4a1bb8c11212178a",
+   "kind": "image",
+   "file": "202612311712-4a1bb8c11212.jpg",
+   "caption": "Petrol fiyatlarında sert yükseliş\n\nOrta Doğu'daki arz endişeleri ve Husilerin saldırıları nedeniyle petrol fiyatları yüzde 5 oranında yükseldi.\n\nKaynak: AA",
+   "created": "2026-12-31T14:12:15.612199+00:00",
+   "files": [
+    "202612311712-4a1bb8c11212.jpg",
+    "202612311712-4a1bb8c11212-2.jpg"
+   ]
+  },
+  {
+   "id": "story:4a1bb8c11212178a",
+   "kind": "story",
+   "file": "202612311712-4a1bb8c11212-hikaye.jpg",
+   "caption": "Petrol fiyatlarında sert yükseliş\n\nOrta Doğu'daki arz endişeleri ve Husilerin saldırıları nedeniyle petrol fiyatları yüzde 5 oranında yükseldi.\n\nKaynak: AA",
+   "created": "2026-12-31T14:12:15.612199+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "story:cf1c77de5401e07f",
-   "kind": "story",
-   "media": "17922935289469770",
-   "at": "2026-12-28T13:43:17.335049+00:00"
-  },
   {
    "id": "reel:tg-trthaberdijital-70391",
    "kind": "reel",

@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "cf1c77de5401e07f",
-   "title": "ABD'nin Küba saldırısı Miami'de kutlandı",
-   "at": "2026-12-28T13:42:11.387591+00:00"
-  },
-  {
    "id": "tg-anadoluajansi-54840",
    "title": "#AJet’in katkılarıyla hazırlanan 60 saniyede bugün",
    "at": "2026-12-28T14:33:36.211594+00:00"
@@ -234,10 +229,15 @@
    "id": "4bbb3892b5dbf228",
    "title": "Devlet Bahçeli'den yeni yıl mesajı",
    "at": "2026-12-31T12:19:09.411151+00:00"
+  },
+  {
+   "id": "4a1bb8c11212178a",
+   "title": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
+   "at": "2026-12-31T14:12:15.612199+00:00"
   }
  ],
  "day": "2026-12-31",
- "day_count": 11,
- "last_post_at": "2026-12-31T12:19:09.411151+00:00",
+ "day_count": 12,
+ "last_post_at": "2026-12-31T14:12:15.612199+00:00",
  "night_count": 2
 }
