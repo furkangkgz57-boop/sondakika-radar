@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "875dda40f00bffd8",
-   "title": "ABD Başkanı Trump, Küba'ya saldırı düzenlediklerini duyurdu",
-   "at": "2026-12-28T08:13:00.215691+00:00"
-  },
-  {
    "id": "90b259f87ba465b6",
    "title": "ABD Küba'ya neden saldırdı?",
    "at": "2026-12-28T09:16:38.353639+00:00"
@@ -234,10 +229,15 @@
    "id": "8f56562fc5f177b1",
    "title": "Milletlerarası anlaşmalar Resmi Gazete'de",
    "at": "2026-12-31T07:43:29.619023+00:00"
+  },
+  {
+   "id": "f3084e762dd31280",
+   "title": "Cumhurbaşkanı Erdoğan: Kaza tüm yönleriyle aydınlatılacak",
+   "at": "2026-12-31T08:35:48.788631+00:00"
   }
  ],
  "day": "2026-12-31",
- "day_count": 6,
- "last_post_at": "2026-12-31T07:43:29.619023+00:00",
+ "day_count": 7,
+ "last_post_at": "2026-12-31T08:35:48.788631+00:00",
  "night_count": 2
 }
