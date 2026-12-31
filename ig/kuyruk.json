@@ -1,24 +1,12 @@
 {
  "items": [
   {
-   "id": "image:4bbb3892b5dbf228",
-   "kind": "image",
-   "file": "202612311519-4bbb3892b5db.jpg",
-   "caption": "Devlet Bahçeli: (Yeni yıl mesajı hk.)\n\nDevlet Bahçeli, 2027 yılının Türk milleti için huzur, sükûnet ve refah içerisinde geçmesini dilediğini belirtti.\n\nKaynak: TRT Haber",
-   "created": "2026-12-31T12:19:09.411151+00:00",
-   "files": [
-    "202612311519-4bbb3892b5db.jpg",
-    "202612311519-4bbb3892b5db-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-ihacomtr-38296",
    "kind": "reel",
    "file": "202612311617-tgihacomtr38.mp4",
    "caption": "Uludağ'da teleski kuyruğunda kayak takımlı kavga\n\nUludağ'da teleski kuyruğunda öne geçme nedeniyle çıkan kavgada taraflar birbirine kayak takımlarıyla saldırdı. Bir kişinin omzunun çıktığı bildirildi.\n\nKaynak: İHA",
    "created": "2026-12-31T13:17:55.260808+00:00",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "image:4a1bb8c11212178a",
@@ -29,14 +17,8 @@
    "files": [
     "202612311712-4a1bb8c11212.jpg",
     "202612311712-4a1bb8c11212-2.jpg"
-   ]
-  },
-  {
-   "id": "story:4a1bb8c11212178a",
-   "kind": "story",
-   "file": "202612311712-4a1bb8c11212-hikaye.jpg",
-   "caption": "Petrol fiyatlarında sert yükseliş\n\nOrta Doğu'daki arz endişeleri ve Husilerin saldırıları nedeniyle petrol fiyatları yüzde 5 oranında yükseldi.\n\nKaynak: AA",
-   "created": "2026-12-31T14:12:15.612199+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -123,6 +105,12 @@
    "kind": "story",
    "media": "17885231514554941",
    "at": "2026-12-31T10:59:33.068161+00:00"
+  },
+  {
+   "id": "story:4a1bb8c11212178a",
+   "kind": "story",
+   "media": "17988934487902617",
+   "at": "2026-12-31T14:13:22.709174+00:00"
   }
  ]
 }
