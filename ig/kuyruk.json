@@ -1,26 +1,6 @@
 {
  "items": [
   {
-   "id": "image:fa8ba40842c2a467",
-   "kind": "image",
-   "file": "202612311357-fa8ba40842c2.jpg",
-   "caption": "Recep Tayyip Erdoğan: (Yeni yıl mesajı hk.)\n\nÜlkemize maliyet üreten, kamplaşmaya dayalı cephe siyasetinin artık terk edilmesi gerektiğine inanıyoruz. Diyaloğu ve uzlaşmayı temel alan siyaset tarzımızı güçlendireceğiz.\n\nKaynak: Habertürk",
-   "created": "2026-12-31T10:57:13.649880+00:00",
-   "files": [
-    "202612311357-fa8ba40842c2.jpg",
-    "202612311357-fa8ba40842c2-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
-   "id": "reel:tg-ihacomtr-38290",
-   "kind": "reel",
-   "file": "202612311357-tgihacomtr38.mp4",
-   "caption": "23 kişinin öldüğü otobüsün kazadan önceki son anları\n\n23 kişinin hayatını kaybettiği otobüs kazasından hemen öncesine ait son kamera kayıtları ortaya çıktı.\n\nKaynak: İHA",
-   "created": "2026-12-31T10:57:13.649880+00:00",
-   "tries": 2
-  },
-  {
    "id": "image:4bbb3892b5dbf228",
    "kind": "image",
    "file": "202612311519-4bbb3892b5db.jpg",
@@ -29,7 +9,8 @@
    "files": [
     "202612311519-4bbb3892b5db.jpg",
     "202612311519-4bbb3892b5db-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
