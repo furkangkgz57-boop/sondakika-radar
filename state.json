@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "tg-ihacomtr-38250",
-   "title": "ABD Başkanı Donald Trump, Küba'ya yönelik saldırıya ilişkin yaptığı açıklamada, Küba'daki hedeflere yönelik 32 güdümlü bombanın kullanıldığını ve ABD Dışişleri Bakanı Marco Rubio'nun saldırının ardınd",
-   "at": "2026-12-28T11:02:15.412798+00:00"
-  },
-  {
    "id": "138059a9ffeae5cb",
    "title": "Muğla açıklarında 4.6 büyüklüğünde deprem",
    "at": "2026-12-28T11:49:16.852653+00:00"
@@ -234,10 +229,15 @@
    "id": "fa8ba40842c2a467",
    "title": "Cumhurbaşkanı Erdoğan'dan yeni yıl mesajı",
    "at": "2026-12-31T10:57:13.649880+00:00"
+  },
+  {
+   "id": "efd7f6ac9ceaf5ec",
+   "title": "NYT: Trump, Çin otomobillerini 2042'ye kadar yasaklayan yasayı imzaladı",
+   "at": "2026-12-31T11:36:58.826883+00:00"
   }
  ],
  "day": "2026-12-31",
- "day_count": 9,
- "last_post_at": "2026-12-31T10:57:13.649880+00:00",
+ "day_count": 10,
+ "last_post_at": "2026-12-31T11:36:58.826883+00:00",
  "night_count": 2
 }
