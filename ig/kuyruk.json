@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:b79bf2188a53bb11",
-   "kind": "image",
-   "file": "202612311223-b79bf2188a53.jpg",
-   "caption": "Türkiye S-400'leri devretti: F-35 için ABD'ye mektup\n\nMSB, S-400'lerin mülkiyetinden çıkıldığını açıkladı. ABD'ye gönderilen mektupla yaptırımların kaldırılması ve F-35 programına yeniden katılım talep edildi.\n\nKaynak: Milliyet",
-   "created": "2026-12-31T09:23:15.928653+00:00",
-   "files": [
-    "202612311223-b79bf2188a53.jpg",
-    "202612311223-b79bf2188a53-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:fa8ba40842c2a467",
    "kind": "image",
    "file": "202612311357-fa8ba40842c2.jpg",
@@ -21,21 +9,16 @@
    "files": [
     "202612311357-fa8ba40842c2.jpg",
     "202612311357-fa8ba40842c2-2.jpg"
-   ]
-  },
-  {
-   "id": "story:fa8ba40842c2a467",
-   "kind": "story",
-   "file": "202612311357-fa8ba40842c2-hikaye.jpg",
-   "caption": "Recep Tayyip Erdoğan: (Yeni yıl mesajı hk.)\n\nÜlkemize maliyet üreten, kamplaşmaya dayalı cephe siyasetinin artık terk edilmesi gerektiğine inanıyoruz. Diyaloğu ve uzlaşmayı temel alan siyaset tarzımızı güçlendireceğiz.\n\nKaynak: Habertürk",
-   "created": "2026-12-31T10:57:13.649880+00:00"
+   ],
+   "tries": 1
   },
   {
    "id": "reel:tg-ihacomtr-38290",
    "kind": "reel",
    "file": "202612311357-tgihacomtr38.mp4",
    "caption": "23 kişinin öldüğü otobüsün kazadan önceki son anları\n\n23 kişinin hayatını kaybettiği otobüs kazasından hemen öncesine ait son kamera kayıtları ortaya çıktı.\n\nKaynak: İHA",
-   "created": "2026-12-31T10:57:13.649880+00:00"
+   "created": "2026-12-31T10:57:13.649880+00:00",
+   "tries": 1
   }
  ],
  "posted": [
@@ -122,6 +105,12 @@
    "kind": "reel",
    "media": "18129908950937200",
    "at": "2026-12-31T06:31:01.590760+00:00"
+  },
+  {
+   "id": "story:fa8ba40842c2a467",
+   "kind": "story",
+   "media": "17885231514554941",
+   "at": "2026-12-31T10:59:33.068161+00:00"
   }
  ]
 }
