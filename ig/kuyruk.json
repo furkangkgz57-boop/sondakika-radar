@@ -1,14 +1,6 @@
 {
  "items": [
   {
-   "id": "reel:tg-ihacomtr-38290",
-   "kind": "reel",
-   "file": "202612311135-tgihacomtr38.mp4",
-   "caption": "23 kişinin öldüğü otobüsün son görüntüleri çıktı\n\n23 kişinin yaşamını yitirdiği otobüs kazasından hemen önceki son kamera görüntüleri ortaya çıktı.\n\nKaynak: İHA",
-   "created": "2026-12-31T08:35:48.788631+00:00",
-   "tries": 2
-  },
-  {
    "id": "image:b79bf2188a53bb11",
    "kind": "image",
    "file": "202612311223-b79bf2188a53.jpg",
@@ -18,7 +10,7 @@
     "202612311223-b79bf2188a53.jpg",
     "202612311223-b79bf2188a53-2.jpg"
    ],
-   "tries": 1
+   "tries": 2
   }
  ],
  "posted": [
