@@ -1,33 +1,15 @@
 {
  "items": [
   {
-   "id": "image:c1d1736342341954",
-   "kind": "image",
-   "file": "202612312021-c1d173634234.jpg",
-   "caption": "Alparslan Bayraktar: (Gabar'da üretim rekoru hk.)\n\nGabar sahasında günlük petrol üretimi 86 bin 600 varile ulaşarak tüm zamanların rekorunu kırdı.\n\nKaynak: AA",
-   "created": "2026-12-31T17:21:32.107280+00:00",
-   "files": [
-    "202612312021-c1d173634234.jpg",
-    "202612312021-c1d173634234-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "reel:tg-ihacomtr-38296",
    "kind": "reel",
    "file": "202612312101-tgihacomtr38.mp4",
    "caption": "Uludağ'da teleski sırasında sıra kavgası\n\nUludağ'da teleski kuyruğunda yaşanan sıra tartışması kavgaya dönüştü. Kayak takımlarıyla birbirlerine saldıran taraflardan birinin omzu çıktı.\n\nKaynak: İHA",
    "created": "2026-12-31T18:01:49.372446+00:00",
-   "tries": 1
+   "tries": 2
   }
  ],
  "posted": [
-  {
-   "id": "reel:tg-trthaberdijital-70391",
-   "kind": "reel",
-   "media": "18098491412204992",
-   "at": "2026-12-28T18:16:10.206292+00:00"
-  },
   {
    "id": "story:ddc1442d3f75eb93",
    "kind": "story",
