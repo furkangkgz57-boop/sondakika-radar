@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "7c929634c0974dcc",
-   "title": "Trump'tan 'Küba' açıklamaları",
-   "at": "2026-12-28T15:20:27.070504+00:00"
-  },
-  {
    "id": "tg-anadoluajansi-54847",
    "title": "Dışişleri Bakanlığı, ABD'nin Küba’ya yönelik saldırıları hakkında açıklama yaptı ",
    "at": "2026-12-28T16:55:26.719142+00:00"
@@ -229,10 +224,15 @@
    "id": "4a1bb8c11212178a",
    "title": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
    "at": "2026-12-31T14:12:15.612199+00:00"
+  },
+  {
+   "id": "tg-anadoluajansi-54907",
+   "title": "Cumhurbaşkanı Erdoğan, 3'üncü Ana Jet Üs Komutanlığına telefonla bağlanarak Mehmetçiklerin ve ailelerinin yeni yılını kutladı",
+   "at": "2026-12-31T15:48:26.253432+00:00"
   }
  ],
  "day": "2026-12-31",
- "day_count": 12,
- "last_post_at": "2026-12-31T14:12:15.612199+00:00",
+ "day_count": 13,
+ "last_post_at": "2026-12-31T15:48:26.253432+00:00",
  "night_count": 2
 }
