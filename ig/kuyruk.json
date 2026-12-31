@@ -11,15 +11,23 @@
     "202612310836-b584c84c4fa3-2.jpg"
    ],
    "tries": 1
+  },
+  {
+   "id": "story:bd2f6f97acdf6274",
+   "kind": "story",
+   "file": "202612310928-bd2f6f97acdf-hikaye.jpg",
+   "caption": "Küresel piyasalarda yılın son gününde kararsızlık hakim\n\nFed'in faiz kararlarına ilişkin beklentiler ile jeopolitik ve ticari riskler, piyasaların yılın son işlem gününde yön bulmasını zorlaştırıyor.\n\nKaynak: AA",
+   "created": "2026-12-31T06:28:52.172698+00:00"
+  },
+  {
+   "id": "reel:tg-ihacomtr-38288",
+   "kind": "reel",
+   "file": "202612310928-tgihacomtr38.mp4",
+   "caption": "Erzurum'da tur otobüsü devrildi: 23 ölü\n\nDiyarbakır'dan Gürcistan'a giden tur otobüsünün Erzurum'da şarampole devrilmesi sonucu 23 kişi yaşamını yitirdi, 25 kişi yaralandı.\n\nKaynak: İHA",
+   "created": "2026-12-31T06:28:52.172698+00:00"
   }
  ],
  "posted": [
-  {
-   "id": "reel:tg-trthaberdijital-70378",
-   "kind": "reel",
-   "media": "17984670540144825",
-   "at": "2026-12-28T05:54:07.309683+00:00"
-  },
   {
    "id": "story:0a848bccb825d672",
    "kind": "story",
