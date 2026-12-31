@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "tg-anadoluajansi-54821",
-   "title": "Lübnan'ın başkenti Beyrut'ta Dahiye bölgesinde art arda patlama sesleri duyuldu",
-   "at": "2026-12-28T04:57:54.885430+00:00"
-  },
-  {
    "id": "0d3556d09d4e5d9c",
    "title": "Terörist İsrail'in Gazze'ye bakım malzemesi ve yakıt girişini engellemesi hastanelerde elektrik krizini derinleştiriyor",
    "at": "2026-12-28T05:51:46.309575+00:00"
@@ -234,10 +229,15 @@
    "id": "f3b58c426d2ce202",
    "title": "Erzurum'da tur otobüsünün şarampole devrildiği kazada 23 kişi hayatını kaybetti, 25 kişi yaralandı",
    "at": "2026-12-31T04:41:27.218946+00:00"
+  },
+  {
+   "id": "b584c84c4fa3f31b",
+   "title": "Küba lideri DiazCanel'den ABD'ye Boyun eğmeyeceğiz mesajı",
+   "at": "2026-12-31T05:36:19.613787+00:00"
   }
  ],
  "day": "2026-12-31",
- "day_count": 3,
- "last_post_at": "2026-12-31T04:41:27.218946+00:00",
+ "day_count": 4,
+ "last_post_at": "2026-12-31T05:36:19.613787+00:00",
  "night_count": 2
 }
