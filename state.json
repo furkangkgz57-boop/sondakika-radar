@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "0a848bccb825d672",
-   "title": "Van Muradiye'de 4,4 büyüklüğünde deprem!",
-   "at": "2026-12-28T06:49:23.970132+00:00"
-  },
-  {
    "id": "875dda40f00bffd8",
    "title": "ABD Başkanı Trump, Küba'ya saldırı düzenlediklerini duyurdu",
    "at": "2026-12-28T08:13:00.215691+00:00"
@@ -234,10 +229,15 @@
    "id": "bd2f6f97acdf6274",
    "title": "Küresel piyasalarda yılın son işlem gününde yön arayışı öne çıkıyor",
    "at": "2026-12-31T06:28:52.172698+00:00"
+  },
+  {
+   "id": "8f56562fc5f177b1",
+   "title": "Milletlerarası anlaşmalar Resmi Gazete'de",
+   "at": "2026-12-31T07:43:29.619023+00:00"
   }
  ],
  "day": "2026-12-31",
- "day_count": 5,
- "last_post_at": "2026-12-31T06:28:52.172698+00:00",
+ "day_count": 6,
+ "last_post_at": "2026-12-31T07:43:29.619023+00:00",
  "night_count": 2
 }

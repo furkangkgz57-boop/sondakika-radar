@@ -1,5 +1,17 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:8f56562fc5f177b1",
+   "kind": "image",
+   "file": "202612311043-8f56562fc5f1.jpg",
+   "caption": "İki milletlerarası anlaşma onaylandı\n\nTürkiye'nin imzaladığı iki milletlerarası anlaşma, Cumhurbaşkanı Erdoğan'ın onayıyla Resmi Gazete'de yayımlanarak yürürlüğe girdi.\n\nKaynak: TRT Haber",
+   "created": "2026-12-31T07:43:29.619023+00:00",
+   "files": [
+    "202612311043-8f56562fc5f1.jpg",
+    "202612311043-8f56562fc5f1-2.jpg"
+   ]
+  }
+ ],
  "posted": [
   {
    "id": "story:tg-anadoluajansi-54829",
