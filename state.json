@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "5366842c973852da",
-   "title": "Nijerya'da trafik kazasında 41 kişi hayatını kaybetti, 71 kişi yaralandı",
-   "at": "2026-12-29T13:30:25.128994+00:00"
-  },
-  {
    "id": "a58642f8bf866c30",
    "title": "İsrailli hak örgütü B'Tselem: İsrail, 2026'da ortalama her 34 saatte bir Filistinli çocuk öldürdü",
    "at": "2026-12-29T14:22:50.942213+00:00"
@@ -239,10 +234,15 @@
    "id": "6a59dcb20eac831a",
    "title": "Ukrayna: Rusya'nın yılbaşı ateşkesini ihlal etmesi sonucu 6 sivil hayatını kaybetti",
    "at": "2027-01-01T12:52:27.048610+00:00"
+  },
+  {
+   "id": "7be18846f20756d7",
+   "title": "Cumhurbaşkanı Erdoğan, MHP Genel Başkanı Bahçeli'nin doğum gününü kutladı",
+   "at": "2027-01-01T13:45:59.526653+00:00"
   }
  ],
  "day": "2027-01-01",
- "day_count": 11,
- "last_post_at": "2027-01-01T12:52:27.048610+00:00",
+ "day_count": 12,
+ "last_post_at": "2027-01-01T13:45:59.526653+00:00",
  "night_count": 2
 }
