@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "91980b93ec198aa0",
-   "title": "Kafede kahve makinası patladı",
-   "at": "2026-12-29T08:32:12.681956+00:00"
-  },
-  {
    "id": "aab2226833f0a643",
    "title": "İstanbul Havalimanı 2026 yılını 86 milyon yolcuyla kapatacak",
    "at": "2026-12-29T09:27:31.054251+00:00"
@@ -239,10 +234,15 @@
    "id": "tg-trthaberdijital-70475",
    "title": "Soykırımcı İsrail, yeni yılın ilk saatlerinde Gazze’de aralarında kadın ve çocukların da bulunduğu 12 Filistinliyi katletti.",
    "at": "2027-01-01T07:33:07.725816+00:00"
+  },
+  {
+   "id": "tg-anadoluajansi-54920",
+   "title": "Filistin'e destek için Galata Köprüsü'nde eylem gerçekleştirildi",
+   "at": "2027-01-01T09:17:04.068672+00:00"
   }
  ],
  "day": "2027-01-01",
- "day_count": 6,
- "last_post_at": "2027-01-01T07:33:07.725816+00:00",
+ "day_count": 7,
+ "last_post_at": "2027-01-01T09:17:04.068672+00:00",
  "night_count": 2
 }
