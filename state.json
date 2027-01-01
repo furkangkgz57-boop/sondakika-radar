@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "ddc1442d3f75eb93",
-   "title": "Kolombiya'da Küba polemiği",
-   "at": "2026-12-29T06:13:56.304195+00:00"
-  },
-  {
    "id": "c585765f1ea2114d",
    "title": "Hatay'daki Nilüfer Apartmanı davasının firari şüphelisi Irak'tan Türkiye'ye getirildi",
    "at": "2026-12-29T07:33:11.188853+00:00"
@@ -239,10 +234,15 @@
    "id": "305c1b38d041f3ac",
    "title": "Anthropic'in yeni yıl kararı: Bilgisayar korsanlarını durdurmak için gerekirse yapay zeka yavaşlatılacak",
    "at": "2027-01-01T05:22:51.177005+00:00"
+  },
+  {
+   "id": "f2b5e4dd8f893f77",
+   "title": "İsrail'in yeni yılın ilk saatlerinde Gazze'ye düzenlediği saldırıda 6 Filistinli hayatını kaybetti",
+   "at": "2027-01-01T06:18:13.193696+00:00"
   }
  ],
  "day": "2027-01-01",
- "day_count": 4,
- "last_post_at": "2027-01-01T05:22:51.177005+00:00",
+ "day_count": 5,
+ "last_post_at": "2027-01-01T06:18:13.193696+00:00",
  "night_count": 2
 }
