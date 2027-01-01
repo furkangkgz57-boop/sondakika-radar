@@ -10,14 +10,7 @@
     "202701010822-305c1b38d041.jpg",
     "202701010822-305c1b38d041-2.jpg"
    ],
-   "tries": 1
-  },
-  {
-   "id": "story:f2b5e4dd8f893f77",
-   "kind": "story",
-   "file": "202701010918-f2b5e4dd8f89-hikaye.jpg",
-   "caption": "Gazze'de yeni yıl saldırısı: 6 ölü\n\nİsrail'in Gazze'nin doğusundaki bir eve düzenlediği topçu saldırısında, aralarında kadın ve çocukların da olduğu 6 kişi hayatını kaybetti.\n\nKaynak: AA",
-   "created": "2027-01-01T06:18:13.193696+00:00"
+   "tries": 2
   }
  ],
  "posted": [
@@ -98,6 +91,12 @@
    "kind": "story",
    "media": "17988934487902617",
    "at": "2026-12-31T14:13:22.709174+00:00"
+  },
+  {
+   "id": "story:f2b5e4dd8f893f77",
+   "kind": "story",
+   "media": "18014410223785613",
+   "at": "2027-01-01T06:19:08.844000+00:00"
   }
  ]
 }
