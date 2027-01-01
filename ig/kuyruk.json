@@ -1,26 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:4442096f782db122",
-   "kind": "image",
-   "file": "202701012056-4442096f782d.jpg",
-   "caption": "Gazze'de yeni yılın ilk günü saldırı\n\nGazze'ye düzenlenen saldırılarda en az 20 kişi yaşamını yitirdi. Hayatını kaybedenler arasında kadın ve çocukların da bulunduğu bildirildi.\n\nKaynak: TRT Haber",
-   "created": "2027-01-01T17:56:03.542414+00:00",
-   "files": [
-    "202701012056-4442096f782d.jpg",
-    "202701012056-4442096f782d-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
-   "id": "reel:tg-anadoluajansi-54923",
-   "kind": "reel",
-   "file": "202701012056-tganadoluaja.mp4",
-   "caption": "Gündemden öne çıkan başlıklar\n\nGalata Köprüsü'nde Filistin'e destek eylemi düzenlendi. İsrail'in Gazze saldırılarında 18 kişi hayatını kaybederken, gözler aralık ayı enflasyon verilerine çevrildi.\n\nKaynak: AA",
-   "created": "2027-01-01T17:56:03.542414+00:00",
-   "tries": 2
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "reel:tg-trthaberdijital-70429",
