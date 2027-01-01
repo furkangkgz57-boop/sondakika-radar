@@ -9,14 +9,8 @@
    "files": [
     "202701011342-f9295844b4a4.jpg",
     "202701011342-f9295844b4a4-2.jpg"
-   ]
-  },
-  {
-   "id": "story:f9295844b4a41974",
-   "kind": "story",
-   "file": "202701011342-f9295844b4a4-hikaye.jpg",
-   "caption": "AFAD 11 yeni deprem gözlem istasyonu kurdu\n\nAfet ve Acil Durum Yönetimi Başkanlığı (AFAD), deprem takip ağını genişleterek 11 yeni gözlem istasyonu kurduğunu duyurdu.\n\nKaynak: AA",
-   "created": "2027-01-01T10:42:16.695067+00:00"
+   ],
+   "tries": 1
   }
  ],
  "posted": [
@@ -97,6 +91,12 @@
    "kind": "reel",
    "media": "18164507899514498",
    "at": "2027-01-01T09:19:39.867144+00:00"
+  },
+  {
+   "id": "story:f9295844b4a41974",
+   "kind": "story",
+   "media": "18083357315741107",
+   "at": "2027-01-01T10:43:28.118551+00:00"
   }
  ]
 }
