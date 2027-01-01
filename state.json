@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "167aecadd88ebc6e",
-   "title": "Küba Devlet Başkanı DiazCanel: ABD'nin diyalog iddiaları tamamen asılsız",
-   "at": "2026-12-29T04:52:00.416580+00:00"
-  },
-  {
    "id": "ddc1442d3f75eb93",
    "title": "Kolombiya'da Küba polemiği",
    "at": "2026-12-29T06:13:56.304195+00:00"
@@ -239,10 +234,15 @@
    "id": "d4ba093568dcd819",
    "title": "Trump, Soğuk Savaş döneminden kalma \"Komünist Kontrol Yasası\"nın uygulanması için kararname imzaladı",
    "at": "2027-01-01T04:22:35.374711+00:00"
+  },
+  {
+   "id": "305c1b38d041f3ac",
+   "title": "Anthropic'in yeni yıl kararı: Bilgisayar korsanlarını durdurmak için gerekirse yapay zeka yavaşlatılacak",
+   "at": "2027-01-01T05:22:51.177005+00:00"
   }
  ],
  "day": "2027-01-01",
- "day_count": 3,
- "last_post_at": "2027-01-01T04:22:35.374711+00:00",
+ "day_count": 4,
+ "last_post_at": "2027-01-01T05:22:51.177005+00:00",
  "night_count": 2
 }

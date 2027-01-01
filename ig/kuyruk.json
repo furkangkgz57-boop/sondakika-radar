@@ -1,5 +1,17 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:305c1b38d041f3ac",
+   "kind": "image",
+   "file": "202701010822-305c1b38d041.jpg",
+   "caption": "Dario Amodei: (Yapay zekada güvenlik önceliği hk.)\n\nAnthropic CEO'su Dario Amodei, yeni model gelişimini yavaşlatsa bile 2027'de önceliklerinin güvenlik olacağını ve son siber saldırılarda ihlal yaşanmadığını belirtti.\n\nKaynak: TRT Haber",
+   "created": "2027-01-01T05:22:51.177005+00:00",
+   "files": [
+    "202701010822-305c1b38d041.jpg",
+    "202701010822-305c1b38d041-2.jpg"
+   ]
+  }
+ ],
  "posted": [
   {
    "id": "story:ddc1442d3f75eb93",
