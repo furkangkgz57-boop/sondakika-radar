@@ -10,14 +10,7 @@
     "202701011342-f9295844b4a4.jpg",
     "202701011342-f9295844b4a4-2.jpg"
    ],
-   "tries": 1
-  },
-  {
-   "id": "reel:tg-trthaberdijital-70478",
-   "kind": "reel",
-   "file": "202701011427-tgtrthaberdi.mp4",
-   "caption": "Galata Köprüsü'nde Filistin bayrağı renkli balonlar uçuruldu\n\nGalata Köprüsü'ndeki buluşmada Filistin bayrağının renklerini taşıyan balonlar gökyüzüne bırakıldı.\n\nKaynak: TRT Haber",
-   "created": "2027-01-01T11:27:40.681793+00:00"
+   "tries": 2
   }
  ],
  "posted": [
@@ -104,6 +97,12 @@
    "kind": "story",
    "media": "18083357315741107",
    "at": "2027-01-01T10:43:28.118551+00:00"
+  },
+  {
+   "id": "reel:tg-trthaberdijital-70478",
+   "kind": "reel",
+   "media": "18120034651860260",
+   "at": "2027-01-01T11:30:08.987241+00:00"
   }
  ]
 }
