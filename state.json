@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "f82b889c7add194d",
-   "title": "Gıda standartlarında yeni dönem",
-   "at": "2026-12-29T10:17:19.017201+00:00"
-  },
-  {
    "id": "4b4c165bb4d44a02",
    "title": "SSB Başkanı Görgün: TAYFUN Blok3ü Türk Silahlı Kuvvetlerimizin envanterine kazandırdık.",
    "at": "2026-12-29T11:03:08.763863+00:00"
@@ -234,10 +229,15 @@
    "id": "tg-anadoluajansi-54920",
    "title": "Filistin'e destek için Galata Köprüsü'nde eylem gerçekleştirildi",
    "at": "2027-01-01T09:17:04.068672+00:00"
+  },
+  {
+   "id": "f9295844b4a41974",
+   "title": "AFAD geçen yıl 11 yeni deprem gözlem istasyonu kurdu",
+   "at": "2027-01-01T10:42:16.695067+00:00"
   }
  ],
  "day": "2027-01-01",
- "day_count": 7,
- "last_post_at": "2027-01-01T09:17:04.068672+00:00",
+ "day_count": 8,
+ "last_post_at": "2027-01-01T10:42:16.695067+00:00",
  "night_count": 2
 }
