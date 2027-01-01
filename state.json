@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "3df2f98ea5eb5481",
-   "title": "Bakan Kurum'dan Bahçelievler'deki \"Yarısı Bizden\" kampanyasına ilişkin paylaşım",
-   "at": "2026-12-29T17:28:51.549810+00:00"
-  },
-  {
    "id": "1a0f83aceb0986ed",
    "title": "Dünyadan ABD’ye Küba tepkileri",
    "at": "2026-12-29T18:53:49.938111+00:00"
@@ -234,10 +229,15 @@
    "id": "9627033acff991b2",
    "title": "Emine Erdoğan, Rize Kültür ve Sanat Merkezi'ni ziyaret etti",
    "at": "2027-01-01T16:49:28.442860+00:00"
+  },
+  {
+   "id": "4442096f782db122",
+   "title": "Katil İsrailin yeni yılın ilk gününde Gazze'ye yaptığı saldırılarda 20 kişi hayatını kaybetti",
+   "at": "2027-01-01T17:56:03.542414+00:00"
   }
  ],
  "day": "2027-01-01",
- "day_count": 14,
- "last_post_at": "2027-01-01T16:49:28.442860+00:00",
+ "day_count": 15,
+ "last_post_at": "2027-01-01T17:56:03.542414+00:00",
  "night_count": 2
 }
