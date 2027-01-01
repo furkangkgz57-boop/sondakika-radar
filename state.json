@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "4b4c165bb4d44a02",
-   "title": "SSB Başkanı Görgün: TAYFUN Blok3ü Türk Silahlı Kuvvetlerimizin envanterine kazandırdık.",
-   "at": "2026-12-29T11:03:08.763863+00:00"
-  },
-  {
    "id": "43d08942f3eaaad4",
    "title": "CANLI - Cumhurbaşkanı Erdoğan konuşuyor",
    "at": "2026-12-29T11:45:51.533171+00:00"
@@ -234,10 +229,15 @@
    "id": "f9295844b4a41974",
    "title": "AFAD geçen yıl 11 yeni deprem gözlem istasyonu kurdu",
    "at": "2027-01-01T10:42:16.695067+00:00"
+  },
+  {
+   "id": "a60fc1bd8ad0bfe9",
+   "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
+   "at": "2027-01-01T11:27:40.681793+00:00"
   }
  ],
  "day": "2027-01-01",
- "day_count": 8,
- "last_post_at": "2027-01-01T10:42:16.695067+00:00",
+ "day_count": 9,
+ "last_post_at": "2027-01-01T11:27:40.681793+00:00",
  "night_count": 2
 }
