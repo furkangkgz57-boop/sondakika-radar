@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "2b0508a7d17dd86b",
-   "title": "Cumhurbaşkanı Erdoğan, DSP Genel Başkanı Aksakal'ı kabul etti",
-   "at": "2026-12-29T15:11:58.493851+00:00"
-  },
-  {
    "id": "6367ebe21098c264",
    "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
    "at": "2026-12-29T16:40:17.882029+00:00"
@@ -234,10 +229,15 @@
    "id": "7be18846f20756d7",
    "title": "Cumhurbaşkanı Erdoğan, MHP Genel Başkanı Bahçeli'nin doğum gününü kutladı",
    "at": "2027-01-01T13:45:59.526653+00:00"
+  },
+  {
+   "id": "542e858376f3c8be",
+   "title": "Van'ın Muradiye ilçesinde depremler nedeniyle okullar bir hafta tatil edildi",
+   "at": "2027-01-01T15:24:58.144527+00:00"
   }
  ],
  "day": "2027-01-01",
- "day_count": 12,
- "last_post_at": "2027-01-01T13:45:59.526653+00:00",
+ "day_count": 13,
+ "last_post_at": "2027-01-01T15:24:58.144527+00:00",
  "night_count": 2
 }
