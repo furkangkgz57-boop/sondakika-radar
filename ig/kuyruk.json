@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "id": "image:7a26b008f449280e",
-   "kind": "image",
-   "file": "202701021055-7a26b008f449.jpg",
-   "caption": "Donald Trump ve Gadi Eisenkot: (İran operasyonu hk.)\n\n\"İran'a yönelik askeri operasyon bir süre daha devam edebilir.\"\n\nKaynak: TRT Haber",
-   "created": "2027-01-02T07:55:58.938453+00:00",
-   "files": [
-    "202701021055-7a26b008f449.jpg",
-    "202701021055-7a26b008f449-2.jpg"
-   ],
-   "tries": 2
-  },
-  {
    "id": "image:2ecde6d72f1b5b75",
    "kind": "image",
    "file": "202701021215-2ecde6d72f1b.jpg",
@@ -21,7 +9,8 @@
    "files": [
     "202701021215-2ecde6d72f1b.jpg",
     "202701021215-2ecde6d72f1b-2.jpg"
-   ]
+   ],
+   "tries": 1
   }
  ],
  "posted": [
