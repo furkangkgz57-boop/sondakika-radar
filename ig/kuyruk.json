@@ -1,13 +1,5 @@
 {
- "items": [
-  {
-   "id": "reel:tg-anadoluajansi-54946",
-   "kind": "reel",
-   "file": "202701021823-tganadoluaja.mp4",
-   "caption": "Dışişleri Bakanlığı: (İran'a yönelik saldırılar hk.)\n\nBakanlık, saldırıların daha yıkıcı bir savaşa yol açma ihtimalinden endişe duyulduğunu belirterek, taraflara acil ateşkes ve diplomasi çağrısı yaptı.\n\nKaynak: AA",
-   "created": "2027-01-02T15:23:45.633362+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "story:bd2f6f97acdf6274",
@@ -104,6 +96,12 @@
    "kind": "reel",
    "media": "17913120795607512",
    "at": "2027-01-02T13:08:22.724729+00:00"
+  },
+  {
+   "id": "reel:tg-anadoluajansi-54946",
+   "kind": "reel",
+   "media": "18141456844570685",
+   "at": "2027-01-02T15:24:46.271414+00:00"
   }
  ]
 }
