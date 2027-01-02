@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "5b33f2fc412762c9",
-   "title": "Bakan Ersoy, 2026 yılının kelimesinin \"gerçeklik\" olduğunu duyurdu",
-   "at": "2026-12-30T11:30:17.586485+00:00"
-  },
-  {
    "id": "1c4273bf2144c72e",
    "title": "7 ilde organize suçlarla mücadele operasyonu: 81 tutuklama",
    "at": "2026-12-30T13:08:50.811534+00:00"
@@ -254,10 +249,15 @@
    "id": "f18c50d8edd69ec6",
    "title": "İsrail Mücteba Hamaney'in öldüğünü iddia etti",
    "at": "2027-01-02T11:18:59.124920+00:00"
+  },
+  {
+   "id": "e34ba75e33988732",
+   "title": "İran basını: ABD ve İsrail'in saldırılarında eski nükleer müzakereciler Celili ve Bakıri Keni öldü",
+   "at": "2027-01-02T11:49:11.329637+00:00"
   }
  ],
  "day": "2027-01-02",
- "day_count": 14,
- "last_post_at": "2027-01-02T11:18:59.124920+00:00",
+ "day_count": 15,
+ "last_post_at": "2027-01-02T11:49:11.329637+00:00",
  "night_count": 2
 }
