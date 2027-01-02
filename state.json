@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "bc1782e6d45dd3ce",
-   "title": "Kuzey Kore lideri Kim, Trump'a \"iyi hisler beslediğini\" belirtirken, Küba saldırısını kınadı",
-   "at": "2026-12-30T07:45:55.967834+00:00"
-  },
-  {
    "id": "9c1bbb88237c1e75",
    "title": "MSB: S-400 Uzun Menzilli Hava ve Füze Savunma Sistemleri ülkemizden ayrıldı",
    "at": "2026-12-30T08:36:50.894010+00:00"
@@ -239,10 +234,15 @@
    "id": "tg-trthaberdijital-70528",
    "title": "ABD ve İsrail'in İran'da hedef aldığı noktalar...",
    "at": "2027-01-02T07:08:55.353401+00:00"
+  },
+  {
+   "id": "7a26b008f449280e",
+   "title": "ABD ve İsrail'in İran'a saldırılarının ardından çatışmalar bölgeye yayılıyor",
+   "at": "2027-01-02T07:55:58.938453+00:00"
   }
  ],
  "day": "2027-01-02",
- "day_count": 7,
- "last_post_at": "2027-01-02T07:08:55.353401+00:00",
+ "day_count": 8,
+ "last_post_at": "2027-01-02T07:55:58.938453+00:00",
  "night_count": 2
 }

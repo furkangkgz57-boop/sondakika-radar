@@ -1,5 +1,31 @@
 {
- "items": [],
+ "items": [
+  {
+   "id": "image:7a26b008f449280e",
+   "kind": "image",
+   "file": "202701021055-7a26b008f449.jpg",
+   "caption": "Donald Trump ve Gadi Eisenkot: (İran operasyonu hk.)\n\n\"İran'a yönelik askeri operasyon bir süre daha devam edebilir.\"\n\nKaynak: TRT Haber",
+   "created": "2027-01-02T07:55:58.938453+00:00",
+   "files": [
+    "202701021055-7a26b008f449.jpg",
+    "202701021055-7a26b008f449-2.jpg"
+   ]
+  },
+  {
+   "id": "story:7a26b008f449280e",
+   "kind": "story",
+   "file": "202701021055-7a26b008f449-hikaye.jpg",
+   "caption": "Donald Trump ve Gadi Eisenkot: (İran operasyonu hk.)\n\n\"İran'a yönelik askeri operasyon bir süre daha devam edebilir.\"\n\nKaynak: TRT Haber",
+   "created": "2027-01-02T07:55:58.938453+00:00"
+  },
+  {
+   "id": "reel:tg-anadoluajansi-54930",
+   "kind": "reel",
+   "file": "202701021055-tganadoluaja.mp4",
+   "caption": "İran'dan İsrail'e füze saldırısı\n\nABD ve İsrail'in ortak hava saldırısı başlattığı iddialarının ardından, İran'dan fırlatılan füzeler Tel Aviv ve Hayfa semalarında görüntülendi.\n\nKaynak: AA",
+   "created": "2027-01-02T07:55:58.938453+00:00"
+  }
+ ],
  "posted": [
   {
    "id": "story:9d5bbd6164f13239",
