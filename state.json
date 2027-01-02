@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "9c1bbb88237c1e75",
-   "title": "MSB: S-400 Uzun Menzilli Hava ve Füze Savunma Sistemleri ülkemizden ayrıldı",
-   "at": "2026-12-30T08:36:50.894010+00:00"
-  },
-  {
    "id": "9d5bbd6164f13239",
    "title": "Fransa'da Ulusal Meclis'in internet sitesi siber saldırıya uğradı",
    "at": "2026-12-30T10:10:48.866720+00:00"
@@ -244,10 +239,15 @@
    "id": "3be77f71ddb58501",
    "title": "SON DAKİKA ABD-İSRAİL-İRAN SAVAŞ HABERLERİ! ABD ve İsrail'den İran'a saldırı! Füzeler peş peşe ateşleniyor: 'Tahran'daki kritik isim hayatını kaybetti'",
    "at": "2027-01-02T08:30:26.130626+00:00"
+  },
+  {
+   "id": "2ecde6d72f1b5b75",
+   "title": "İsrail ordu sözcüsü, Meşhed kentinde İran lideri Mücteba Hamaney'i hedef aldıklarını açıkladı",
+   "at": "2027-01-02T09:15:03.323264+00:00"
   }
  ],
  "day": "2027-01-02",
- "day_count": 9,
- "last_post_at": "2027-01-02T08:30:26.130626+00:00",
+ "day_count": 10,
+ "last_post_at": "2027-01-02T09:15:03.323264+00:00",
  "night_count": 2
 }
