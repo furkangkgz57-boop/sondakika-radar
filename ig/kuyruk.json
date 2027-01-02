@@ -1,13 +1,5 @@
 {
- "items": [
-  {
-   "id": "reel:tg-anadoluajansi-54937",
-   "kind": "reel",
-   "file": "202701021606-tganadoluaja.mp4",
-   "caption": "Şehid Kalantari Köprüsü yıkıldı mı?\n\nİran'ın Urmiye ve Tebriz şehirlerini bağlayan Şehid Kalantari Köprüsü'nün, ABD ve İsrail'in saldırıları sonucu yıkıldığı iddia edildi.\n\nKaynak: AA",
-   "created": "2027-01-02T13:06:40.467088+00:00"
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "story:3394f8906bea0124",
@@ -104,6 +96,12 @@
    "kind": "story",
    "media": "18125080534951372",
    "at": "2027-01-02T11:20:00.538279+00:00"
+  },
+  {
+   "id": "reel:tg-anadoluajansi-54937",
+   "kind": "reel",
+   "media": "17913120795607512",
+   "at": "2027-01-02T13:08:22.724729+00:00"
   }
  ]
 }
