@@ -1,11 +1,6 @@
 {
  "posted": [
   {
-   "id": "e1edbf225807bc57",
-   "title": "Sağlık operasyonunda 8 beyin cerrahı tutuklandı",
-   "at": "2026-12-30T05:42:58.079641+00:00"
-  },
-  {
    "id": "867f484d1727ec07",
    "title": "Son dakika... Beyoğlu'nda otel yangını",
    "at": "2026-12-30T06:36:01.154447+00:00"
@@ -239,10 +234,15 @@
    "id": "51fdd1b218998dd2",
    "title": "İran Atom Enerjisi Kurumu: Fordo Nükleer Tesisi, ABD ve İsrail tarafından saldırıya uğradı",
    "at": "2027-01-02T05:31:11.311975+00:00"
+  },
+  {
+   "id": "tg-anadoluajansi-54930",
+   "title": "ABD ile İsrail’in İran’a ortak hava saldırısı başlatmasının ardından, İran'dan fırlatılan füzeler Tel Aviv ve Hayfa semalarında görüntülendi",
+   "at": "2027-01-02T06:13:35.355549+00:00"
   }
  ],
  "day": "2027-01-02",
- "day_count": 5,
- "last_post_at": "2027-01-02T05:31:11.311975+00:00",
+ "day_count": 6,
+ "last_post_at": "2027-01-02T06:13:35.355549+00:00",
  "night_count": 2
 }
