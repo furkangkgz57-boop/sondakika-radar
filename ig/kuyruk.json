@@ -1,18 +1,5 @@
 {
- "items": [
-  {
-   "id": "image:ce8c35a455988ad2",
-   "kind": "image",
-   "file": "202701021352-ce8c35a45598.jpg",
-   "caption": "MSB'den ABD ve İsrail'in İran saldırılarına ilişkin açıklama\n\nMilli Savunma Bakanlığı kaynakları, ABD ve İsrail'in İran'a yönelik saldırılarında Türk hava sahasının kullanılmadığını açıkladı.\n\nKaynak: TRT Haber",
-   "created": "2027-01-02T10:52:25.564473+00:00",
-   "files": [
-    "202701021352-ce8c35a45598.jpg",
-    "202701021352-ce8c35a45598-2.jpg"
-   ],
-   "tries": 2
-  }
- ],
+ "items": [],
  "posted": [
   {
    "id": "story:3394f8906bea0124",
